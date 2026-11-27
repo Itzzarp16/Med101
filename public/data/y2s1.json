@@ -47,11 +47,6 @@
     }
   },
   "subjectMeta": {
-    "Spinal cord": {
-      "emoji": "📖",
-      "desc": "",
-      "accent": "var(--cyan)"
-    },
     "Blood Physiology": {
       "emoji": "🩸",
       "desc": "",
@@ -414,7 +409,6 @@
     }
   },
   "subjectGroup": {
-    "Spinal cord": "Topographical Anatomy and Operative Surgery",
     "Blood Physiology": "Human Physiology 2",
     "Physiology of CVS": "Human Physiology 2",
     "Physiology of Respiration": "Human Physiology 2",
@@ -489,50 +483,6 @@
     "Mineral metabolism and abnormalities": "Clinical Biochemistry"
   },
   "questions": [
-    {
-      "s": "Spinal cord",
-      "q": "Explain what the spinal cord terminal thread (filum terminale) is",
-      "o": [
-        "Bundles of neuronal processes extending from the spinal cord to the organs",
-        "A hollow canal that passes through the center of the spinal cord",
-        "A narrow process of the spinal cord that fuses with the coccyx periosteum",
-        "Nerve fibers extending from neurons"
-      ],
-      "c": 2
-    },
-    {
-      "s": "Spinal cord",
-      "q": "Show the enlargements of the spinal cord",
-      "o": [
-        "cervical and thoracic",
-        "lumbar and sacral",
-        "thoracic and lumbar",
-        "cervical and lumbosacral"
-      ],
-      "c": 3
-    },
-    {
-      "s": "Spinal cord",
-      "q": "Describe what makes up the nervous activity of humans and animals",
-      "o": [
-        "mind",
-        "intellectual activity",
-        "excitement",
-        "a reflex"
-      ],
-      "c": 3
-    },
-    {
-      "s": "Spinal cord",
-      "q": "Specify where the lower cervical segments of the spinal cord are located",
-      "o": [
-        "1 vertebra higher than the corresponding vertebrae",
-        "at the level of the corresponding vertebrae",
-        "2 vertebrae higher than the corresponding vertebrae",
-        "3 vertebrae higher than the corresponding vertebrae"
-      ],
-      "c": 0
-    },
     {
       "s": "Blood Physiology",
       "q": "The patient's blood pH is 7.0. Make a conclusion.",
