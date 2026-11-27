@@ -10,6 +10,7 @@ ADMIN_EMAILS = {
     'admin.med101@gmail.com',
     'admin1.med101@gmail.com',
     'admin2.med101@gmail.com',
+    'admin3.med101@gmail.com',
 }
 
 _app = None

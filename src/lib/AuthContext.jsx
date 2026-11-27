@@ -25,7 +25,7 @@ import { completeMfaChallenge, isMfaRequiredError, resolverFromError } from './m
 import MfaPrompt from '../components/MfaPrompt';
 
 // Must exactly match the emails your Firestore isAdmin() security rule checks.
-const ADMIN_EMAILS = ['admin.med101@gmail.com', 'admin1.med101@gmail.com', 'admin2.med101@gmail.com'];
+const ADMIN_EMAILS = ['admin.med101@gmail.com', 'admin1.med101@gmail.com', 'admin2.med101@gmail.com', 'admin3.med101@gmail.com'];
 
 export function isAdminEmail(email) {
   return ADMIN_EMAILS.includes(email);
