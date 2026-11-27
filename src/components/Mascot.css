@@ -37,18 +37,39 @@ body.light-mode .mascot { --mc-body: #d9566f; }
 .mascot--cheer .mc-all { animation: mc-jump 0.55s cubic-bezier(.3, .8, .4, 1) 2; }
 .mascot--nap .mc-all { animation: mc-breathe 3.6s ease-in-out infinite; }
 .mascot .mc-eyes { transform-box: fill-box; transform-origin: center; animation: mc-blink 4.6s ease-in-out infinite; }
-.mascot .mc-arm-r.mc-wave { transform-box: fill-box; transform-origin: left bottom; animation: mc-wave 0.55s ease-in-out 6 alternate; }
+.mascot .mc-arm-r.mc-wave { transform-box: fill-box; transform-origin: left bottom; animation: mc-wave-loop 5.2s ease-in-out infinite; }
+
+/* Lively idle/wave: lub-dub heartbeat (feet stay planted), swaying stethoscope,
+   a little head-turn, glowing cheeks and a foot tap. */
+.mascot--idle .mc-beat, .mascot--wave .mc-beat { transform-box: view-box; transform-origin: 50% 84%; animation: mc-beat 1.7s ease-in-out infinite; }
+.mascot--idle .mc-steth, .mascot--idle .mc-steth-head, .mascot--idle .mc-steth-dot,
+.mascot--wave .mc-steth, .mascot--wave .mc-steth-head, .mascot--wave .mc-steth-dot { transform-box: view-box; transform-origin: 50% 59%; animation: mc-sway 3.4s ease-in-out infinite; }
+.mascot--idle .mc-face, .mascot--wave .mc-face { animation: mc-look 7s ease-in-out infinite; }
+.mascot--idle .mc-cheek, .mascot--wave .mc-cheek { animation: mc-glow 1.7s ease-in-out infinite; }
+.mascot--idle .mc-all > ellipse.mc-dark:nth-of-type(1), .mascot--wave .mc-all > ellipse.mc-dark:nth-of-type(1) { transform-box: fill-box; transform-origin: center bottom; animation: mc-tap 3.4s ease-in-out infinite; }
 
 @keyframes mc-bob { 50% { transform: translateY(-2.5px); } }
 @keyframes mc-jump { 0%, 100% { transform: translateY(0) scale(1, 1); } 35% { transform: translateY(-14px) scale(0.96, 1.05); } 70% { transform: translateY(0) scale(1.05, 0.95); } }
 @keyframes mc-breathe { 50% { transform: scale(1.035, 1.045); } }
 @keyframes mc-blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(0.1); } }
 @keyframes mc-wave { from { transform: rotate(-12deg); } to { transform: rotate(24deg); } }
+@keyframes mc-wave-loop {
+  0%, 46%, 100% { transform: rotate(0deg); }
+  4%, 16%, 28%, 40% { transform: rotate(24deg); }
+  10%, 22%, 34% { transform: rotate(-12deg); }
+}
+@keyframes mc-beat { 0%, 100% { transform: scale(1); } 12% { transform: scale(1.055); } 24% { transform: scale(1); } 38% { transform: scale(1.035); } 55% { transform: scale(1); } }
+@keyframes mc-sway { 0%, 100% { transform: rotate(-2.2deg); } 50% { transform: rotate(2.2deg); } }
+@keyframes mc-look { 0%, 18%, 100% { transform: translate(0, 0); } 28%, 46% { transform: translate(-1.6px, 0.4px); } 58%, 76% { transform: translate(1.6px, -0.3px); } }
+@keyframes mc-glow { 0%, 100% { opacity: 0.8; } 12% { opacity: 1; } 24% { opacity: 0.8; } }
+@keyframes mc-tap { 0%, 80%, 100% { transform: scaleY(1); } 86% { transform: scaleY(0.6); } 92% { transform: scaleY(1); } }
 @keyframes mc-twinkle { 50% { transform: scale(0.45) rotate(25deg); opacity: 0.5; } }
 @keyframes mc-z { 0% { transform: translate(0, 6px); opacity: 0; } 25% { opacity: 0.9; } 100% { transform: translate(6px, -12px); opacity: 0; } }
 
 @media (prefers-reduced-motion: reduce) {
-  .mascot .mc-all, .mascot .mc-eyes, .mascot .mc-arm-r.mc-wave, .mascot .mc-spark { animation: none; }
+  .mascot .mc-all, .mascot .mc-eyes, .mascot .mc-arm-r.mc-wave, .mascot .mc-spark,
+  .mascot .mc-beat, .mascot .mc-steth, .mascot .mc-steth-head, .mascot .mc-steth-dot, .mascot .mc-face, .mascot .mc-cheek,
+  .mascot .mc-all > ellipse.mc-dark { animation: none !important; }
   .mascot .mc-z { animation: none; opacity: 0.8; }
 }
 

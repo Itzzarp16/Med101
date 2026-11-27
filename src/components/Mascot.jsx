@@ -3,8 +3,8 @@ import './Mascot.css';
 // "Pulse", Med101's little heart-with-a-stethoscope mascot. Pure SVG + CSS,
 // no image assets, so it follows light/dark mode and costs a couple of KB.
 //
-//   mood: idle  - gentle bob + blinking (default)
-//         wave  - waves a few times, then settles (greeting)
+//   mood: idle  - heartbeat pulse, bob, blinking, stethoscope sway (default)
+//         wave  - idle + waves every few seconds (greeting)
 //         cheer - jumps with arms up and sparkles (correct answer)
 //         nap   - eyes shut, breathing slowly, floating z's (empty screens)
 //         shy   - covers its eyes with both hands (sign-in password field)
@@ -30,6 +30,9 @@ export default function Mascot({ mood = 'idle', size = 72, className = '' }) {
         {/* feet */}
         <ellipse className="mc-dark" cx="39" cy="92" rx="8" ry="4.5" />
         <ellipse className="mc-dark" cx="61" cy="92" rx="8" ry="4.5" />
+
+        {/* everything above the feet beats together (heartbeat) */}
+        <g className="mc-beat">
 
         {/* arms (behind the body) */}
         {shy ? null : cheer ? (
@@ -98,6 +101,8 @@ export default function Mascot({ mood = 'idle', size = 72, className = '' }) {
           )}
           <circle className="mc-cheek" cx="28" cy="54" r="5" />
           <circle className="mc-cheek" cx="72" cy="54" r="5" />
+        </g>
+
         </g>
 
         {nap && (
