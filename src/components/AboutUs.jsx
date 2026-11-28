@@ -29,6 +29,26 @@ function Person({ photo, alt, role, name, about, handle, href }) {
   );
 }
 
+// "Made by" credit: deliberately has no photo, real name or social handle.
+function MadeBy() {
+  return (
+    <div className="lp-person lp-anon">
+      <div className="lp-anon-avatar" aria-hidden="true">
+        <svg viewBox="0 0 64 64" fill="none">
+          <path d="M32 8c-9 0-15 7-15 15 0 4 1 7 3 10-7 3-12 9-12 20h48c0-11-5-17-12-20 2-3 3-6 3-10 0-8-6-15-15-15Z" fill="currentColor" opacity="0.55" />
+          <ellipse cx="32" cy="26" rx="9" ry="10" fill="var(--surface2)" />
+          <text x="32" y="32" textAnchor="middle" fontSize="15" fontWeight="700" fill="currentColor">?</text>
+        </svg>
+      </div>
+      <div>
+        <div className="lp-role">Made by</div>
+        <h3 className="lp-name">Citamin</h3>
+        <p className="lp-about">No face, no handle. Just the one who built it, quietly in the background.</p>
+      </div>
+    </div>
+  );
+}
+
 export default function AboutUs() {
   return (
     <LegalPageFrame
@@ -37,6 +57,8 @@ export default function AboutUs() {
       title="About Us"
       lead="Learn. Practice. Improve."
     >
+      <MadeBy />
+
       <div className="lp-people">
         <Person
           photo="/about-vijay.jpg"

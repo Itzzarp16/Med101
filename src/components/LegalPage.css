@@ -444,3 +444,9 @@
   background: rgba(var(--cyan-rgb), 0.10);
   border: 1px solid rgba(var(--cyan-rgb), 0.38);
 }
+
+/* Anonymous "Made by" credit above the team cards: full width, always side-by-side. */
+.lp-person.lp-anon { flex-direction: row; align-items: center; margin-bottom: 12px; border-style: dashed; }
+.lp-anon-avatar { flex: 0 0 auto; width: 92px; height: 92px; border-radius: 18px; background: var(--surface2); display: grid; place-items: center; color: var(--text3); overflow: hidden; }
+.lp-anon-avatar svg { width: 72%; height: 72%; }
+.lp-person.lp-anon .lp-name { letter-spacing: 0.05em; }
