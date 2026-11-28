@@ -43,7 +43,6 @@ function MadeBy() {
       <div>
         <div className="lp-role">Made by</div>
         <h3 className="lp-name">Citamin</h3>
-        <p className="lp-about">No face, no handle. Just the one who built it, quietly in the background.</p>
       </div>
     </div>
   );
