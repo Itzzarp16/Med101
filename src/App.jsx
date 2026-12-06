@@ -631,7 +631,7 @@ export default function App() {
             {kickedMessage}
           </div>
         )}
-        {!user && !needsGoogleProfileSetup && (
+        {!user && !needsGoogleProfileSetup && !kickedMessage && (
           <button
             type="button"
             className="btn-ghost"

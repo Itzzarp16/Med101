@@ -271,9 +271,18 @@ export function AuthProvider({ children }) {
   // the Firestore doc was created after the fact.
   // Returns false if the device check signed the user out.
   async function attachProfileSession(u) {
+    // A Google sign-in this tab just started (see signInWithGoogle) is a fresh login: it
+    // takes over the device lock exactly like an email sign-in does. Without this the
+    // check below treated it as a resumed session and signed the student straight out
+    // whenever another browser/device held the lock.
+    const freshGoogle = sessionStorage.getItem('med101GoogleFresh') === '1';
+    sessionStorage.removeItem('med101GoogleFresh');
+
     if (!ADMIN_EMAILS.includes(u.email)) {
       if (deviceClaimPendingRef.current === u.uid) {
         deviceClaimPendingRef.current = null;
+      } else if (freshGoogle) {
+        await claimDevice(u.uid);
       } else {
         const ok = await verifyDevice(u.uid);
 
@@ -446,6 +455,7 @@ export function AuthProvider({ children }) {
         sessionStorage.removeItem('med101PendingGoogleRedirect');
 
         if (!result?.user) {
+          sessionStorage.removeItem('med101GoogleFresh');
           // We started a Google redirect and came back with nothing -
           // not a normal page load, an actual silent failure (usually
           // the browser blocking Firebase's cross-site storage read).
@@ -473,6 +483,7 @@ export function AuthProvider({ children }) {
         }
       })
       .catch((err) => {
+        sessionStorage.removeItem('med101GoogleFresh');
         sessionStorage.removeItem('med101PendingGoogleRedirect');
         sessionStorage.removeItem('med101GoogleIntent');
 
@@ -663,6 +674,7 @@ export function AuthProvider({ children }) {
     // flag lets us tell that case apart from "no redirect was pending"
     // and show a real message instead of failing silently.
     sessionStorage.setItem('med101PendingGoogleRedirect', '1');
+    sessionStorage.setItem('med101GoogleFresh', '1');
 
     if (intent === 'signup') {
       sessionStorage.setItem('med101GoogleIntent', 'signup');
@@ -689,6 +701,7 @@ export function AuthProvider({ children }) {
     const { usernameClaimError } = await completeGoogleSignup(u, yearSemester, username);
 
     sessionStorage.removeItem('med101GoogleIntent');
+    sessionStorage.removeItem('med101GoogleFresh');
     setNeedsGoogleProfileSetup(false);
 
     if (!ADMIN_EMAILS.includes(u.email)) {
@@ -711,6 +724,7 @@ export function AuthProvider({ children }) {
   // instead) - signs out of the half-finished Google session entirely.
   async function cancelGoogleProfileSetup() {
     sessionStorage.removeItem('med101GoogleIntent');
+    sessionStorage.removeItem('med101GoogleFresh');
     setNeedsGoogleProfileSetup(false);
     await signOut(auth);
   }
