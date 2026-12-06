@@ -356,14 +356,12 @@ export function AuthProvider({ children }) {
       if (u) {
         setAuthMessage(null);
 
-        // Google can now also be used to CREATE a MED101 account. A
-        // Google account with no MED101 profile yet is either (a) an
-        // in-progress Google signup - the "Continue with Google" button
-        // on Create Account sets med101GoogleIntent = 'signup' before
-        // the redirect - in which case we keep them signed in and let
-        // AuthScreen collect username + year/semester, or (b) a plain
-        // login attempt on a Google account that never created a MED101
-        // account, which still gets signed back out as before.
+        // A Google account with no MED101 profile yet always continues to the
+        // "finish setting up" step (username + year/semester), whether the
+        // student pressed Continue with Google on Login or on Create Account:
+        // AuthScreen shows that form, with a way back for anyone who picked the
+        // wrong Google account. Admin addresses never get a student profile
+        // this way - they still sign in with their two-step login.
         const isGoogleUser = u.providerData?.some(
           (provider) => provider.providerId === 'google.com'
         );
@@ -374,23 +372,19 @@ export function AuthProvider({ children }) {
           );
 
           if (!googleProfileSnap.exists()) {
-            const intent = sessionStorage.getItem('med101GoogleIntent');
-
-            if (intent === 'signup') {
-              // Deliberately NOT cleared yet - if the page reloads while
-              // they're on the "finish setting up" form, this lets that
-              // form reappear instead of silently signing them out.
-              setNeedsGoogleProfileSetup(true);
-              setUser(u);
-              setLoading(false);
+            if (ADMIN_EMAILS.includes(u.email)) {
+              sessionStorage.removeItem('med101GoogleIntent');
+              await signOut(auth);
+              setAuthMessage(
+                'Admin accounts sign in with email, password and the two-step code.'
+              );
               return;
             }
 
-            sessionStorage.removeItem('med101GoogleIntent');
-            await signOut(auth);
-            setAuthMessage(
-              'No MED101 account was found for this Google account. Please create your MED101 account first, then use Continue with Google to sign in.'
-            );
+            sessionStorage.setItem('med101GoogleIntent', 'signup');
+            setNeedsGoogleProfileSetup(true);
+            setUser(u);
+            setLoading(false);
             return;
           }
 
