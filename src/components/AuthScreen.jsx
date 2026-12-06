@@ -495,7 +495,7 @@ export default function AuthScreen() {
                   className="auth-input"
                   value={gUsername}
                   onChange={(e) => setGUsername(e.target.value)}
-                  placeholder="e.g. dr_vijay"
+                  placeholder="e.g. dr_alex"
                   autoComplete="username"
                   autoFocus
                 />
@@ -734,7 +734,7 @@ export default function AuthScreen() {
                     className="auth-input"
                     value={username}
                     onChange={(e) => setUsername(e.target.value)}
-                    placeholder="e.g. dr_vijay"
+                    placeholder="e.g. dr_alex"
                     autoComplete="username"
                   />
 

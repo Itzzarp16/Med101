@@ -2,33 +2,6 @@ import { LegalPageFrame, Block } from './LegalKit';
 
 // Public, no-auth route (see main.jsx) - needs to be reachable
 // without signing in.
-function InstagramIcon() {
-  return (
-    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <rect x="3" y="3" width="18" height="18" rx="5" />
-      <circle cx="12" cy="12" r="4" />
-      <circle cx="17.5" cy="6.5" r="0.6" fill="currentColor" />
-    </svg>
-  );
-}
-
-function Person({ photo, alt, role, name, about, handle, href }) {
-  return (
-    <div className="lp-person">
-      <img src={photo} alt={alt} loading="lazy" />
-      <div>
-        <div className="lp-role">{role}</div>
-        {name && <h3 className="lp-name">{name}</h3>}
-        {about && <p className="lp-about">{about}</p>}
-        <a className="lp-ig" href={href} target="_blank" rel="noopener noreferrer">
-          <InstagramIcon />
-          @{handle}
-        </a>
-      </div>
-    </div>
-  );
-}
-
 // "Made by" credit: deliberately has no photo, real name or social handle.
 function MadeBy() {
   return (
@@ -57,36 +30,6 @@ export default function AboutUs() {
       lead="Learn. Practice. Improve."
     >
       <MadeBy />
-
-      <div className="lp-people">
-        <Person
-          photo="/about-vijay.jpg"
-          alt="Vijay Yadav"
-          role="Website manager"
-          name="Vijay Yadav"
-          about="Currently manages the website."
-          handle="vijay.isdope"
-          href="https://www.instagram.com/vijay.isdope?stkn=MXFreWFmb2t5bTkzeA=="
-        />
-        <Person
-          photo="/about-babu.jpg"
-          alt="OmBabu Gupta"
-          role="Supervisor"
-          name="OmBabu Gupta"
-          about="Supervises the website."
-          handle="omgupta_diaries"
-          href="https://www.instagram.com/omgupta_diaries"
-        />
-        <Person
-          photo="/about-friend.jpg"
-          alt="Aaditya Singh"
-          role="Quality assurance"
-          name="Aaditya Singh"
-          about="Hunts down bugs on the site so you don't have to."
-          handle="walker101z"
-          href="https://www.instagram.com/walker101z"
-        />
-      </div>
 
       <Block title="Our Journey">
         <p className="lp-quote">
