@@ -1,6 +1,7 @@
 import {
   doc, getDoc, setDoc, updateDoc, deleteDoc, runTransaction,
   collection, query, where, getDocs, onSnapshot, serverTimestamp, writeBatch,
+  orderBy, limit, Timestamp,
 } from 'firebase/firestore';
 import { auth, db } from './firebase';
 import { makeInvoiceNo } from './invoiceNumber';
@@ -579,7 +580,7 @@ function computePremiumFromCodeDocs(allDocs, config) {
       durationDays,
       invoiceNo: data.invoiceNo || null,
       active: untilMs > Date.now(),
-      source: data.grantedByAdmin ? 'admin' : data.grantedFree ? 'free' : 'paid',
+      source: data.grantedByAdmin ? 'admin' : data.redeemedCode ? 'code' : data.grantedFree ? 'free' : 'paid',
     });
 
     if (!latest || untilMs > latest) {
@@ -737,5 +738,80 @@ export async function activateFreeSemester() {
   if (!response.ok) {
     throw new Error(body.error || 'Could not activate free access.');
   }
+  return body;
+}
+
+
+// ── Admin-generated Maxx codes ───────────────────────────────────────────
+// Created in Admin portal -> Redeem codes (redeemCodes collection, admin-only). A student
+// redeems one through redeemPromoCode(), which goes via api/activate-free-semester.py: the
+// server counts the use and issues the student's subscription in one transaction.
+
+function generatePromoCode() {
+  const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+  const bytes = new Uint8Array(8);
+  crypto.getRandomValues(bytes);
+  let code = 'MAXX-';
+  for (let i = 0; i < 8; i++) code += alphabet[bytes[i] % alphabet.length];
+  return code;
+}
+
+// quantity separate codes, each usable maxUses times (1 = single-use). yearSemester null =
+// every semester. validUntil (Date or null) = last day the code can be redeemed.
+export async function createRedeemCodes({ quantity = 1, durationDays, yearSemester = null, maxUses = 1, note = '', validUntil = null }) {
+  const qty = Math.max(1, Math.min(100, Math.floor(Number(quantity) || 1)));
+  const days = Math.floor(Number(durationDays));
+  const uses = Math.max(1, Math.min(10000, Math.floor(Number(maxUses) || 1)));
+  if (!days || days < 1 || days > 3650) throw new Error('Enter how many days of Maxx the code gives (1 to 3650).');
+
+  const created = [];
+  for (let i = 0; i < qty; i++) {
+    let code = null;
+    for (let attempt = 0; attempt < 5 && !code; attempt++) {
+      const candidate = generatePromoCode();
+      const clash = await getDoc(doc(db, 'redeemCodes', candidate));
+      if (!clash.exists()) code = candidate;
+    }
+    if (!code) throw new Error('Could not generate a unique code - try again.');
+    await setDoc(doc(db, 'redeemCodes', code), {
+      durationDays: days,
+      yearSemester: yearSemester || null,
+      maxUses: uses,
+      usedCount: 0,
+      redeemedBy: [],
+      note: String(note || '').trim().slice(0, 120),
+      validUntil: validUntil ? Timestamp.fromDate(validUntil) : null,
+      createdAt: serverTimestamp(),
+      createdBy: auth.currentUser?.uid || null,
+    });
+    created.push(code);
+  }
+  return created;
+}
+
+export function subscribeToRedeemCodes(callback) {
+  return onSnapshot(
+    query(collection(db, 'redeemCodes'), orderBy('createdAt', 'desc'), limit(300)),
+    (snap) => callback(snap.docs.map((d) => ({ code: d.id, ...d.data() }))),
+    (e) => { console.warn('Could not read redeem codes:', e); callback([]); },
+  );
+}
+
+// Students who already redeemed keep their access; this only stops further use.
+export async function deleteRedeemCode(code) {
+  await deleteDoc(doc(db, 'redeemCodes', code));
+}
+
+// Student side: redeem an admin-generated code. Resolves with { durationDays, yearSemester }.
+export async function redeemPromoCode(rawCode) {
+  const idToken = await auth.currentUser?.getIdToken();
+  if (!idToken) throw new Error('You need to be signed in.');
+  const response = await fetch('/api/activate-free-semester', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${idToken}` },
+    body: JSON.stringify({ code: rawCode }),
+  });
+  const body = await response.json().catch(() => ({}));
+  if (!response.ok) throw new Error(body.error || 'Could not redeem that code.');
   return body;
 }

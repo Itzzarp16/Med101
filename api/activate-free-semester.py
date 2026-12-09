@@ -31,10 +31,19 @@ already issued for that semester is deleted - saveSubscriptionConfig()
 in src/lib/subscription.js does that at the moment the admin saves the
 new price, so free access lasts only while the price is 0.
 
+Also handles admin-generated Maxx codes (POST body {"code": "MAXX-XXXXXXXX"}),
+in this same file because the Hobby plan allows only 12 functions. Codes live in
+redeemCodes/{code} (admin-only, written from Admin portal -> Redeem codes). A student
+redeems one here: the code's use is counted and an activationCodes doc is created for
+them in ONE transaction (so a single-use code can never be redeemed twice), then the
+Premium screen picks it up live like any other subscription. Wrong guesses are
+throttled per account.
+
 Required env vars: same as api/request-my-data-export.py -
   FIREBASE_PROJECT_ID, FIREBASE_CLIENT_EMAIL, FIREBASE_PRIVATE_KEY
 """
 
+import datetime as dt
 import json
 import os
 import re
@@ -43,6 +52,7 @@ from http.server import BaseHTTPRequestHandler
 
 import firebase_admin
 from firebase_admin import credentials, auth as fb_auth, firestore
+from google.cloud import firestore as gcf  # transactional / Increment / ArrayUnion
 
 ALLOWED_ORIGINS = {'https://med101.space', 'https://www.med101.space'}
 
@@ -61,6 +71,92 @@ FREE_GRANT_DURATION_DAYS = 30
 # actual amount; a fuller label like "Contact admin" or "₹299/3 months"
 # is never auto-interpreted as free even if it happens to contain a 0.
 _BARE_AMOUNT_RE = re.compile(r'^₹?(\d+(\.\d+)?)$')
+
+# Wrong-code throttle: this many misses inside the window locks redeeming for the rest of it.
+REDEEM_MAX_FAILS = 8
+REDEEM_WINDOW = dt.timedelta(minutes=15)
+_CODE_RE = re.compile(r'^[A-Z0-9-]{6,40}$')
+
+
+class RedeemError(Exception):
+    def __init__(self, status, message, counts_as_miss=True):
+        super().__init__(message)
+        self.status = status
+        self.message = message
+        self.counts_as_miss = counts_as_miss
+
+
+def _normalize_code(raw):
+    return re.sub(r'\s+', '', str(raw or '')).upper()
+
+
+def redeem_code(db, uid, raw_code, now=None):
+    """Redeems an admin-generated code for `uid`. Returns the response dict or raises RedeemError."""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    code = _normalize_code(raw_code)
+
+    attempts_ref = db.collection('redeemAttempts').document(uid)
+    attempts = (attempts_ref.get().to_dict() or {})
+    start = attempts.get('windowStart')
+    fails = int(attempts.get('fails') or 0)
+    in_window = bool(start) and (now - start) < REDEEM_WINDOW
+    if in_window and fails >= REDEEM_MAX_FAILS:
+        raise RedeemError(429, 'Too many wrong codes. Please wait a few minutes and try again.', False)
+
+    def note_miss():
+        attempts_ref.set({
+            'fails': (fails + 1) if in_window else 1,
+            'windowStart': start if in_window else now,
+        })
+
+    try:
+        if not _CODE_RE.match(code):
+            raise RedeemError(400, "That code isn't valid. Check it and try again.")
+
+        code_ref = db.collection('redeemCodes').document(code)
+        act_ref = db.collection('activationCodes').document()
+
+        @gcf.transactional
+        def run(tx):
+            snap = code_ref.get(transaction=tx)
+            if not snap.exists:
+                raise RedeemError(404, "That code doesn't exist. Check it and try again.")
+            d = snap.to_dict() or {}
+            valid_until = d.get('validUntil')
+            if valid_until is not None and valid_until < now:
+                raise RedeemError(400, 'This code has expired.', False)
+            if uid in (d.get('redeemedBy') or []):
+                raise RedeemError(400, "You've already used this code.", False)
+            max_uses = int(d.get('maxUses') or 1)
+            if int(d.get('usedCount') or 0) >= max_uses:
+                raise RedeemError(400, 'This code has already been used.', False)
+            duration = int(d.get('durationDays') or 0)
+            if duration <= 0:
+                raise RedeemError(400, "That code isn't valid.")
+            semester = d.get('yearSemester') or None
+            tx.update(code_ref, {
+                'usedCount': gcf.Increment(1),
+                'redeemedBy': gcf.ArrayUnion([uid]),
+                'lastRedeemedAt': gcf.SERVER_TIMESTAMP,
+            })
+            tx.set(act_ref, {
+                'uid': uid,
+                'durationDays': duration,
+                **({'yearSemester': semester} if semester else {}),
+                'used': True,
+                'usedBy': uid,
+                'usedAt': gcf.SERVER_TIMESTAMP,
+                'createdAt': gcf.SERVER_TIMESTAMP,
+                'redeemedCode': code,
+            })
+            return {'activated': True, 'durationDays': duration, 'yearSemester': semester}
+
+        return run(db.transaction())
+    except RedeemError as e:
+        if e.counts_as_miss:
+            note_miss()
+        raise
+
 
 _app = None
 
@@ -140,6 +236,21 @@ class handler(BaseHTTPRequestHandler):
             return self._send(401, {'error': 'Invalid session.'})
 
         db = firestore.client()
+
+        # Admin-generated Maxx code: {"code": "..."} in the body.
+        try:
+            length = int(self.headers.get('Content-Length') or 0)
+            body = json.loads(self.rfile.read(length)) if length else {}
+        except Exception:
+            body = {}
+        if isinstance(body, dict) and 'code' in body:
+            try:
+                return self._send(200, redeem_code(db, uid, body.get('code')))
+            except RedeemError as e:
+                return self._send(e.status, {'error': e.message})
+            except Exception as e:
+                print('redeem failed:', e)
+                return self._send(500, {'error': 'Could not redeem that code right now. Please try again.'})
 
         try:
             user_snap = db.collection('users').document(uid).get()

@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { useAuth } from '../lib/AuthContext';
 import {
   subscribeToSubscriptionConfig, submitPaymentRequest, subscribeToMyPaymentRequests,
-  redeemActivationCode, subscribeToMyPremiumStatus, activateFreeSemester,
+  redeemActivationCode, redeemPromoCode, subscribeToMyPremiumStatus, activateFreeSemester,
   premiumCoversSemester, SEMESTER_LABELS,
 } from '../lib/subscription';
 import { playTapSound } from '../lib/sounds';
@@ -69,6 +69,7 @@ function extractAmount(label) {
 
 const SOURCE_NOTE = {
   admin: 'Granted by an admin',
+  code: 'Activated with a code',
   free: 'Free access',
   paid: null,
 };
@@ -362,7 +363,13 @@ export default function PremiumScreen({ onBack }) {
     if (!rawCode.trim()) return;
     setRedeeming(true);
     try {
-      await redeemActivationCode(user.uid, rawCode);
+      try {
+        await redeemActivationCode(user.uid, rawCode);
+      } catch (personalErr) {
+        // Not one of this student's own codes: try an admin-generated Maxx code.
+        if (!/doesn't exist or isn't yours/i.test(personalErr?.message || '')) throw personalErr;
+        await redeemPromoCode(rawCode);
+      }
       setRedeemMsg({ text: 'Med101 Maxx activated! Enjoy full access.', type: 'success' });
       setCode('');
       setShowThankYou(true);
@@ -599,14 +606,14 @@ export default function PremiumScreen({ onBack }) {
             </div>
           )}
 
-          {payFlowVisible && !hasPendingRequest && config?.activationMethod === 'code' && (
+          {payFlowVisible && (
             <form className="glass pm-card pm-form" onSubmit={handleRedeem}>
               <div className="pm-card-title">Have an activation code?</div>
               <input
                 className="auth-input pm-mono pm-upper"
                 value={code}
                 onChange={(e) => setCode(e.target.value)}
-                placeholder="MED-XXXXXXXX" aria-label="Activation code"
+                placeholder="MAXX-XXXXXXXX" aria-label="Activation code"
               />
               <button className="btn-glow std-save-btn" type="submit" disabled={redeeming}>
                 {redeeming ? 'Activating…' : 'Activate'}

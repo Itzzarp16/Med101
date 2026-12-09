@@ -100,7 +100,7 @@ export default function AdminSubscribersScreen({ onBack, hideBack = false }) {
   const q = search.trim().toLowerCase();
   const shown = q
     ? active.filter((c) =>
-        [c.studentName, c.studentEmail, c.code, c.phone, c.utr, c.bankingName, SEMESTER_LABELS[c.yearSemester] || 'all semesters']
+        [c.studentName, c.studentEmail, c.code, c.redeemedCode, c.phone, c.utr, c.bankingName, SEMESTER_LABELS[c.yearSemester] || 'all semesters']
           .some((v) => String(v || '').toLowerCase().includes(q)))
     : active;
 
@@ -172,6 +172,7 @@ export default function AdminSubscribersScreen({ onBack, hideBack = false }) {
                 {c.bankingName && <div><dt>Paid as</dt><dd>{c.bankingName}</dd></div>}
                 {c.phone && <div><dt>Phone</dt><dd>{c.phone}</dd></div>}
                 {c.utr && <div><dt>UTR</dt><dd className="mono">{c.utr}</dd></div>}
+                {c.redeemedCode && <div><dt>Maxx code used</dt><dd className="mono">{c.redeemedCode}</dd></div>}
                 {c.invoiceNo && <div><dt>Invoice</dt><dd className="mono">{c.invoiceNo}</dd></div>}
                 <div><dt>Semester</dt><dd>{SEMESTER_LABELS[c.yearSemester] || 'All semesters'}</dd></div>
                 <div><dt>Code</dt><dd className="mono">{c.code}</dd></div>

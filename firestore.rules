@@ -210,6 +210,15 @@ service cloud.firestore {
                     && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['used', 'usedAt', 'usedBy']);
     }
 
+    // ── redeemCodes/{code} ──────────────────────────────────────
+    // Admin-generated Maxx codes (Admin portal -> Redeem codes). Students never
+    // read or write these: they redeem through api/activate-free-semester.py,
+    // which counts the use and creates the student's activationCodes doc in one
+    // server-side transaction.
+    match /redeemCodes/{code} {
+      allow read, write: if isAdmin();
+    }
+
     // ── rooms/{code} ────────────────────────────────────────────
     // Challenge Rooms: any signed-in student can create a room (the
     // host's uid must match their own auth uid), and any signed-in
