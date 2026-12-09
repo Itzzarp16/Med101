@@ -363,12 +363,21 @@ export default function PremiumScreen({ onBack }) {
     if (!rawCode.trim()) return;
     setRedeeming(true);
     try {
-      try {
-        await redeemActivationCode(user.uid, rawCode);
-      } catch (personalErr) {
-        // Not one of this student's own codes: try an admin-generated Maxx code.
-        if (!/doesn't exist or isn't yours/i.test(personalErr?.message || '')) throw personalErr;
+      if (rawCode.trim().toUpperCase().startsWith('MAXX-')) {
+        // Admin-generated Maxx code: redeemed on the server.
         await redeemPromoCode(rawCode);
+      } else {
+        try {
+          await redeemActivationCode(user.uid, rawCode);
+        } catch (personalErr) {
+          // Reading a code that doesn't exist comes back as "permission denied", and a code
+          // that isn't theirs as "doesn't exist or isn't yours": either way, try it as a
+          // Maxx code (the server answers with a clear message if that fails too).
+          const notPersonal = personalErr?.code === 'permission-denied'
+            || /doesn't exist or isn't yours|insufficient permissions/i.test(personalErr?.message || '');
+          if (!notPersonal) throw personalErr;
+          await redeemPromoCode(rawCode);
+        }
       }
       setRedeemMsg({ text: 'Med101 Maxx activated! Enjoy full access.', type: 'success' });
       setCode('');
