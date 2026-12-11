@@ -4,6 +4,7 @@ import TopBar from './components/TopBar';
 import GuestBar from './components/GuestBar';
 import LoginRequiredModal from './components/LoginRequiredModal';
 import { getDeviceId } from './lib/deviceId';
+import { getLeaveGuard } from './lib/leaveGuard';
 import { OPENED_DIRECT, canUseHandoffHere, directLoginRequested, fetchHandoffEnabled, startHandoffLogin } from './lib/authHandoff';
 import Dashboard from './components/Dashboard';
 import SlideStack from './components/SlideStack';
@@ -297,6 +298,7 @@ export default function App() {
   // the two animations never stack.
   const SLIDE_STACK_SCREENS = ['dashboard', 'subtopic', 'mode', 'quiz', 'subject-soon'];
   const screenRef = useRef(screen);
+  const ignoreNextPopRef = useRef(false);
   useEffect(() => { screenRef.current = screen; }, [screen]);
 
   function changeScreen(next, apply) {
@@ -318,6 +320,18 @@ export default function App() {
       ''
     );
     function onPopState(e) {
+      // Our own history.go(1) below fires one more popstate: ignore it.
+      if (ignoreNextPopRef.current) { ignoreNextPopRef.current = false; return; }
+      // A quiz in progress asks "Do you want to leave?" first: step forward again (undo
+      // the back gesture) and let the quiz open its pop-up. OK then goes back for real.
+      const guard = getLeaveGuard();
+      if (guard) {
+        ignoreNextPopRef.current = true;
+        setTimeout(() => { ignoreNextPopRef.current = false; }, 700);
+        window.history.go(1);
+        guard();
+        return;
+      }
       document.documentElement.dataset.nav = 'back'; // drives the slide direction (tokens.css)
       const state = e.state || { screen: 'dashboard' };
       changeScreen(state.screen, () => {

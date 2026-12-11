@@ -15,6 +15,8 @@ import ReportQuestionModal from './ReportQuestionModal';
 import { saveCloudSnapshot, deleteCloudSnapshot } from '../lib/quizResumeCloud';
 import './QuizScreen.css';
 import QImage from './QImage';
+import LeaveConfirmModal from './LeaveConfirmModal';
+import { setLeaveGuard } from '../lib/leaveGuard';
 
 const LABELS = ['A', 'B', 'C', 'D', 'E'];
 
@@ -184,6 +186,25 @@ export default function QuizScreen({ guest = false, onSignIn, mainSubject, topic
   const q = quizQuestions[cur];
   const total = quizQuestions.length;
   const answeredCount = answers.filter((a) => a !== -1).length;
+
+  // Leaving a quiz that has answers in it asks "Do you want to leave?" first - for the
+  // back arrow here and for the phone's back gesture (see leaveGuard.js / App popstate).
+  const [confirmLeave, setConfirmLeave] = useState(false);
+  const inProgress = !finished && answeredCount > 0;
+  useEffect(() => {
+    if (!inProgress) return undefined;
+    setLeaveGuard(() => setConfirmLeave(true));
+    return () => setLeaveGuard(null);
+  }, [inProgress]);
+  function requestLeave() {
+    if (inProgress) setConfirmLeave(true);
+    else onExit();
+  }
+  const leaveNote = roomCode || mock
+    ? ''
+    : guest
+      ? "Your answers won't be saved. Create a free account to keep your progress."
+      : 'Your progress is saved, so you can continue later.';
   const correctCount = answers.filter((a, i) => a >= 0 && a === quizQuestions[i].c).length;
   const scoreBase = mock ? total : answeredCount;
   const pct = scoreBase ? Math.round((correctCount / scoreBase) * 100) : 0;
@@ -915,10 +936,17 @@ export default function QuizScreen({ guest = false, onSignIn, mainSubject, topic
   return (
     <div className="screen-quiz" onTouchStart={onSwipeStart} onTouchEnd={onSwipeEnd}>
       <MascotCheer cheer={cheer} />
+      {confirmLeave && (
+        <LeaveConfirmModal
+          note={leaveNote}
+          onCancel={() => setConfirmLeave(false)}
+          onConfirm={() => { setConfirmLeave(false); setLeaveGuard(null); onExit(); }}
+        />
+      )}
       {/* Compact top row - back, mode label, stopwatch (or room countdown), score */}
       <div className="qtop">
         <div className="qtop-inner">
-          <button className="qtop-back" onClick={() => { playTapSound(); onExit(); }} aria-label="Back">←</button>
+          <button className="qtop-back" onClick={() => { playTapSound(); requestLeave(); }} aria-label="Back">←</button>
           <div className="qtop-mode">
             <div className="qtop-subject">{mainSubject}</div>
             <div className="qtop-topic">{roomCode ? `👥 Room ${roomCode}` : mock ? '🎓 Mock Exam' : (topic || 'All Topics')}</div>
