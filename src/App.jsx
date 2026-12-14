@@ -5,6 +5,7 @@ import GuestBar from './components/GuestBar';
 import LoginRequiredModal from './components/LoginRequiredModal';
 import { getDeviceId } from './lib/deviceId';
 import { getLeaveGuard } from './lib/leaveGuard';
+import { setTrialSilence } from './lib/sounds';
 import { OPENED_DIRECT, canUseHandoffHere, directLoginRequested, fetchHandoffEnabled, startHandoffLogin } from './lib/authHandoff';
 import Dashboard from './components/Dashboard';
 import SlideStack from './components/SlideStack';
@@ -244,6 +245,8 @@ export default function App() {
     try { return localStorage.getItem('med101_guest_semester') || null; } catch { return null; }
   });
   useEffect(() => { if (user) { setShowAuth(false); setGateFor(null); } }, [user]);
+  // Trial mode (no account yet) is silent.
+  useEffect(() => { setTrialSilence(!loading && !user); }, [loading, user]);
   useEffect(() => { if (kickedMessage) setShowAuth(true); }, [kickedMessage]);
   // A visitor can only ever be on the dashboard (a restored/old screen is reset).
   useEffect(() => {
