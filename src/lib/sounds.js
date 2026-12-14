@@ -9,19 +9,19 @@ function isMuted() {
 }
 export { isMuted };
 
-// Trial mode (visitors without an account): no sounds at all - taps, answers or the
-// result sound. App turns this on while nobody is signed in. Separate from the
+// Trial mode (visitors without an account): every normal sound still plays (taps, right and
+// wrong answers) but NOT the result sound at the end (the clip picked by score, e.g. above
+// 90% or below 50%). App turns this on while nobody is signed in. Separate from the
 // student's own mute setting, which it never touches.
 let trialSilence = false;
 export function setTrialSilence(on) { trialSilence = !!on; }
-function silent() { return trialSilence || isMuted(); }
 
 export function setMuted(muted) {
   localStorage.setItem('med101_soundMuted', muted ? '1' : '0');
 }
 
 function getCtx() {
-  if (silent()) return null;
+  if (isMuted()) return null;
   if (!audioCtx) {
     const AC = window.AudioContext || window.webkitAudioContext;
     if (AC) audioCtx = new AC();
@@ -103,7 +103,7 @@ function clipForPct(pct) {
 }
 
 export function playAppreciationSound(pct) {
-  if (silent()) return;
+  if (trialSilence || isMuted()) return;
   const tier = clipForPct(pct);
   const audio = new Audio(`/sounds/${tier.file}`);
   audio.volume = 0.85;

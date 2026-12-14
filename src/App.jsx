@@ -245,7 +245,7 @@ export default function App() {
     try { return localStorage.getItem('med101_guest_semester') || null; } catch { return null; }
   });
   useEffect(() => { if (user) { setShowAuth(false); setGateFor(null); } }, [user]);
-  // Trial mode (no account yet) is silent.
+  // Trial mode (no account yet): no result sound at the end (see sounds.js).
   useEffect(() => { setTrialSilence(!loading && !user); }, [loading, user]);
   useEffect(() => { if (kickedMessage) setShowAuth(true); }, [kickedMessage]);
   // A visitor can only ever be on the dashboard (a restored/old screen is reset).
