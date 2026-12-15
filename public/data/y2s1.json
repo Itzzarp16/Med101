@@ -45,7 +45,7 @@
       "desc": "Content coming soon",
       "accent": "#2dd4bf"
     },
-    "Physiology": {
+    "Physiology (new 1000 questions)": {
       "emoji": "🧠",
       "desc": "1000 MCQs · Blood, Heart, Circulation, Respiration, Digestion, Metabolism, Excretion",
       "accent": "var(--cyan)"
@@ -526,14 +526,14 @@
     "Electrolyte and water balance": "Clinical Biochemistry",
     "Acid-base balance and pH": "Clinical Biochemistry",
     "Mineral metabolism and abnormalities": "Clinical Biochemistry",
-    "Physiology: Blood": "Physiology",
-    "Physiology: Heart": "Physiology",
-    "Physiology: Circulation": "Physiology",
-    "Physiology: Respiration": "Physiology",
-    "Physiology: Aviation, Space & Diving": "Physiology",
-    "Physiology: Digestion": "Physiology",
-    "Physiology: Metabolism & Thermoregulation": "Physiology",
-    "Physiology: Excretion": "Physiology"
+    "Physiology: Blood": "Physiology (new 1000 questions)",
+    "Physiology: Heart": "Physiology (new 1000 questions)",
+    "Physiology: Circulation": "Physiology (new 1000 questions)",
+    "Physiology: Respiration": "Physiology (new 1000 questions)",
+    "Physiology: Aviation, Space & Diving": "Physiology (new 1000 questions)",
+    "Physiology: Digestion": "Physiology (new 1000 questions)",
+    "Physiology: Metabolism & Thermoregulation": "Physiology (new 1000 questions)",
+    "Physiology: Excretion": "Physiology (new 1000 questions)"
   },
   "questions": [
     {
