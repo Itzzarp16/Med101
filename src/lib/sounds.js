@@ -104,7 +104,7 @@ function clipForPct(pct) {
 
 // Synthesized applause for top scores (no audio file needed): lots of tiny band-passed
 // noise bursts (individual claps) whose density swells and then fades, over a faint
-// crowd-noise bed. Plays alongside the "Waah" clip for results above 90%.
+// crowd-noise bed. For results above 90% it is randomly chosen instead of the "Waah" clip.
 function playApplause(startDelay = 0.35, duration = 4) {
   const ctx = getCtx();
   if (!ctx) return;
@@ -160,12 +160,15 @@ function playApplause(startDelay = 0.35, duration = 4) {
 export function playAppreciationSound(pct) {
   if (trialSilence || isMuted()) return;
   const tier = clipForPct(pct);
+  // Top scores (90%+): randomly either the "Waah + clap" clip or a round of applause on its own.
+  if (tier.min >= 90 && Math.random() < 0.5) {
+    playApplause(0, 4.5);
+    return;
+  }
   const audio = new Audio(`/sounds/${tier.file}`);
   audio.volume = 0.85;
   // If the clip for this tier hasn't been uploaded yet, fail quietly
   // instead of throwing a console error the student would never see
   // the point of.
   audio.play().catch(() => {});
-  // Above 90%: add a round of applause on top of the clip.
-  if (tier.min >= 90) playApplause();
 }
