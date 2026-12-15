@@ -98,6 +98,8 @@ const APPRECIATION_CLIPS = [
   { min: 0, file: 'faah.mp3' },         // <=50% - "Faah"
 ];
 
+const FAIL_CLIPS = ['faah.mp3', 'fail-wah-wah.mp3', 'fail-no-luck.mp3', 'fail-fanfare.mp3'];
+
 function clipForPct(pct) {
   return APPRECIATION_CLIPS.find((tier) => pct >= tier.min) || APPRECIATION_CLIPS[APPRECIATION_CLIPS.length - 1];
 }
@@ -107,7 +109,9 @@ export function playAppreciationSound(pct) {
   const tier = clipForPct(pct);
   // Top scores (90%+): randomly either the "Waah + clap" clip or the crowd cheer/clapping clip
   // (first 5 seconds of a recording, trimmed in /public/sounds/cheer.mp3).
-  const file = tier.min >= 90 && Math.random() < 0.5 ? 'cheer.mp3' : tier.file;
+  let file = tier.min >= 90 && Math.random() < 0.5 ? 'cheer.mp3' : tier.file;
+  // Below 50%: pick one of the "fail" clips at random (the original "Faah" plus three more).
+  if (tier.min === 0) file = FAIL_CLIPS[Math.floor(Math.random() * FAIL_CLIPS.length)];
   const audio = new Audio(`/sounds/${file}`);
   audio.volume = 0.85;
   // If the clip for this tier hasn't been uploaded yet, fail quietly
