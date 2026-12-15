@@ -868,7 +868,7 @@ export default function QuizScreen({ guest = false, onSignIn, mainSubject, topic
                 <div key={i} className="results-review-card" style={{ borderLeftColor: borderColor }}>
                   <div className="results-review-card-head">
                     <span className="results-review-qnum">
-                      {i + 1}. {qq.s}{timeS != null && <span className="results-review-time"> · ⏱ {timeS}s</span>}
+                      {qq.n ?? i + 1}. {qq.s}{timeS != null && <span className="results-review-time"> · ⏱ {timeS}s</span>}
                     </span>
                     <span className="results-review-status">
                       {isSkipped ? '⏭️' : isCorrect ? '✅' : '❌'}
@@ -1096,7 +1096,7 @@ export default function QuizScreen({ guest = false, onSignIn, mainSubject, topic
         {/* Question card */}
         <div className={`q-card q-enter q-enter-${qDirRef.current}`} key={`q-${cur}`}>
           <div className="q-card-top">
-            <span className="q-card-id"><span className="q-num">Q{cur + 1}</span><span className="badge badge-cyan">{q.s}</span></span>
+            <span className="q-card-id"><span className="q-num">Q{q.n ?? cur + 1}</span><span className="badge badge-cyan">{q.s}</span></span>
             <span className="q-card-actions">
             <button
               onClick={toggleFlag}

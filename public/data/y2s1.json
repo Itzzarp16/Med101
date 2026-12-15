@@ -31236,7 +31236,7 @@
         "End-diastolic volume x ejection fraction x heart rate squared"
       ],
       "c": 1,
-      "n": 1
+      "n": 129
     },
     {
       "s": "Physiology: Heart",
@@ -31248,7 +31248,7 @@
         "3500 ml/min"
       ],
       "c": 2,
-      "n": 2
+      "n": 130
     },
     {
       "s": "Physiology: Heart",
@@ -31260,7 +31260,7 @@
         "90%"
       ],
       "c": 1,
-      "n": 3
+      "n": 131
     },
     {
       "s": "Physiology: Heart",
@@ -31272,7 +31272,7 @@
         "A weakened heart"
       ],
       "c": 3,
-      "n": 4
+      "n": 132
     },
     {
       "s": "Physiology: Heart",
@@ -31284,7 +31284,7 @@
         "End-diastolic volume / stroke volume"
       ],
       "c": 1,
-      "n": 5
+      "n": 133
     },
     {
       "s": "Physiology: Heart",
@@ -31296,7 +31296,7 @@
         "150 ml"
       ],
       "c": 1,
-      "n": 6
+      "n": 134
     },
     {
       "s": "Physiology: Heart",
@@ -31308,7 +31308,7 @@
         "End-systolic volume"
       ],
       "c": 2,
-      "n": 7
+      "n": 135
     },
     {
       "s": "Physiology: Heart",
@@ -31320,7 +31320,7 @@
         "25 ml"
       ],
       "c": 1,
-      "n": 8
+      "n": 136
     },
     {
       "s": "Physiology: Heart",
@@ -31332,7 +31332,7 @@
         "They are equal"
       ],
       "c": 1,
-      "n": 9
+      "n": 137
     },
     {
       "s": "Physiology: Heart",
@@ -31344,7 +31344,7 @@
         "Pulmonary and tricuspid"
       ],
       "c": 2,
-      "n": 10
+      "n": 138
     },
     {
       "s": "Physiology: Heart",
@@ -31356,7 +31356,7 @@
         "Semilunar valves only"
       ],
       "c": 1,
-      "n": 11
+      "n": 139
     },
     {
       "s": "Physiology: Heart",
@@ -31368,7 +31368,7 @@
         "Rapid ventricular filling"
       ],
       "c": 0,
-      "n": 12
+      "n": 140
     },
     {
       "s": "Physiology: Heart",
@@ -31380,7 +31380,7 @@
         "The mitral valve opens"
       ],
       "c": 1,
-      "n": 13
+      "n": 141
     },
     {
       "s": "Physiology: Heart",
@@ -31392,7 +31392,7 @@
         "Ventricular relaxation begins"
       ],
       "c": 1,
-      "n": 14
+      "n": 142
     },
     {
       "s": "Physiology: Heart",
@@ -31404,7 +31404,7 @@
         "Opening of the A-V valves"
       ],
       "c": 0,
-      "n": 15
+      "n": 143
     },
     {
       "s": "Physiology: Heart",
@@ -31416,7 +31416,7 @@
         "Isovolumic relaxation"
       ],
       "c": 2,
-      "n": 16
+      "n": 144
     },
     {
       "s": "Physiology: Heart",
@@ -31428,7 +31428,7 @@
         "The P wave"
       ],
       "c": 0,
-      "n": 17
+      "n": 145
     },
     {
       "s": "Physiology: Heart",
@@ -31440,7 +31440,7 @@
         "The A-V valves close"
       ],
       "c": 0,
-      "n": 18
+      "n": 146
     },
     {
       "s": "Physiology: Heart",
@@ -31452,7 +31452,7 @@
         "Ejection"
       ],
       "c": 1,
-      "n": 19
+      "n": 147
     },
     {
       "s": "Physiology: Heart",
@@ -31464,7 +31464,7 @@
         "P-R interval divided by 60"
       ],
       "c": 0,
-      "n": 20
+      "n": 148
     },
     {
       "s": "Physiology: Heart",
@@ -31476,7 +31476,7 @@
         "40 beats/min"
       ],
       "c": 3,
-      "n": 21
+      "n": 149
     },
     {
       "s": "Physiology: Heart",
@@ -31488,7 +31488,7 @@
         "A patient with hyperthyroidism"
       ],
       "c": 0,
-      "n": 22
+      "n": 150
     },
     {
       "s": "Physiology: Heart",
@@ -31500,7 +31500,7 @@
         "80 beats/min"
       ],
       "c": 2,
-      "n": 23
+      "n": 151
     },
     {
       "s": "Physiology: Heart",
@@ -31512,7 +31512,7 @@
         "Its sarcoplasmic reticulum is less developed and the T tubule system stores calcium"
       ],
       "c": 3,
-      "n": 24
+      "n": 152
     },
     {
       "s": "Physiology: Heart",
@@ -31524,7 +31524,7 @@
         "Collagen"
       ],
       "c": 2,
-      "n": 25
+      "n": 153
     },
     {
       "s": "Physiology: Heart",
@@ -31536,7 +31536,7 @@
         "Slow calcium channels"
       ],
       "c": 1,
-      "n": 26
+      "n": 154
     },
     {
       "s": "Physiology: Heart",
@@ -31548,7 +31548,7 @@
         "Chloride channels"
       ],
       "c": 2,
-      "n": 27
+      "n": 155
     },
     {
       "s": "Physiology: Heart",
@@ -31560,7 +31560,7 @@
         "Phase 2"
       ],
       "c": 0,
-      "n": 28
+      "n": 156
     },
     {
       "s": "Physiology: Heart",
@@ -31572,7 +31572,7 @@
         "Potassium permeability greatly increases"
       ],
       "c": 3,
-      "n": 29
+      "n": 157
     },
     {
       "s": "Physiology: Heart",
@@ -31584,7 +31584,7 @@
         "Heart block only"
       ],
       "c": 2,
-      "n": 30
+      "n": 158
     },
     {
       "s": "Physiology: Heart",
@@ -31596,7 +31596,7 @@
         "Hyperactive with higher rate"
       ],
       "c": 0,
-      "n": 31
+      "n": 159
     },
     {
       "s": "Physiology: Heart",
@@ -31608,7 +31608,7 @@
         "Increases sodium channels"
       ],
       "c": 2,
-      "n": 32
+      "n": 160
     },
     {
       "s": "Physiology: Heart",
@@ -31620,7 +31620,7 @@
         "Excess calcium ions"
       ],
       "c": 3,
-      "n": 33
+      "n": 161
     },
     {
       "s": "Physiology: Heart",
@@ -31632,7 +31632,7 @@
         "Dilate and slow"
       ],
       "c": 1,
-      "n": 34
+      "n": 162
     },
     {
       "s": "Physiology: Heart",
@@ -31644,7 +31644,7 @@
         "5 L/min"
       ],
       "c": 1,
-      "n": 35
+      "n": 163
     },
     {
       "s": "Physiology: Heart",
@@ -31656,7 +31656,7 @@
         "Hyperthyroidism"
       ],
       "c": 0,
-      "n": 36
+      "n": 164
     },
     {
       "s": "Physiology: Heart",
@@ -31668,7 +31668,7 @@
         "Anterior internodal pathway"
       ],
       "c": 1,
-      "n": 37
+      "n": 165
     },
     {
       "s": "Physiology: Heart",
@@ -31680,7 +31680,7 @@
         "High number of gap junctions"
       ],
       "c": 1,
-      "n": 38
+      "n": 166
     },
     {
       "s": "Physiology: Heart",
@@ -31692,7 +31692,7 @@
         "Contain myelin"
       ],
       "c": 1,
-      "n": 39
+      "n": 167
     },
     {
       "s": "Physiology: Heart",
@@ -31704,7 +31704,7 @@
         "0.09 second"
       ],
       "c": 2,
-      "n": 40
+      "n": 168
     },
     {
       "s": "Physiology: Heart",
@@ -31716,7 +31716,7 @@
         "0.03 second"
       ],
       "c": 2,
-      "n": 41
+      "n": 169
     },
     {
       "s": "Physiology: Heart",
@@ -31728,7 +31728,7 @@
         "0.22 second"
       ],
       "c": 2,
-      "n": 42
+      "n": 170
     },
     {
       "s": "Physiology: Heart",
@@ -31740,7 +31740,7 @@
         "Apex"
       ],
       "c": 2,
-      "n": 43
+      "n": 171
     },
     {
       "s": "Physiology: Heart",
@@ -31752,7 +31752,7 @@
         "0.03 second"
       ],
       "c": 0,
-      "n": 44
+      "n": 172
     },
     {
       "s": "Physiology: Heart",
@@ -31764,7 +31764,7 @@
         "0.03 second"
       ],
       "c": 1,
-      "n": 45
+      "n": 173
     },
     {
       "s": "Physiology: Heart",
@@ -31776,7 +31776,7 @@
         "0.16 second"
       ],
       "c": 0,
-      "n": 46
+      "n": 174
     },
     {
       "s": "Physiology: Heart",
@@ -31788,7 +31788,7 @@
         "0.09 second"
       ],
       "c": 1,
-      "n": 47
+      "n": 175
     },
     {
       "s": "Physiology: Heart",
@@ -31800,7 +31800,7 @@
         "-40 mV"
       ],
       "c": 0,
-      "n": 48
+      "n": 176
     },
     {
       "s": "Physiology: Heart",
@@ -31812,7 +31812,7 @@
         "-55 mV"
       ],
       "c": 0,
-      "n": 49
+      "n": 177
     },
     {
       "s": "Physiology: Heart",
@@ -31824,7 +31824,7 @@
         "Chloride"
       ],
       "c": 1,
-      "n": 50
+      "n": 178
     },
     {
       "s": "Physiology: Heart",
@@ -31836,7 +31836,7 @@
         "100 to 120 per minute"
       ],
       "c": 2,
-      "n": 51
+      "n": 179
     },
     {
       "s": "Physiology: Heart",
@@ -31848,7 +31848,7 @@
         "70 to 80 per minute"
       ],
       "c": 1,
-      "n": 52
+      "n": 180
     },
     {
       "s": "Physiology: Heart",
@@ -31860,7 +31860,7 @@
         "15 to 40 beats/min"
       ],
       "c": 3,
-      "n": 53
+      "n": 181
     },
     {
       "s": "Physiology: Heart",
@@ -31872,7 +31872,7 @@
         "A-V node"
       ],
       "c": 3,
-      "n": 54
+      "n": 182
     },
     {
       "s": "Physiology: Heart",
@@ -31884,7 +31884,7 @@
         "Hyperpolarization and decreased heart rate"
       ],
       "c": 3,
-      "n": 55
+      "n": 183
     },
     {
       "s": "Physiology: Heart",
@@ -31896,7 +31896,7 @@
         "Decreases heart rate"
       ],
       "c": 1,
-      "n": 56
+      "n": 184
     },
     {
       "s": "Physiology: Heart",
@@ -31908,7 +31908,7 @@
         "Potassium permeability of the S-A node"
       ],
       "c": 2,
-      "n": 57
+      "n": 185
     },
     {
       "s": "Physiology: Heart",
@@ -31920,7 +31920,7 @@
         "Dopamine"
       ],
       "c": 2,
-      "n": 58
+      "n": 186
     },
     {
       "s": "Physiology: Heart",
@@ -31932,7 +31932,7 @@
         "Norepinephrine"
       ],
       "c": 1,
-      "n": 59
+      "n": 187
     },
     {
       "s": "Physiology: Heart",
@@ -31944,7 +31944,7 @@
         "Increasing potassium permeability"
       ],
       "c": 1,
-      "n": 60
+      "n": 188
     },
     {
       "s": "Physiology: Heart",
@@ -31956,7 +31956,7 @@
         "Magnesium"
       ],
       "c": 2,
-      "n": 61
+      "n": 189
     },
     {
       "s": "Physiology: Heart",
@@ -31968,7 +31968,7 @@
         "Lead I + lead II = lead III"
       ],
       "c": 0,
-      "n": 62
+      "n": 190
     },
     {
       "s": "Physiology: Heart",
@@ -31980,7 +31980,7 @@
         "2.0 mV"
       ],
       "c": 3,
-      "n": 63
+      "n": 191
     },
     {
       "s": "Physiology: Heart",
@@ -31992,7 +31992,7 @@
         "0.4 mV"
       ],
       "c": 1,
-      "n": 64
+      "n": 192
     },
     {
       "s": "Physiology: Heart",
@@ -32004,7 +32004,7 @@
         "Right arm"
       ],
       "c": 0,
-      "n": 65
+      "n": 193
     },
     {
       "s": "Physiology: Heart",
@@ -32016,7 +32016,7 @@
         "Right leg"
       ],
       "c": 2,
-      "n": 66
+      "n": 194
     },
     {
       "s": "Physiology: Heart",
@@ -32028,7 +32028,7 @@
         "Left leg"
       ],
       "c": 2,
-      "n": 67
+      "n": 195
     },
     {
       "s": "Physiology: Heart",
@@ -32040,7 +32040,7 @@
         "Right arm"
       ],
       "c": 0,
-      "n": 68
+      "n": 196
     },
     {
       "s": "Physiology: Heart",
@@ -32052,7 +32052,7 @@
         "120 degrees"
       ],
       "c": 0,
-      "n": 69
+      "n": 197
     },
     {
       "s": "Physiology: Heart",
@@ -32064,7 +32064,7 @@
         "0 degrees"
       ],
       "c": 0,
-      "n": 70
+      "n": 198
     },
     {
       "s": "Physiology: Heart",
@@ -32076,7 +32076,7 @@
         "90 degrees"
       ],
       "c": 2,
-      "n": 71
+      "n": 199
     },
     {
       "s": "Physiology: Heart",
@@ -32088,7 +32088,7 @@
         "Lead III"
       ],
       "c": 2,
-      "n": 72
+      "n": 200
     },
     {
       "s": "Physiology: Heart",
@@ -32100,7 +32100,7 @@
         "0 degrees"
       ],
       "c": 2,
-      "n": 73
+      "n": 201
     },
     {
       "s": "Physiology: Heart",
@@ -32112,7 +32112,7 @@
         "+90 degrees"
       ],
       "c": 3,
-      "n": 74
+      "n": 202
     },
     {
       "s": "Physiology: Heart",
@@ -32124,7 +32124,7 @@
         "0 degrees"
       ],
       "c": 0,
-      "n": 75
+      "n": 203
     },
     {
       "s": "Physiology: Heart",
@@ -32136,7 +32136,7 @@
         "Pulmonary hypertension"
       ],
       "c": 1,
-      "n": 76
+      "n": 204
     },
     {
       "s": "Physiology: Heart",
@@ -32148,7 +32148,7 @@
         "Aortic regurgitation"
       ],
       "c": 1,
-      "n": 77
+      "n": 205
     },
     {
       "s": "Physiology: Heart",
@@ -32160,7 +32160,7 @@
         "Right ventricular enlargement and right axis deviation"
       ],
       "c": 3,
-      "n": 78
+      "n": 206
     },
     {
       "s": "Physiology: Heart",
@@ -32172,7 +32172,7 @@
         "Right axis deviation"
       ],
       "c": 1,
-      "n": 79
+      "n": 207
     },
     {
       "s": "Physiology: Heart",
@@ -32184,7 +32184,7 @@
         "Normal conduction"
       ],
       "c": 0,
-      "n": 80
+      "n": 208
     },
     {
       "s": "Physiology: Heart",
@@ -32196,7 +32196,7 @@
         "Right bundle branch block"
       ],
       "c": 3,
-      "n": 81
+      "n": 209
     },
     {
       "s": "Physiology: Heart",
@@ -32208,7 +32208,7 @@
         "0.20 second"
       ],
       "c": 1,
-      "n": 82
+      "n": 210
     },
     {
       "s": "Physiology: Heart",
@@ -32220,7 +32220,7 @@
         "Ventricular filling"
       ],
       "c": 2,
-      "n": 83
+      "n": 211
     },
     {
       "s": "Physiology: Heart",
@@ -32232,7 +32232,7 @@
         "Third-degree A-V block"
       ],
       "c": 2,
-      "n": 84
+      "n": 212
     },
     {
       "s": "Physiology: Heart",
@@ -32244,7 +32244,7 @@
         "Complete dissociation of P and QRS"
       ],
       "c": 2,
-      "n": 85
+      "n": 213
     },
     {
       "s": "Physiology: Heart",
@@ -32256,7 +32256,7 @@
         "Dropped beats with a normal PR"
       ],
       "c": 2,
-      "n": 86
+      "n": 214
     },
     {
       "s": "Physiology: Heart",
@@ -32268,7 +32268,7 @@
         "Ventricular tachycardia"
       ],
       "c": 0,
-      "n": 87
+      "n": 215
     },
     {
       "s": "Physiology: Heart",
@@ -32280,7 +32280,7 @@
         "Sinus tachycardia"
       ],
       "c": 1,
-      "n": 88
+      "n": 216
     },
     {
       "s": "Physiology: Heart",
@@ -32292,7 +32292,7 @@
         "In the ventricular apex only"
       ],
       "c": 2,
-      "n": 89
+      "n": 217
     },
     {
       "s": "Physiology: Heart",
@@ -32304,7 +32304,7 @@
         "No P waves and a slow ventricular rhythm of 40 to 60/min"
       ],
       "c": 3,
-      "n": 90
+      "n": 218
     },
     {
       "s": "Physiology: Heart",
@@ -32316,7 +32316,7 @@
         "Dropped QRS"
       ],
       "c": 1,
-      "n": 91
+      "n": 219
     },
     {
       "s": "Physiology: Heart",
@@ -32328,7 +32328,7 @@
         "Dropped beats"
       ],
       "c": 2,
-      "n": 92
+      "n": 220
     },
     {
       "s": "Physiology: Heart",
@@ -32340,7 +32340,7 @@
         "Inverted P wave only"
       ],
       "c": 1,
-      "n": 93
+      "n": 221
     },
     {
       "s": "Physiology: Heart",
@@ -32352,7 +32352,7 @@
         "Atrium"
       ],
       "c": 2,
-      "n": 94
+      "n": 222
     },
     {
       "s": "Physiology: Heart",
@@ -32364,7 +32364,7 @@
         "Parasympathetic tone rises"
       ],
       "c": 0,
-      "n": 95
+      "n": 223
     },
     {
       "s": "Physiology: Heart",
@@ -32376,7 +32376,7 @@
         "Excess magnesium"
       ],
       "c": 1,
-      "n": 96
+      "n": 224
     },
     {
       "s": "Physiology: Heart",
@@ -32388,7 +32388,7 @@
         "A-V junction"
       ],
       "c": 3,
-      "n": 97
+      "n": 225
     },
     {
       "s": "Physiology: Heart",
@@ -32400,7 +32400,7 @@
         "In the atrium"
       ],
       "c": 0,
-      "n": 98
+      "n": 226
     },
     {
       "s": "Physiology: Heart",
@@ -32412,7 +32412,7 @@
         "Re-entrant circus movement"
       ],
       "c": 3,
-      "n": 99
+      "n": 227
     },
     {
       "s": "Physiology: Heart",
@@ -32424,7 +32424,7 @@
         "Only at night"
       ],
       "c": 2,
-      "n": 100
+      "n": 228
     },
     {
       "s": "Physiology: Heart",
@@ -32436,7 +32436,7 @@
         "QRS is normal and P waves are usually present"
       ],
       "c": 3,
-      "n": 101
+      "n": 229
     },
     {
       "s": "Physiology: Heart",
@@ -32448,7 +32448,7 @@
         "Is absent"
       ],
       "c": 2,
-      "n": 102
+      "n": 230
     },
     {
       "s": "Physiology: Heart",
@@ -32460,7 +32460,7 @@
         "One P wave per QRS complex"
       ],
       "c": 0,
-      "n": 103
+      "n": 231
     },
     {
       "s": "Physiology: Heart",
@@ -32472,7 +32472,7 @@
         "Prolonged PR with a regular rate"
       ],
       "c": 0,
-      "n": 104
+      "n": 232
     },
     {
       "s": "Physiology: Heart",
@@ -32484,7 +32484,7 @@
         "Increased vagal tone"
       ],
       "c": 0,
-      "n": 105
+      "n": 233
     },
     {
       "s": "Physiology: Heart",
@@ -32496,7 +32496,7 @@
         "With a short conduction path"
       ],
       "c": 2,
-      "n": 106
+      "n": 234
     },
     {
       "s": "Physiology: Heart",
@@ -32508,7 +32508,7 @@
         "Increased potassium"
       ],
       "c": 0,
-      "n": 107
+      "n": 235
     },
     {
       "s": "Physiology: Heart",
@@ -32520,7 +32520,7 @@
         "Shortened refractory period"
       ],
       "c": 3,
-      "n": 108
+      "n": 236
     },
     {
       "s": "Physiology: Heart",
@@ -32532,7 +32532,7 @@
         "Heart block"
       ],
       "c": 2,
-      "n": 109
+      "n": 237
     },
     {
       "s": "Physiology: Heart",
@@ -32544,7 +32544,7 @@
         "Hyperpolarized"
       ],
       "c": 0,
-      "n": 110
+      "n": 238
     },
     {
       "s": "Physiology: Heart",
@@ -32556,7 +32556,7 @@
         "The J point and the T-P segment"
       ],
       "c": 3,
-      "n": 111
+      "n": 239
     },
     {
       "s": "Physiology: Heart",
@@ -32568,7 +32568,7 @@
         "The healthy heart"
       ],
       "c": 0,
-      "n": 112
+      "n": 240
     },
     {
       "s": "Physiology: Heart",
@@ -32580,7 +32580,7 @@
         "Anterior or posterior"
       ],
       "c": 3,
-      "n": 113
+      "n": 241
     },
     {
       "s": "Physiology: Heart",
@@ -32592,7 +32592,7 @@
         "Anterior or posterior"
       ],
       "c": 2,
-      "n": 114
+      "n": 242
     },
     {
       "s": "Physiology: Heart",
@@ -32604,7 +32604,7 @@
         "An anterior lesion"
       ],
       "c": 0,
-      "n": 115
+      "n": 243
     },
     {
       "s": "Physiology: Circulation",
@@ -32616,7 +32616,7 @@
         "Interstitial pressure only"
       ],
       "c": 2,
-      "n": 1
+      "n": 244
     },
     {
       "s": "Physiology: Circulation",
@@ -32628,7 +32628,7 @@
         "Interstitial hydrostatic + plasma hydrostatic pressure"
       ],
       "c": 1,
-      "n": 2
+      "n": 245
     },
     {
       "s": "Physiology: Circulation",
@@ -32640,7 +32640,7 @@
         "Plasma volume and flow"
       ],
       "c": 0,
-      "n": 3
+      "n": 246
     },
     {
       "s": "Physiology: Circulation",
@@ -32652,7 +32652,7 @@
         "Decrease the filtration coefficient and filtration"
       ],
       "c": 3,
-      "n": 4
+      "n": 247
     },
     {
       "s": "Physiology: Circulation",
@@ -32664,7 +32664,7 @@
         "Increased capillary filtration"
       ],
       "c": 2,
-      "n": 5
+      "n": 248
     },
     {
       "s": "Physiology: Circulation",
@@ -32676,7 +32676,7 @@
         "Increased arteriolar resistance"
       ],
       "c": 0,
-      "n": 6
+      "n": 249
     },
     {
       "s": "Physiology: Circulation",
@@ -32688,7 +32688,7 @@
         "Arteriolar dilation and increased capillary filtration"
       ],
       "c": 3,
-      "n": 7
+      "n": 250
     },
     {
       "s": "Physiology: Circulation",
@@ -32700,7 +32700,7 @@
         "Mast cells and basophils"
       ],
       "c": 3,
-      "n": 8
+      "n": 251
     },
     {
       "s": "Physiology: Circulation",
@@ -32712,7 +32712,7 @@
         "About -3 mm Hg"
       ],
       "c": 3,
-      "n": 9
+      "n": 252
     },
     {
       "s": "Physiology: Circulation",
@@ -32724,7 +32724,7 @@
         "Venous valves"
       ],
       "c": 0,
-      "n": 10
+      "n": 253
     },
     {
       "s": "Physiology: Circulation",
@@ -32736,7 +32736,7 @@
         "Decreased capillary permeability and pressure"
       ],
       "c": 1,
-      "n": 11
+      "n": 254
     },
     {
       "s": "Physiology: Circulation",
@@ -32748,7 +32748,7 @@
         "Interstitial hydrostatic pressure and lymphatic pump activity"
       ],
       "c": 3,
-      "n": 12
+      "n": 255
     },
     {
       "s": "Physiology: Circulation",
@@ -32760,7 +32760,7 @@
         "Simple diffusion"
       ],
       "c": 3,
-      "n": 13
+      "n": 256
     },
     {
       "s": "Physiology: Circulation",
@@ -32772,7 +32772,7 @@
         "Pressure only"
       ],
       "c": 1,
-      "n": 14
+      "n": 257
     },
     {
       "s": "Physiology: Circulation",
@@ -32784,7 +32784,7 @@
         "Sodium"
       ],
       "c": 1,
-      "n": 15
+      "n": 258
     },
     {
       "s": "Physiology: Circulation",
@@ -32796,7 +32796,7 @@
         "Oxygen"
       ],
       "c": 1,
-      "n": 16
+      "n": 259
     },
     {
       "s": "Physiology: Circulation",
@@ -32808,7 +32808,7 @@
         "Bound to albumin"
       ],
       "c": 2,
-      "n": 17
+      "n": 260
     },
     {
       "s": "Physiology: Circulation",
@@ -32820,7 +32820,7 @@
         "Large clefts"
       ],
       "c": 2,
-      "n": 18
+      "n": 261
     },
     {
       "s": "Physiology: Circulation",
@@ -32832,7 +32832,7 @@
         "One"
       ],
       "c": 1,
-      "n": 19
+      "n": 262
     },
     {
       "s": "Physiology: Circulation",
@@ -32844,7 +32844,7 @@
         "2"
       ],
       "c": 2,
-      "n": 20
+      "n": 263
     },
     {
       "s": "Physiology: Circulation",
@@ -32856,7 +32856,7 @@
         "10-fold"
       ],
       "c": 0,
-      "n": 21
+      "n": 264
     },
     {
       "s": "Physiology: Circulation",
@@ -32868,7 +32868,7 @@
         "64 times"
       ],
       "c": 1,
-      "n": 22
+      "n": 265
     },
     {
       "s": "Physiology: Circulation",
@@ -32880,7 +32880,7 @@
         "Vessel diameter"
       ],
       "c": 2,
-      "n": 23
+      "n": 266
     },
     {
       "s": "Physiology: Circulation",
@@ -32892,7 +32892,7 @@
         "Decrease blood flow"
       ],
       "c": 3,
-      "n": 24
+      "n": 267
     },
     {
       "s": "Physiology: Circulation",
@@ -32904,7 +32904,7 @@
         "Pressure gradient divided by blood flow"
       ],
       "c": 3,
-      "n": 25
+      "n": 268
     },
     {
       "s": "Physiology: Circulation",
@@ -32916,7 +32916,7 @@
         "10 mm Hg/ml/min"
       ],
       "c": 0,
-      "n": 26
+      "n": 269
     },
     {
       "s": "Physiology: Circulation",
@@ -32928,7 +32928,7 @@
         "1 mm Hg/ml/min"
       ],
       "c": 0,
-      "n": 27
+      "n": 270
     },
     {
       "s": "Physiology: Circulation",
@@ -32940,7 +32940,7 @@
         "Heart rate / stroke volume"
       ],
       "c": 2,
-      "n": 28
+      "n": 271
     },
     {
       "s": "Physiology: Circulation",
@@ -32952,7 +32952,7 @@
         "130 mm Hg/L/min"
       ],
       "c": 1,
-      "n": 29
+      "n": 272
     },
     {
       "s": "Physiology: Circulation",
@@ -32964,7 +32964,7 @@
         "Low"
       ],
       "c": 1,
-      "n": 30
+      "n": 273
     },
     {
       "s": "Physiology: Circulation",
@@ -32976,7 +32976,7 @@
         "Aorta"
       ],
       "c": 3,
-      "n": 31
+      "n": 274
     },
     {
       "s": "Physiology: Circulation",
@@ -32988,7 +32988,7 @@
         "Its radius squared in one vessel"
       ],
       "c": 1,
-      "n": 32
+      "n": 275
     },
     {
       "s": "Physiology: Circulation",
@@ -33000,7 +33000,7 @@
         "Arterioles"
       ],
       "c": 2,
-      "n": 33
+      "n": 276
     },
     {
       "s": "Physiology: Circulation",
@@ -33012,7 +33012,7 @@
         "7%"
       ],
       "c": 1,
-      "n": 34
+      "n": 277
     },
     {
       "s": "Physiology: Circulation",
@@ -33024,7 +33024,7 @@
         "Resistance and viscosity"
       ],
       "c": 0,
-      "n": 35
+      "n": 278
     },
     {
       "s": "Physiology: Circulation",
@@ -33036,7 +33036,7 @@
         "Systolic pressure minus diastolic pressure"
       ],
       "c": 3,
-      "n": 36
+      "n": 279
     },
     {
       "s": "Physiology: Circulation",
@@ -33048,7 +33048,7 @@
         "Resistance and venous return"
       ],
       "c": 0,
-      "n": 37
+      "n": 280
     },
     {
       "s": "Physiology: Circulation",
@@ -33060,7 +33060,7 @@
         "Increased systolic and pulse pressure"
       ],
       "c": 3,
-      "n": 38
+      "n": 281
     },
     {
       "s": "Physiology: Circulation",
@@ -33072,7 +33072,7 @@
         "Decreased diastolic pressure"
       ],
       "c": 2,
-      "n": 39
+      "n": 282
     },
     {
       "s": "Physiology: Circulation",
@@ -33084,7 +33084,7 @@
         "High diastolic pressure"
       ],
       "c": 1,
-      "n": 40
+      "n": 283
     },
     {
       "s": "Physiology: Circulation",
@@ -33096,7 +33096,7 @@
         "Increased pulse pressure"
       ],
       "c": 3,
-      "n": 41
+      "n": 284
     },
     {
       "s": "Physiology: Circulation",
@@ -33108,7 +33108,7 @@
         "Aorta to the pulmonary artery"
       ],
       "c": 3,
-      "n": 42
+      "n": 285
     },
     {
       "s": "Physiology: Circulation",
@@ -33120,7 +33120,7 @@
         "Increased arterial compliance"
       ],
       "c": 0,
-      "n": 43
+      "n": 286
     },
     {
       "s": "Physiology: Circulation",
@@ -33132,7 +33132,7 @@
         "Fall in arterial pressure sensed by baroreceptors"
       ],
       "c": 3,
-      "n": 44
+      "n": 287
     },
     {
       "s": "Physiology: Circulation",
@@ -33144,7 +33144,7 @@
         "Right atrium"
       ],
       "c": 2,
-      "n": 45
+      "n": 288
     },
     {
       "s": "Physiology: Circulation",
@@ -33156,7 +33156,7 @@
         "Decreased heart rate"
       ],
       "c": 0,
-      "n": 46
+      "n": 289
     },
     {
       "s": "Physiology: Circulation",
@@ -33168,7 +33168,7 @@
         "Decreased renin"
       ],
       "c": 2,
-      "n": 47
+      "n": 290
     },
     {
       "s": "Physiology: Circulation",
@@ -33180,7 +33180,7 @@
         "Increased arterial pressure"
       ],
       "c": 2,
-      "n": 48
+      "n": 291
     },
     {
       "s": "Physiology: Circulation",
@@ -33192,7 +33192,7 @@
         "Increased sympathetic activity and heart rate"
       ],
       "c": 3,
-      "n": 49
+      "n": 292
     },
     {
       "s": "Physiology: Circulation",
@@ -33204,7 +33204,7 @@
         "Increased ANP"
       ],
       "c": 2,
-      "n": 50
+      "n": 293
     },
     {
       "s": "Physiology: Circulation",
@@ -33216,7 +33216,7 @@
         "Peripheral dilation"
       ],
       "c": 0,
-      "n": 51
+      "n": 294
     },
     {
       "s": "Physiology: Circulation",
@@ -33228,7 +33228,7 @@
         "Decreased heart rate"
       ],
       "c": 2,
-      "n": 52
+      "n": 295
     },
     {
       "s": "Physiology: Circulation",
@@ -33240,7 +33240,7 @@
         "80 mm Hg"
       ],
       "c": 3,
-      "n": 53
+      "n": 296
     },
     {
       "s": "Physiology: Circulation",
@@ -33252,7 +33252,7 @@
         "Low potassium"
       ],
       "c": 0,
-      "n": 54
+      "n": 297
     },
     {
       "s": "Physiology: Circulation",
@@ -33264,7 +33264,7 @@
         "Adrenal medulla"
       ],
       "c": 1,
-      "n": 55
+      "n": 298
     },
     {
       "s": "Physiology: Circulation",
@@ -33276,7 +33276,7 @@
         "Angiotensin II and aldosterone and increases sodium excretion"
       ],
       "c": 3,
-      "n": 56
+      "n": 299
     },
     {
       "s": "Physiology: Circulation",
@@ -33288,7 +33288,7 @@
         "Baroreceptor reflex"
       ],
       "c": 0,
-      "n": 57
+      "n": 300
     },
     {
       "s": "Physiology: Circulation",
@@ -33300,7 +33300,7 @@
         "Cerebrospinal fluid around the brain"
       ],
       "c": 3,
-      "n": 58
+      "n": 301
     },
     {
       "s": "Physiology: Circulation",
@@ -33312,7 +33312,7 @@
         "Enhanced sympathetic and decreased parasympathetic activity"
       ],
       "c": 3,
-      "n": 59
+      "n": 302
     },
     {
       "s": "Physiology: Circulation",
@@ -33324,7 +33324,7 @@
         "Angiotensin II"
       ],
       "c": 0,
-      "n": 60
+      "n": 303
     },
     {
       "s": "Physiology: Circulation",
@@ -33336,7 +33336,7 @@
         "Reduced conductance"
       ],
       "c": 0,
-      "n": 61
+      "n": 304
     },
     {
       "s": "Physiology: Circulation",
@@ -33348,7 +33348,7 @@
         "Constricts arterioles"
       ],
       "c": 1,
-      "n": 62
+      "n": 305
     },
     {
       "s": "Physiology: Circulation",
@@ -33360,7 +33360,7 @@
         "Vasodilation"
       ],
       "c": 2,
-      "n": 63
+      "n": 306
     },
     {
       "s": "Physiology: Circulation",
@@ -33372,7 +33372,7 @@
         "Vasoconstriction"
       ],
       "c": 1,
-      "n": 64
+      "n": 307
     },
     {
       "s": "Physiology: Circulation",
@@ -33384,7 +33384,7 @@
         "Decreasing cerebral vascular resistance"
       ],
       "c": 3,
-      "n": 65
+      "n": 308
     },
     {
       "s": "Physiology: Circulation",
@@ -33396,7 +33396,7 @@
         "Increased pH"
       ],
       "c": 0,
-      "n": 66
+      "n": 309
     },
     {
       "s": "Physiology: Circulation",
@@ -33408,7 +33408,7 @@
         "Nitric oxide"
       ],
       "c": 3,
-      "n": 67
+      "n": 310
     },
     {
       "s": "Physiology: Circulation",
@@ -33420,7 +33420,7 @@
         "Sodium"
       ],
       "c": 0,
-      "n": 68
+      "n": 311
     },
     {
       "s": "Physiology: Circulation",
@@ -33432,7 +33432,7 @@
         "Vasoconstrictor"
       ],
       "c": 1,
-      "n": 69
+      "n": 312
     },
     {
       "s": "Physiology: Circulation",
@@ -33444,7 +33444,7 @@
         "Lower resistance"
       ],
       "c": 2,
-      "n": 70
+      "n": 313
     },
     {
       "s": "Physiology: Circulation",
@@ -33456,7 +33456,7 @@
         "Vascular endothelial growth factor"
       ],
       "c": 3,
-      "n": 71
+      "n": 314
     },
     {
       "s": "Physiology: Circulation",
@@ -33468,7 +33468,7 @@
         "Renin"
       ],
       "c": 3,
-      "n": 72
+      "n": 315
     },
     {
       "s": "Physiology: Circulation",
@@ -33480,7 +33480,7 @@
         "Renin"
       ],
       "c": 2,
-      "n": 73
+      "n": 316
     },
     {
       "s": "Physiology: Circulation",
@@ -33492,7 +33492,7 @@
         "ADH"
       ],
       "c": 1,
-      "n": 74
+      "n": 317
     },
     {
       "s": "Physiology: Circulation",
@@ -33504,7 +33504,7 @@
         "Increased resistance"
       ],
       "c": 2,
-      "n": 75
+      "n": 318
     },
     {
       "s": "Physiology: Circulation",
@@ -33516,7 +33516,7 @@
         "Histamine"
       ],
       "c": 2,
-      "n": 76
+      "n": 319
     },
     {
       "s": "Physiology: Circulation",
@@ -33528,7 +33528,7 @@
         "Increased ANP"
       ],
       "c": 0,
-      "n": 77
+      "n": 320
     },
     {
       "s": "Physiology: Circulation",
@@ -33540,7 +33540,7 @@
         "Hormone lowering aldosterone"
       ],
       "c": 1,
-      "n": 78
+      "n": 321
     },
     {
       "s": "Physiology: Circulation",
@@ -33552,7 +33552,7 @@
         "Decreased pressure"
       ],
       "c": 0,
-      "n": 79
+      "n": 322
     },
     {
       "s": "Physiology: Circulation",
@@ -33564,7 +33564,7 @@
         "Sodium loss and hyperkalemia"
       ],
       "c": 0,
-      "n": 80
+      "n": 323
     },
     {
       "s": "Physiology: Circulation",
@@ -33576,7 +33576,7 @@
         "Decreased pressure"
       ],
       "c": 0,
-      "n": 81
+      "n": 324
     },
     {
       "s": "Physiology: Circulation",
@@ -33588,7 +33588,7 @@
         "Decreased ANP"
       ],
       "c": 0,
-      "n": 82
+      "n": 325
     },
     {
       "s": "Physiology: Circulation",
@@ -33600,7 +33600,7 @@
         "Decrease GFR because it falls below autoregulation range"
       ],
       "c": 3,
-      "n": 83
+      "n": 326
     },
     {
       "s": "Physiology: Circulation",
@@ -33612,7 +33612,7 @@
         "Decreased excretion"
       ],
       "c": 0,
-      "n": 84
+      "n": 327
     },
     {
       "s": "Physiology: Circulation",
@@ -33624,7 +33624,7 @@
         "Decrease vena cava pressure"
       ],
       "c": 0,
-      "n": 85
+      "n": 328
     },
     {
       "s": "Physiology: Circulation",
@@ -33636,7 +33636,7 @@
         "Raising right atrial pressure"
       ],
       "c": 1,
-      "n": 86
+      "n": 329
     },
     {
       "s": "Physiology: Circulation",
@@ -33648,7 +33648,7 @@
         "Sodium only without water"
       ],
       "c": 2,
-      "n": 87
+      "n": 330
     },
     {
       "s": "Physiology: Circulation",
@@ -33660,7 +33660,7 @@
         "Slow breathing"
       ],
       "c": 2,
-      "n": 88
+      "n": 331
     },
     {
       "s": "Physiology: Circulation",
@@ -33672,7 +33672,7 @@
         "Decreased permeability"
       ],
       "c": 2,
-      "n": 89
+      "n": 332
     },
     {
       "s": "Physiology: Circulation",
@@ -33684,7 +33684,7 @@
         "Alkalosis"
       ],
       "c": 2,
-      "n": 90
+      "n": 333
     },
     {
       "s": "Physiology: Circulation",
@@ -33696,7 +33696,7 @@
         "Increases"
       ],
       "c": 3,
-      "n": 91
+      "n": 334
     },
     {
       "s": "Physiology: Circulation",
@@ -33708,7 +33708,7 @@
         "Infusion of a balanced electrolyte solution"
       ],
       "c": 3,
-      "n": 92
+      "n": 335
     },
     {
       "s": "Physiology: Circulation",
@@ -33720,7 +33720,7 @@
         "MSFP x RAP"
       ],
       "c": 0,
-      "n": 93
+      "n": 336
     },
     {
       "s": "Physiology: Circulation",
@@ -33732,7 +33732,7 @@
         "35 mm Hg/L/min"
       ],
       "c": 2,
-      "n": 94
+      "n": 337
     },
     {
       "s": "Physiology: Circulation",
@@ -33744,7 +33744,7 @@
         "Heart rate / stroke volume"
       ],
       "c": 1,
-      "n": 95
+      "n": 338
     },
     {
       "s": "Physiology: Circulation",
@@ -33756,7 +33756,7 @@
         "MSFP rises more than resistance to venous return"
       ],
       "c": 3,
-      "n": 96
+      "n": 339
     },
     {
       "s": "Physiology: Circulation",
@@ -33768,7 +33768,7 @@
         "A-V O2 difference x HR"
       ],
       "c": 0,
-      "n": 97
+      "n": 340
     },
     {
       "s": "Physiology: Circulation",
@@ -33780,7 +33780,7 @@
         "4.8 L/min"
       ],
       "c": 0,
-      "n": 98
+      "n": 341
     },
     {
       "s": "Physiology: Circulation",
@@ -33792,7 +33792,7 @@
         "Upward"
       ],
       "c": 1,
-      "n": 99
+      "n": 342
     },
     {
       "s": "Physiology: Circulation",
@@ -33804,7 +33804,7 @@
         "-20 mm Hg"
       ],
       "c": 1,
-      "n": 100
+      "n": 343
     },
     {
       "s": "Physiology: Circulation",
@@ -33816,7 +33816,7 @@
         "Up"
       ],
       "c": 2,
-      "n": 101
+      "n": 344
     },
     {
       "s": "Physiology: Circulation",
@@ -33828,7 +33828,7 @@
         "Cardiac tamponade and parasympathetic stimulation"
       ],
       "c": 3,
-      "n": 102
+      "n": 345
     },
     {
       "s": "Physiology: Circulation",
@@ -33840,7 +33840,7 @@
         "Decreased blood volume"
       ],
       "c": 2,
-      "n": 103
+      "n": 346
     },
     {
       "s": "Physiology: Circulation",
@@ -33852,7 +33852,7 @@
         "Hyperthyroidism"
       ],
       "c": 0,
-      "n": 104
+      "n": 347
     },
     {
       "s": "Physiology: Circulation",
@@ -33864,7 +33864,7 @@
         "Decrease volume"
       ],
       "c": 0,
-      "n": 105
+      "n": 348
     },
     {
       "s": "Physiology: Circulation",
@@ -33876,7 +33876,7 @@
         "Increases resistance to venous return"
       ],
       "c": 3,
-      "n": 106
+      "n": 349
     },
     {
       "s": "Physiology: Circulation",
@@ -33888,7 +33888,7 @@
         "Less than arterial resistance"
       ],
       "c": 1,
-      "n": 107
+      "n": 350
     },
     {
       "s": "Physiology: Circulation",
@@ -33900,7 +33900,7 @@
         "Increased sympathetic output"
       ],
       "c": 2,
-      "n": 108
+      "n": 351
     },
     {
       "s": "Physiology: Circulation",
@@ -33912,7 +33912,7 @@
         "Increased venous resistance, arteriolar resistance, sympathetic output, venous obstruction"
       ],
       "c": 3,
-      "n": 109
+      "n": 352
     },
     {
       "s": "Physiology: Circulation",
@@ -33924,7 +33924,7 @@
         "Decreases it markedly"
       ],
       "c": 1,
-      "n": 110
+      "n": 353
     },
     {
       "s": "Physiology: Circulation",
@@ -33936,7 +33936,7 @@
         "Surgically opening the chest"
       ],
       "c": 1,
-      "n": 111
+      "n": 354
     },
     {
       "s": "Physiology: Circulation",
@@ -33948,7 +33948,7 @@
         "Decreased oxygen use"
       ],
       "c": 2,
-      "n": 112
+      "n": 355
     },
     {
       "s": "Physiology: Circulation",
@@ -33960,7 +33960,7 @@
         "Cardiac hypertrophy only"
       ],
       "c": 2,
-      "n": 113
+      "n": 356
     },
     {
       "s": "Physiology: Circulation",
@@ -33972,7 +33972,7 @@
         "Hyperthyroidism"
       ],
       "c": 1,
-      "n": 114
+      "n": 357
     },
     {
       "s": "Physiology: Circulation",
@@ -33984,7 +33984,7 @@
         "Stops"
       ],
       "c": 0,
-      "n": 115
+      "n": 358
     },
     {
       "s": "Physiology: Circulation",
@@ -33996,7 +33996,7 @@
         "Stops"
       ],
       "c": 0,
-      "n": 116
+      "n": 359
     },
     {
       "s": "Physiology: Circulation",
@@ -34008,7 +34008,7 @@
         "Is zero"
       ],
       "c": 0,
-      "n": 117
+      "n": 360
     },
     {
       "s": "Physiology: Circulation",
@@ -34020,7 +34020,7 @@
         "Stop completely at rest only"
       ],
       "c": 0,
-      "n": 118
+      "n": 361
     },
     {
       "s": "Physiology: Circulation",
@@ -34032,7 +34032,7 @@
         "Myocarditis, tamponade, myocardial infarction, mitral stenosis"
       ],
       "c": 3,
-      "n": 119
+      "n": 362
     },
     {
       "s": "Physiology: Circulation",
@@ -34044,7 +34044,7 @@
         "Intestines and kidneys"
       ],
       "c": 2,
-      "n": 120
+      "n": 363
     },
     {
       "s": "Physiology: Circulation",
@@ -34056,7 +34056,7 @@
         "Brain"
       ],
       "c": 0,
-      "n": 121
+      "n": 364
     },
     {
       "s": "Physiology: Circulation",
@@ -34068,7 +34068,7 @@
         "No change"
       ],
       "c": 2,
-      "n": 122
+      "n": 365
     },
     {
       "s": "Physiology: Circulation",
@@ -34080,7 +34080,7 @@
         "Bradykinin"
       ],
       "c": 1,
-      "n": 123
+      "n": 366
     },
     {
       "s": "Physiology: Circulation",
@@ -34092,7 +34092,7 @@
         "Cholesterol"
       ],
       "c": 1,
-      "n": 124
+      "n": 367
     },
     {
       "s": "Physiology: Circulation",
@@ -34104,7 +34104,7 @@
         "1000 ml/min"
       ],
       "c": 1,
-      "n": 125
+      "n": 368
     },
     {
       "s": "Physiology: Circulation",
@@ -34116,7 +34116,7 @@
         "Epicardial vessels"
       ],
       "c": 2,
-      "n": 126
+      "n": 369
     },
     {
       "s": "Physiology: Circulation",
@@ -34128,7 +34128,7 @@
         "100%"
       ],
       "c": 0,
-      "n": 127
+      "n": 370
     },
     {
       "s": "Physiology: Circulation",
@@ -34140,7 +34140,7 @@
         "Decreased adenosine"
       ],
       "c": 0,
-      "n": 128
+      "n": 371
     },
     {
       "s": "Physiology: Circulation",
@@ -34152,7 +34152,7 @@
         "Reverse stress relaxation absent"
       ],
       "c": 2,
-      "n": 129
+      "n": 372
     },
     {
       "s": "Physiology: Circulation",
@@ -34164,7 +34164,7 @@
         "Beta receptor blockers"
       ],
       "c": 3,
-      "n": 130
+      "n": 373
     },
     {
       "s": "Physiology: Circulation",
@@ -34176,7 +34176,7 @@
         "Increasing afterload"
       ],
       "c": 1,
-      "n": 131
+      "n": 374
     },
     {
       "s": "Physiology: Circulation",
@@ -34188,7 +34188,7 @@
         "Increasing sympathetic tone"
       ],
       "c": 2,
-      "n": 132
+      "n": 375
     },
     {
       "s": "Physiology: Circulation",
@@ -34200,7 +34200,7 @@
         "Decreases heart rate"
       ],
       "c": 0,
-      "n": 133
+      "n": 376
     },
     {
       "s": "Physiology: Circulation",
@@ -34212,7 +34212,7 @@
         "Anemia"
       ],
       "c": 2,
-      "n": 134
+      "n": 377
     },
     {
       "s": "Physiology: Circulation",
@@ -34224,7 +34224,7 @@
         "Low potassium"
       ],
       "c": 2,
-      "n": 135
+      "n": 378
     },
     {
       "s": "Physiology: Circulation",
@@ -34236,7 +34236,7 @@
         "Increased cardiac output"
       ],
       "c": 2,
-      "n": 136
+      "n": 379
     },
     {
       "s": "Physiology: Circulation",
@@ -34248,7 +34248,7 @@
         "Constriction due to alpha receptors"
       ],
       "c": 3,
-      "n": 137
+      "n": 380
     },
     {
       "s": "Physiology: Circulation",
@@ -34260,7 +34260,7 @@
         "Beta receptors"
       ],
       "c": 3,
-      "n": 138
+      "n": 381
     },
     {
       "s": "Physiology: Circulation",
@@ -34272,7 +34272,7 @@
         "Vasodilation"
       ],
       "c": 1,
-      "n": 139
+      "n": 382
     },
     {
       "s": "Physiology: Circulation",
@@ -34284,7 +34284,7 @@
         "GFR increase"
       ],
       "c": 0,
-      "n": 140
+      "n": 383
     },
     {
       "s": "Physiology: Circulation",
@@ -34296,7 +34296,7 @@
         "Hyperkalemia"
       ],
       "c": 2,
-      "n": 141
+      "n": 384
     },
     {
       "s": "Physiology: Circulation",
@@ -34308,7 +34308,7 @@
         "Aldosterone"
       ],
       "c": 2,
-      "n": 142
+      "n": 385
     },
     {
       "s": "Physiology: Circulation",
@@ -34320,7 +34320,7 @@
         "Left atrial and pulmonary wedge pressure"
       ],
       "c": 3,
-      "n": 143
+      "n": 386
     },
     {
       "s": "Physiology: Circulation",
@@ -34332,7 +34332,7 @@
         "Is unchanged"
       ],
       "c": 2,
-      "n": 144
+      "n": 387
     },
     {
       "s": "Physiology: Circulation",
@@ -34344,7 +34344,7 @@
         "Low MSFP"
       ],
       "c": 2,
-      "n": 145
+      "n": 388
     },
     {
       "s": "Physiology: Circulation",
@@ -34356,7 +34356,7 @@
         "Edema of the cardiac muscle and norepinephrine depletion"
       ],
       "c": 3,
-      "n": 146
+      "n": 389
     },
     {
       "s": "Physiology: Circulation",
@@ -34368,7 +34368,7 @@
         "Saline infusion"
       ],
       "c": 1,
-      "n": 147
+      "n": 390
     },
     {
       "s": "Physiology: Circulation",
@@ -34380,7 +34380,7 @@
         "Equally acceptable"
       ],
       "c": 2,
-      "n": 148
+      "n": 391
     },
     {
       "s": "Physiology: Circulation",
@@ -34392,7 +34392,7 @@
         "Vasoconstriction"
       ],
       "c": 0,
-      "n": 149
+      "n": 392
     },
     {
       "s": "Physiology: Circulation",
@@ -34404,7 +34404,7 @@
         "Place tourniquets"
       ],
       "c": 2,
-      "n": 150
+      "n": 393
     },
     {
       "s": "Physiology: Circulation",
@@ -34416,7 +34416,7 @@
         "Excess oxygen"
       ],
       "c": 2,
-      "n": 151
+      "n": 394
     },
     {
       "s": "Physiology: Circulation",
@@ -34428,7 +34428,7 @@
         "Percentage increase in cardiac output above resting"
       ],
       "c": 3,
-      "n": 152
+      "n": 395
     },
     {
       "s": "Physiology: Circulation",
@@ -34440,7 +34440,7 @@
         "12 L/min"
       ],
       "c": 0,
-      "n": 153
+      "n": 396
     },
     {
       "s": "Physiology: Circulation",
@@ -34452,7 +34452,7 @@
         "Valve stenosis"
       ],
       "c": 0,
-      "n": 154
+      "n": 397
     },
     {
       "s": "Physiology: Circulation",
@@ -34464,7 +34464,7 @@
         "Zero"
       ],
       "c": 2,
-      "n": 155
+      "n": 398
     },
     {
       "s": "Physiology: Circulation",
@@ -34476,7 +34476,7 @@
         "Mitral regurgitation"
       ],
       "c": 1,
-      "n": 156
+      "n": 399
     },
     {
       "s": "Physiology: Circulation",
@@ -34488,7 +34488,7 @@
         "Aortic stenosis"
       ],
       "c": 2,
-      "n": 157
+      "n": 400
     },
     {
       "s": "Physiology: Circulation",
@@ -34500,7 +34500,7 @@
         "Both phases equally"
       ],
       "c": 2,
-      "n": 158
+      "n": 401
     },
     {
       "s": "Physiology: Circulation",
@@ -34512,7 +34512,7 @@
         "Aortic regurgitation"
       ],
       "c": 1,
-      "n": 159
+      "n": 402
     },
     {
       "s": "Physiology: Circulation",
@@ -34524,7 +34524,7 @@
         "Diastole only"
       ],
       "c": 1,
-      "n": 160
+      "n": 403
     },
     {
       "s": "Physiology: Circulation",
@@ -34536,7 +34536,7 @@
         "Left axis shift"
       ],
       "c": 1,
-      "n": 161
+      "n": 404
     },
     {
       "s": "Physiology: Circulation",
@@ -34548,7 +34548,7 @@
         "Mitral stenosis"
       ],
       "c": 1,
-      "n": 162
+      "n": 405
     },
     {
       "s": "Physiology: Circulation",
@@ -34560,7 +34560,7 @@
         "Normal"
       ],
       "c": 2,
-      "n": 163
+      "n": 406
     },
     {
       "s": "Physiology: Circulation",
@@ -34572,7 +34572,7 @@
         "Systolic pressures of both ventricles"
       ],
       "c": 3,
-      "n": 164
+      "n": 407
     },
     {
       "s": "Physiology: Circulation",
@@ -34584,7 +34584,7 @@
         "Closing of the A-V valves"
       ],
       "c": 2,
-      "n": 165
+      "n": 408
     },
     {
       "s": "Physiology: Circulation",
@@ -34596,7 +34596,7 @@
         "Valve opening"
       ],
       "c": 0,
-      "n": 166
+      "n": 409
     },
     {
       "s": "Physiology: Circulation",
@@ -34608,7 +34608,7 @@
         "Decreased lysosomal enzymes"
       ],
       "c": 1,
-      "n": 167
+      "n": 410
     },
     {
       "s": "Physiology: Circulation",
@@ -34620,7 +34620,7 @@
         "Strikingly decreases"
       ],
       "c": 3,
-      "n": 168
+      "n": 411
     },
     {
       "s": "Physiology: Circulation",
@@ -34632,7 +34632,7 @@
         "Local blood agglutination"
       ],
       "c": 3,
-      "n": 169
+      "n": 412
     },
     {
       "s": "Physiology: Circulation",
@@ -34644,7 +34644,7 @@
         "Decreased heart rate"
       ],
       "c": 0,
-      "n": 170
+      "n": 413
     },
     {
       "s": "Physiology: Circulation",
@@ -34656,7 +34656,7 @@
         "Aldosterone"
       ],
       "c": 1,
-      "n": 171
+      "n": 414
     },
     {
       "s": "Physiology: Circulation",
@@ -34668,7 +34668,7 @@
         "Spinal anesthesia or deep anesthesia"
       ],
       "c": 3,
-      "n": 172
+      "n": 415
     },
     {
       "s": "Physiology: Circulation",
@@ -34680,7 +34680,7 @@
         "Plasma infusion"
       ],
       "c": 0,
-      "n": 173
+      "n": 416
     },
     {
       "s": "Physiology: Circulation",
@@ -34692,7 +34692,7 @@
         "Sympathomimetic drug"
       ],
       "c": 1,
-      "n": 174
+      "n": 417
     },
     {
       "s": "Physiology: Circulation",
@@ -34704,7 +34704,7 @@
         "Plasma infusion"
       ],
       "c": 3,
-      "n": 175
+      "n": 418
     },
     {
       "s": "Physiology: Circulation",
@@ -34716,7 +34716,7 @@
         "High colloid osmotic pressure"
       ],
       "c": 3,
-      "n": 176
+      "n": 419
     },
     {
       "s": "Physiology: Circulation",
@@ -34728,7 +34728,7 @@
         "Whole blood"
       ],
       "c": 1,
-      "n": 177
+      "n": 420
     },
     {
       "s": "Physiology: Circulation",
@@ -34740,7 +34740,7 @@
         "Vasoconstriction only"
       ],
       "c": 0,
-      "n": 178
+      "n": 421
     },
     {
       "s": "Physiology: Respiration",
@@ -34752,7 +34752,7 @@
         "Airway diameter increases"
       ],
       "c": 3,
-      "n": 1
+      "n": 422
     },
     {
       "s": "Physiology: Respiration",
@@ -34764,7 +34764,7 @@
         "Preventing bronchoconstriction (relaxing airways)"
       ],
       "c": 3,
-      "n": 2
+      "n": 423
     },
     {
       "s": "Physiology: Respiration",
@@ -34776,7 +34776,7 @@
         "Mucus plugging"
       ],
       "c": 0,
-      "n": 3
+      "n": 424
     },
     {
       "s": "Physiology: Respiration",
@@ -34788,7 +34788,7 @@
         "Surfactant"
       ],
       "c": 0,
-      "n": 4
+      "n": 425
     },
     {
       "s": "Physiology: Respiration",
@@ -34800,7 +34800,7 @@
         "Is unchanged"
       ],
       "c": 2,
-      "n": 5
+      "n": 426
     },
     {
       "s": "Physiology: Respiration",
@@ -34812,7 +34812,7 @@
         "Surfactant"
       ],
       "c": 2,
-      "n": 6
+      "n": 427
     },
     {
       "s": "Physiology: Respiration",
@@ -34824,7 +34824,7 @@
         "Airway resistance"
       ],
       "c": 3,
-      "n": 7
+      "n": 428
     },
     {
       "s": "Physiology: Respiration",
@@ -34836,7 +34836,7 @@
         "-20 cm H2O"
       ],
       "c": 2,
-      "n": 8
+      "n": 429
     },
     {
       "s": "Physiology: Respiration",
@@ -34848,7 +34848,7 @@
         "-20 cm H2O"
       ],
       "c": 0,
-      "n": 9
+      "n": 430
     },
     {
       "s": "Physiology: Respiration",
@@ -34860,7 +34860,7 @@
         "Positive during expiration"
       ],
       "c": 2,
-      "n": 10
+      "n": 431
     },
     {
       "s": "Physiology: Respiration",
@@ -34872,7 +34872,7 @@
         "Sternocleidomastoid"
       ],
       "c": 2,
-      "n": 11
+      "n": 432
     },
     {
       "s": "Physiology: Respiration",
@@ -34884,7 +34884,7 @@
         "Sternocleidomastoid"
       ],
       "c": 1,
-      "n": 12
+      "n": 433
     },
     {
       "s": "Physiology: Respiration",
@@ -34896,7 +34896,7 @@
         "Diaphragm relaxation"
       ],
       "c": 1,
-      "n": 13
+      "n": 434
     },
     {
       "s": "Physiology: Respiration",
@@ -34908,7 +34908,7 @@
         "Diaphragm"
       ],
       "c": 0,
-      "n": 14
+      "n": 435
     },
     {
       "s": "Physiology: Respiration",
@@ -34920,7 +34920,7 @@
         "Passive"
       ],
       "c": 3,
-      "n": 15
+      "n": 436
     },
     {
       "s": "Physiology: Respiration",
@@ -34932,7 +34932,7 @@
         "Volume x pressure"
       ],
       "c": 1,
-      "n": 16
+      "n": 437
     },
     {
       "s": "Physiology: Respiration",
@@ -34944,7 +34944,7 @@
         "Atmospheric minus alveolar"
       ],
       "c": 0,
-      "n": 17
+      "n": 438
     },
     {
       "s": "Physiology: Respiration",
@@ -34956,7 +34956,7 @@
         "Volume-pressure curve"
       ],
       "c": 3,
-      "n": 18
+      "n": 439
     },
     {
       "s": "Physiology: Respiration",
@@ -34968,7 +34968,7 @@
         "Tidal volume x respiratory rate"
       ],
       "c": 3,
-      "n": 19
+      "n": 440
     },
     {
       "s": "Physiology: Respiration",
@@ -34980,7 +34980,7 @@
         "12 L/min"
       ],
       "c": 1,
-      "n": 20
+      "n": 441
     },
     {
       "s": "Physiology: Respiration",
@@ -34992,7 +34992,7 @@
         "IRV + VT"
       ],
       "c": 1,
-      "n": 21
+      "n": 442
     },
     {
       "s": "Physiology: Respiration",
@@ -35004,7 +35004,7 @@
         "1 L"
       ],
       "c": 1,
-      "n": 22
+      "n": 443
     },
     {
       "s": "Physiology: Respiration",
@@ -35016,7 +35016,7 @@
         "VC minus FRC"
       ],
       "c": 1,
-      "n": 23
+      "n": 444
     },
     {
       "s": "Physiology: Respiration",
@@ -35028,7 +35028,7 @@
         "1.5 L"
       ],
       "c": 3,
-      "n": 24
+      "n": 445
     },
     {
       "s": "Physiology: Respiration",
@@ -35040,7 +35040,7 @@
         "Tidal volume"
       ],
       "c": 2,
-      "n": 25
+      "n": 446
     },
     {
       "s": "Physiology: Respiration",
@@ -35052,7 +35052,7 @@
         "Pulse oximetry"
       ],
       "c": 2,
-      "n": 26
+      "n": 447
     },
     {
       "s": "Physiology: Respiration",
@@ -35064,7 +35064,7 @@
         "None of the respiratory muscles is contracted"
       ],
       "c": 3,
-      "n": 27
+      "n": 448
     },
     {
       "s": "Physiology: Respiration",
@@ -35076,7 +35076,7 @@
         "-4 cm H2O"
       ],
       "c": 0,
-      "n": 28
+      "n": 449
     },
     {
       "s": "Physiology: Respiration",
@@ -35088,7 +35088,7 @@
         "Surface tension of alveolar water"
       ],
       "c": 3,
-      "n": 29
+      "n": 450
     },
     {
       "s": "Physiology: Respiration",
@@ -35100,7 +35100,7 @@
         "Hyperventilation"
       ],
       "c": 1,
-      "n": 30
+      "n": 451
     },
     {
       "s": "Physiology: Respiration",
@@ -35112,7 +35112,7 @@
         "Only after birth"
       ],
       "c": 0,
-      "n": 31
+      "n": 452
     },
     {
       "s": "Physiology: Respiration",
@@ -35124,7 +35124,7 @@
         "Frequency x (tidal volume - dead space)"
       ],
       "c": 3,
-      "n": 32
+      "n": 453
     },
     {
       "s": "Physiology: Respiration",
@@ -35136,7 +35136,7 @@
         "9.75 L/min"
       ],
       "c": 0,
-      "n": 33
+      "n": 454
     },
     {
       "s": "Physiology: Respiration",
@@ -35148,7 +35148,7 @@
         "Dead space"
       ],
       "c": 1,
-      "n": 34
+      "n": 455
     },
     {
       "s": "Physiology: Respiration",
@@ -35160,7 +35160,7 @@
         "Increased compliance"
       ],
       "c": 2,
-      "n": 35
+      "n": 456
     },
     {
       "s": "Physiology: Respiration",
@@ -35172,7 +35172,7 @@
         "Elastic tendency of the thoracic cage to expand"
       ],
       "c": 3,
-      "n": 36
+      "n": 457
     },
     {
       "s": "Physiology: Respiration",
@@ -35184,7 +35184,7 @@
         "Middle only"
       ],
       "c": 0,
-      "n": 37
+      "n": 458
     },
     {
       "s": "Physiology: Respiration",
@@ -35196,7 +35196,7 @@
         "-20"
       ],
       "c": 2,
-      "n": 38
+      "n": 459
     },
     {
       "s": "Physiology: Respiration",
@@ -35208,7 +35208,7 @@
         "Ventilate worse"
       ],
       "c": 2,
-      "n": 39
+      "n": 460
     },
     {
       "s": "Physiology: Respiration",
@@ -35220,7 +35220,7 @@
         "Middle only"
       ],
       "c": 2,
-      "n": 40
+      "n": 461
     },
     {
       "s": "Physiology: Respiration",
@@ -35232,7 +35232,7 @@
         "Decreases"
       ],
       "c": 1,
-      "n": 41
+      "n": 462
     },
     {
       "s": "Physiology: Respiration",
@@ -35244,7 +35244,7 @@
         "A-V O2 difference x HR"
       ],
       "c": 1,
-      "n": 42
+      "n": 463
     },
     {
       "s": "Physiology: Respiration",
@@ -35256,7 +35256,7 @@
         "1.0 ml"
       ],
       "c": 0,
-      "n": 43
+      "n": 464
     },
     {
       "s": "Physiology: Respiration",
@@ -35268,7 +35268,7 @@
         "10 L/min"
       ],
       "c": 0,
-      "n": 44
+      "n": 465
     },
     {
       "s": "Physiology: Respiration",
@@ -35280,7 +35280,7 @@
         "0.2 ml O2/dl"
       ],
       "c": 0,
-      "n": 45
+      "n": 466
     },
     {
       "s": "Physiology: Respiration",
@@ -35292,7 +35292,7 @@
         "40 mm Hg"
       ],
       "c": 2,
-      "n": 46
+      "n": 467
     },
     {
       "s": "Physiology: Respiration",
@@ -35304,7 +35304,7 @@
         "25 mm Hg"
       ],
       "c": 3,
-      "n": 47
+      "n": 468
     },
     {
       "s": "Physiology: Respiration",
@@ -35316,7 +35316,7 @@
         "80 mm Hg"
       ],
       "c": 1,
-      "n": 48
+      "n": 469
     },
     {
       "s": "Physiology: Respiration",
@@ -35328,7 +35328,7 @@
         "50 mm Hg"
       ],
       "c": 2,
-      "n": 49
+      "n": 470
     },
     {
       "s": "Physiology: Respiration",
@@ -35340,7 +35340,7 @@
         "0 to 2 mm Hg"
       ],
       "c": 3,
-      "n": 50
+      "n": 471
     },
     {
       "s": "Physiology: Respiration",
@@ -35352,7 +35352,7 @@
         "Low resistance"
       ],
       "c": 3,
-      "n": 51
+      "n": 472
     },
     {
       "s": "Physiology: Respiration",
@@ -35364,7 +35364,7 @@
         "Coronary flow"
       ],
       "c": 2,
-      "n": 52
+      "n": 473
     },
     {
       "s": "Physiology: Respiration",
@@ -35376,7 +35376,7 @@
         "Right atrial pressure"
       ],
       "c": 2,
-      "n": 53
+      "n": 474
     },
     {
       "s": "Physiology: Respiration",
@@ -35388,7 +35388,7 @@
         "1 liter"
       ],
       "c": 2,
-      "n": 54
+      "n": 475
     },
     {
       "s": "Physiology: Respiration",
@@ -35400,7 +35400,7 @@
         "Vasoconstriction"
       ],
       "c": 2,
-      "n": 55
+      "n": 476
     },
     {
       "s": "Physiology: Respiration",
@@ -35412,7 +35412,7 @@
         "Lymph flow"
       ],
       "c": 2,
-      "n": 56
+      "n": 477
     },
     {
       "s": "Physiology: Respiration",
@@ -35424,7 +35424,7 @@
         "28 mm Hg"
       ],
       "c": 3,
-      "n": 57
+      "n": 478
     },
     {
       "s": "Physiology: Respiration",
@@ -35436,7 +35436,7 @@
         "Plasma proteins"
       ],
       "c": 1,
-      "n": 58
+      "n": 479
     },
     {
       "s": "Physiology: Respiration",
@@ -35448,7 +35448,7 @@
         "Distance and molecular weight"
       ],
       "c": 0,
-      "n": 59
+      "n": 480
     },
     {
       "s": "Physiology: Respiration",
@@ -35460,7 +35460,7 @@
         "Distance and square root of molecular weight"
       ],
       "c": 3,
-      "n": 60
+      "n": 481
     },
     {
       "s": "Physiology: Respiration",
@@ -35472,7 +35472,7 @@
         "50%"
       ],
       "c": 0,
-      "n": 61
+      "n": 482
     },
     {
       "s": "Physiology: Respiration",
@@ -35484,7 +35484,7 @@
         "20 mm Hg"
       ],
       "c": 2,
-      "n": 62
+      "n": 483
     },
     {
       "s": "Physiology: Respiration",
@@ -35496,7 +35496,7 @@
         "Half of normal"
       ],
       "c": 3,
-      "n": 63
+      "n": 484
     },
     {
       "s": "Physiology: Respiration",
@@ -35508,7 +35508,7 @@
         "O2 content"
       ],
       "c": 2,
-      "n": 64
+      "n": 485
     },
     {
       "s": "Physiology: Respiration",
@@ -35520,7 +35520,7 @@
         "Double PCO2"
       ],
       "c": 1,
-      "n": 65
+      "n": 486
     },
     {
       "s": "Physiology: Respiration",
@@ -35532,7 +35532,7 @@
         "713 mm Hg (760 minus 47)"
       ],
       "c": 3,
-      "n": 66
+      "n": 487
     },
     {
       "s": "Physiology: Respiration",
@@ -35544,7 +35544,7 @@
         "100 mm Hg"
       ],
       "c": 0,
-      "n": 67
+      "n": 488
     },
     {
       "s": "Physiology: Respiration",
@@ -35556,7 +35556,7 @@
         "PIO2 x R"
       ],
       "c": 0,
-      "n": 68
+      "n": 489
     },
     {
       "s": "Physiology: Respiration",
@@ -35568,7 +35568,7 @@
         "2.0"
       ],
       "c": 0,
-      "n": 69
+      "n": 490
     },
     {
       "s": "Physiology: Respiration",
@@ -35580,7 +35580,7 @@
         "CO2 output divided by O2 uptake"
       ],
       "c": 3,
-      "n": 70
+      "n": 491
     },
     {
       "s": "Physiology: Respiration",
@@ -35592,7 +35592,7 @@
         "Dead space"
       ],
       "c": 2,
-      "n": 71
+      "n": 492
     },
     {
       "s": "Physiology: Respiration",
@@ -35604,7 +35604,7 @@
         "Alveolar air at rest"
       ],
       "c": 2,
-      "n": 72
+      "n": 493
     },
     {
       "s": "Physiology: Respiration",
@@ -35616,7 +35616,7 @@
         "60 and 50 mm Hg"
       ],
       "c": 1,
-      "n": 73
+      "n": 494
     },
     {
       "s": "Physiology: Respiration",
@@ -35628,7 +35628,7 @@
         "104 and 40 mm Hg"
       ],
       "c": 3,
-      "n": 74
+      "n": 495
     },
     {
       "s": "Physiology: Respiration",
@@ -35640,7 +35640,7 @@
         "Helium"
       ],
       "c": 0,
-      "n": 75
+      "n": 496
     },
     {
       "s": "Physiology: Respiration",
@@ -35652,7 +35652,7 @@
         "High"
       ],
       "c": 2,
-      "n": 76
+      "n": 497
     },
     {
       "s": "Physiology: Respiration",
@@ -35664,7 +35664,7 @@
         "No change"
       ],
       "c": 1,
-      "n": 77
+      "n": 498
     },
     {
       "s": "Physiology: Respiration",
@@ -35676,7 +35676,7 @@
         "Inspired air"
       ],
       "c": 1,
-      "n": 78
+      "n": 499
     },
     {
       "s": "Physiology: Respiration",
@@ -35688,7 +35688,7 @@
         "Venous blood"
       ],
       "c": 1,
-      "n": 79
+      "n": 500
     },
     {
       "s": "Physiology: Respiration",
@@ -35700,7 +35700,7 @@
         "High VA/Q (ventilation exceeds blood flow)"
       ],
       "c": 3,
-      "n": 80
+      "n": 501
     },
     {
       "s": "Physiology: Respiration",
@@ -35712,7 +35712,7 @@
         "Breathing 100% O2"
       ],
       "c": 3,
-      "n": 81
+      "n": 502
     },
     {
       "s": "Physiology: Respiration",
@@ -35724,7 +35724,7 @@
         "600 mm Hg"
       ],
       "c": 3,
-      "n": 82
+      "n": 503
     },
     {
       "s": "Physiology: Respiration",
@@ -35736,7 +35736,7 @@
         "Anatomic dead space plus alveolar dead space"
       ],
       "c": 3,
-      "n": 83
+      "n": 504
     },
     {
       "s": "Physiology: Respiration",
@@ -35748,7 +35748,7 @@
         "Ventilated but not perfused"
       ],
       "c": 3,
-      "n": 84
+      "n": 505
     },
     {
       "s": "Physiology: Respiration",
@@ -35760,7 +35760,7 @@
         "It never equilibrates"
       ],
       "c": 2,
-      "n": 85
+      "n": 506
     },
     {
       "s": "Physiology: Respiration",
@@ -35772,7 +35772,7 @@
         "Decreases but blood still becomes saturated"
       ],
       "c": 3,
-      "n": 86
+      "n": 507
     },
     {
       "s": "Physiology: Respiration",
@@ -35784,7 +35784,7 @@
         "5"
       ],
       "c": 2,
-      "n": 87
+      "n": 508
     },
     {
       "s": "Physiology: Respiration",
@@ -35796,7 +35796,7 @@
         "60 mm Hg"
       ],
       "c": 2,
-      "n": 88
+      "n": 509
     },
     {
       "s": "Physiology: Respiration",
@@ -35808,7 +35808,7 @@
         "Doubled"
       ],
       "c": 0,
-      "n": 89
+      "n": 510
     },
     {
       "s": "Physiology: Respiration",
@@ -35820,7 +35820,7 @@
         "100% saturated with PO2 104 mm Hg"
       ],
       "c": 3,
-      "n": 90
+      "n": 511
     },
     {
       "s": "Physiology: Respiration",
@@ -35832,7 +35832,7 @@
         "25%"
       ],
       "c": 3,
-      "n": 91
+      "n": 512
     },
     {
       "s": "Physiology: Respiration",
@@ -35844,7 +35844,7 @@
         "75% saturated with PO2 40 mm Hg"
       ],
       "c": 3,
-      "n": 92
+      "n": 513
     },
     {
       "s": "Physiology: Respiration",
@@ -35856,7 +35856,7 @@
         "10 mm Hg"
       ],
       "c": 1,
-      "n": 93
+      "n": 514
     },
     {
       "s": "Physiology: Respiration",
@@ -35868,7 +35868,7 @@
         "O2 content but not PO2 or saturation"
       ],
       "c": 3,
-      "n": 94
+      "n": 515
     },
     {
       "s": "Physiology: Respiration",
@@ -35880,7 +35880,7 @@
         "1000"
       ],
       "c": 2,
-      "n": 95
+      "n": 516
     },
     {
       "s": "Physiology: Respiration",
@@ -35892,7 +35892,7 @@
         "Not at all"
       ],
       "c": 0,
-      "n": 96
+      "n": 517
     },
     {
       "s": "Physiology: Respiration",
@@ -35904,7 +35904,7 @@
         "Zero"
       ],
       "c": 1,
-      "n": 97
+      "n": 518
     },
     {
       "s": "Physiology: Respiration",
@@ -35916,7 +35916,7 @@
         "Decreased temperature"
       ],
       "c": 0,
-      "n": 98
+      "n": 519
     },
     {
       "s": "Physiology: Respiration",
@@ -35928,7 +35928,7 @@
         "Lower O2 affinity"
       ],
       "c": 2,
-      "n": 99
+      "n": 520
     },
     {
       "s": "Physiology: Respiration",
@@ -35940,7 +35940,7 @@
         "All aspects of respiration"
       ],
       "c": 3,
-      "n": 100
+      "n": 521
     },
     {
       "s": "Physiology: Respiration",
@@ -35952,7 +35952,7 @@
         "O2"
       ],
       "c": 0,
-      "n": 101
+      "n": 522
     },
     {
       "s": "Physiology: Respiration",
@@ -35964,7 +35964,7 @@
         "Is blocked"
       ],
       "c": 1,
-      "n": 102
+      "n": 523
     },
     {
       "s": "Physiology: Respiration",
@@ -35976,7 +35976,7 @@
         "Generates basic rhythm"
       ],
       "c": 0,
-      "n": 103
+      "n": 524
     },
     {
       "s": "Physiology: Respiration",
@@ -35988,7 +35988,7 @@
         "Pneumotaxic center"
       ],
       "c": 2,
-      "n": 104
+      "n": 525
     },
     {
       "s": "Physiology: Respiration",
@@ -36000,7 +36000,7 @@
         "Exercise"
       ],
       "c": 1,
-      "n": 105
+      "n": 526
     },
     {
       "s": "Physiology: Respiration",
@@ -36012,7 +36012,7 @@
         "2.0"
       ],
       "c": 1,
-      "n": 106
+      "n": 527
     },
     {
       "s": "Physiology: Respiration",
@@ -36024,7 +36024,7 @@
         "Fats"
       ],
       "c": 2,
-      "n": 107
+      "n": 528
     },
     {
       "s": "Physiology: Respiration",
@@ -36036,7 +36036,7 @@
         "Fats"
       ],
       "c": 3,
-      "n": 108
+      "n": 529
     },
     {
       "s": "Physiology: Respiration",
@@ -36048,7 +36048,7 @@
         "Active chloride pump"
       ],
       "c": 2,
-      "n": 109
+      "n": 530
     },
     {
       "s": "Physiology: Respiration",
@@ -36060,7 +36060,7 @@
         "Into the red cell"
       ],
       "c": 2,
-      "n": 110
+      "n": 531
     },
     {
       "s": "Physiology: Respiration",
@@ -36072,7 +36072,7 @@
         "Water moves in to maintain osmotic equilibrium"
       ],
       "c": 3,
-      "n": 111
+      "n": 532
     },
     {
       "s": "Physiology: Respiration",
@@ -36084,7 +36084,7 @@
         "Carbon monoxide"
       ],
       "c": 1,
-      "n": 112
+      "n": 533
     },
     {
       "s": "Physiology: Respiration",
@@ -36096,7 +36096,7 @@
         "Carotid body"
       ],
       "c": 0,
-      "n": 113
+      "n": 534
     },
     {
       "s": "Physiology: Respiration",
@@ -36108,7 +36108,7 @@
         "Increasing inspiration"
       ],
       "c": 0,
-      "n": 114
+      "n": 535
     },
     {
       "s": "Physiology: Respiration",
@@ -36120,7 +36120,7 @@
         "Inhibition of the chemosensitive area and reduced ventilation"
       ],
       "c": 3,
-      "n": 115
+      "n": 536
     },
     {
       "s": "Physiology: Respiration",
@@ -36132,7 +36132,7 @@
         "20 to 30"
       ],
       "c": 1,
-      "n": 116
+      "n": 537
     },
     {
       "s": "Physiology: Respiration",
@@ -36144,7 +36144,7 @@
         "Absent"
       ],
       "c": 1,
-      "n": 117
+      "n": 538
     },
     {
       "s": "Physiology: Respiration",
@@ -36156,7 +36156,7 @@
         "60 mm Hg"
       ],
       "c": 0,
-      "n": 118
+      "n": 539
     },
     {
       "s": "Physiology: Respiration",
@@ -36168,7 +36168,7 @@
         "150"
       ],
       "c": 0,
-      "n": 119
+      "n": 540
     },
     {
       "s": "Physiology: Respiration",
@@ -36180,7 +36180,7 @@
         "Very low arterial PO2"
       ],
       "c": 3,
-      "n": 120
+      "n": 541
     },
     {
       "s": "Physiology: Respiration",
@@ -36192,7 +36192,7 @@
         "PO2"
       ],
       "c": 1,
-      "n": 121
+      "n": 542
     },
     {
       "s": "Physiology: Respiration",
@@ -36204,7 +36204,7 @@
         "Remain almost normal"
       ],
       "c": 3,
-      "n": 122
+      "n": 543
     },
     {
       "s": "Physiology: Respiration",
@@ -36216,7 +36216,7 @@
         "Venous chemoreceptors"
       ],
       "c": 1,
-      "n": 123
+      "n": 544
     },
     {
       "s": "Physiology: Respiration",
@@ -36228,7 +36228,7 @@
         "1.5-fold"
       ],
       "c": 2,
-      "n": 124
+      "n": 545
     },
     {
       "s": "Physiology: Respiration",
@@ -36240,7 +36240,7 @@
         "Increased diffusing capacity"
       ],
       "c": 0,
-      "n": 125
+      "n": 546
     },
     {
       "s": "Physiology: Respiration",
@@ -36252,7 +36252,7 @@
         "Left heart disease"
       ],
       "c": 0,
-      "n": 126
+      "n": 547
     },
     {
       "s": "Physiology: Respiration",
@@ -36264,7 +36264,7 @@
         "A phase lag in PCO2 between lung blood and respiratory center"
       ],
       "c": 3,
-      "n": 127
+      "n": 548
     },
     {
       "s": "Physiology: Respiration",
@@ -36276,7 +36276,7 @@
         "Asthma"
       ],
       "c": 0,
-      "n": 128
+      "n": 549
     },
     {
       "s": "Physiology: Respiration",
@@ -36288,7 +36288,7 @@
         "TLC minus RV"
       ],
       "c": 3,
-      "n": 129
+      "n": 550
     },
     {
       "s": "Physiology: Respiration",
@@ -36300,7 +36300,7 @@
         "4.5 liters"
       ],
       "c": 3,
-      "n": 130
+      "n": 551
     },
     {
       "s": "Physiology: Respiration",
@@ -36312,7 +36312,7 @@
         "Effort-dependent"
       ],
       "c": 2,
-      "n": 131
+      "n": 552
     },
     {
       "s": "Physiology: Respiration",
@@ -36324,7 +36324,7 @@
         "Airway obstruction"
       ],
       "c": 1,
-      "n": 132
+      "n": 553
     },
     {
       "s": "Physiology: Respiration",
@@ -36336,7 +36336,7 @@
         "Quiet breathing"
       ],
       "c": 2,
-      "n": 133
+      "n": 554
     },
     {
       "s": "Physiology: Respiration",
@@ -36348,7 +36348,7 @@
         "30%"
       ],
       "c": 2,
-      "n": 134
+      "n": 555
     },
     {
       "s": "Physiology: Respiration",
@@ -36360,7 +36360,7 @@
         "Asthma"
       ],
       "c": 1,
-      "n": 135
+      "n": 556
     },
     {
       "s": "Physiology: Respiration",
@@ -36372,7 +36372,7 @@
         "Fibrosis"
       ],
       "c": 2,
-      "n": 136
+      "n": 557
     },
     {
       "s": "Physiology: Respiration",
@@ -36384,7 +36384,7 @@
         "Alkalosis"
       ],
       "c": 1,
-      "n": 137
+      "n": 558
     },
     {
       "s": "Physiology: Respiration",
@@ -36396,7 +36396,7 @@
         "Collapsed lung"
       ],
       "c": 1,
-      "n": 138
+      "n": 559
     },
     {
       "s": "Physiology: Respiration",
@@ -36408,7 +36408,7 @@
         "Aorta"
       ],
       "c": 2,
-      "n": 139
+      "n": 560
     },
     {
       "s": "Physiology: Respiration",
@@ -36420,7 +36420,7 @@
         "Increased"
       ],
       "c": 3,
-      "n": 140
+      "n": 561
     },
     {
       "s": "Physiology: Respiration",
@@ -36432,7 +36432,7 @@
         "Resistance"
       ],
       "c": 0,
-      "n": 141
+      "n": 562
     },
     {
       "s": "Physiology: Respiration",
@@ -36444,7 +36444,7 @@
         "Normal"
       ],
       "c": 1,
-      "n": 142
+      "n": 563
     },
     {
       "s": "Physiology: Respiration",
@@ -36456,7 +36456,7 @@
         "Surface tension"
       ],
       "c": 3,
-      "n": 143
+      "n": 564
     },
     {
       "s": "Physiology: Respiration",
@@ -36468,7 +36468,7 @@
         "Hematocrit only"
       ],
       "c": 0,
-      "n": 144
+      "n": 565
     },
     {
       "s": "Physiology: Respiration",
@@ -36480,7 +36480,7 @@
         "Is unchanged"
       ],
       "c": 2,
-      "n": 145
+      "n": 566
     },
     {
       "s": "Physiology: Respiration",
@@ -36492,7 +36492,7 @@
         "Restrictive lung disease"
       ],
       "c": 3,
-      "n": 146
+      "n": 567
     },
     {
       "s": "Physiology: Respiration",
@@ -36504,7 +36504,7 @@
         "Increased compliance"
       ],
       "c": 1,
-      "n": 147
+      "n": 568
     },
     {
       "s": "Physiology: Respiration",
@@ -36516,7 +36516,7 @@
         "Normal ventilation"
       ],
       "c": 2,
-      "n": 148
+      "n": 569
     },
     {
       "s": "Physiology: Aviation, Space & Diving",
@@ -36528,7 +36528,7 @@
         "3"
       ],
       "c": 2,
-      "n": 1
+      "n": 570
     },
     {
       "s": "Physiology: Aviation, Space & Diving",
@@ -36540,7 +36540,7 @@
         "1"
       ],
       "c": 3,
-      "n": 2
+      "n": 571
     },
     {
       "s": "Physiology: Aviation, Space & Diving",
@@ -36552,7 +36552,7 @@
         "149 mm Hg"
       ],
       "c": 2,
-      "n": 3
+      "n": 572
     },
     {
       "s": "Physiology: Aviation, Space & Diving",
@@ -36564,7 +36564,7 @@
         "6"
       ],
       "c": 2,
-      "n": 4
+      "n": 573
     },
     {
       "s": "Physiology: Aviation, Space & Diving",
@@ -36576,7 +36576,7 @@
         "P x V = constant only at altitude"
       ],
       "c": 2,
-      "n": 5
+      "n": 574
     },
     {
       "s": "Physiology: Aviation, Space & Diving",
@@ -36588,7 +36588,7 @@
         "6000 liters"
       ],
       "c": 0,
-      "n": 6
+      "n": 575
     },
     {
       "s": "Physiology: Aviation, Space & Diving",
@@ -36600,7 +36600,7 @@
         "Lower O2"
       ],
       "c": 1,
-      "n": 7
+      "n": 576
     },
     {
       "s": "Physiology: Aviation, Space & Diving",
@@ -36612,7 +36612,7 @@
         "100% O2"
       ],
       "c": 0,
-      "n": 8
+      "n": 577
     },
     {
       "s": "Physiology: Aviation, Space & Diving",
@@ -36624,7 +36624,7 @@
         "Increased blood pressure"
       ],
       "c": 2,
-      "n": 9
+      "n": 578
     },
     {
       "s": "Physiology: Aviation, Space & Diving",
@@ -36636,7 +36636,7 @@
         "Increases"
       ],
       "c": 0,
-      "n": 10
+      "n": 579
     },
     {
       "s": "Physiology: Aviation, Space & Diving",
@@ -36648,7 +36648,7 @@
         "Hypoxia"
       ],
       "c": 0,
-      "n": 11
+      "n": 580
     },
     {
       "s": "Physiology: Aviation, Space & Diving",
@@ -36660,7 +36660,7 @@
         "Increased ventilation and decreased PCO2"
       ],
       "c": 3,
-      "n": 12
+      "n": 581
     },
     {
       "s": "Physiology: Aviation, Space & Diving",
@@ -36672,7 +36672,7 @@
         "Bicarbonate"
       ],
       "c": 3,
-      "n": 13
+      "n": 582
     },
     {
       "s": "Physiology: Aviation, Space & Diving",
@@ -36684,7 +36684,7 @@
         "Increasing pH"
       ],
       "c": 1,
-      "n": 14
+      "n": 583
     },
     {
       "s": "Physiology: Aviation, Space & Diving",
@@ -36696,7 +36696,7 @@
         "Increased cellular O2 use ability"
       ],
       "c": 1,
-      "n": 15
+      "n": 584
     },
     {
       "s": "Physiology: Aviation, Space & Diving",
@@ -36708,7 +36708,7 @@
         "Only ventilation"
       ],
       "c": 2,
-      "n": 16
+      "n": 585
     },
     {
       "s": "Physiology: Aviation, Space & Diving",
@@ -36720,7 +36720,7 @@
         "Often greater than sea-level natives despite low PO2"
       ],
       "c": 3,
-      "n": 17
+      "n": 586
     },
     {
       "s": "Physiology: Aviation, Space & Diving",
@@ -36732,7 +36732,7 @@
         "60 mm Hg"
       ],
       "c": 0,
-      "n": 18
+      "n": 587
     },
     {
       "s": "Physiology: Aviation, Space & Diving",
@@ -36744,7 +36744,7 @@
         "Normal or greater O2 carriage despite lower PO2"
       ],
       "c": 3,
-      "n": 19
+      "n": 588
     },
     {
       "s": "Physiology: Aviation, Space & Diving",
@@ -36756,7 +36756,7 @@
         "Alkalosis"
       ],
       "c": 2,
-      "n": 20
+      "n": 589
     },
     {
       "s": "Physiology: Aviation, Space & Diving",
@@ -36768,7 +36768,7 @@
         "20 mm Hg"
       ],
       "c": 0,
-      "n": 21
+      "n": 590
     },
     {
       "s": "Physiology: Aviation, Space & Diving",
@@ -36780,7 +36780,7 @@
         "Blood loss"
       ],
       "c": 1,
-      "n": 22
+      "n": 591
     },
     {
       "s": "Physiology: Aviation, Space & Diving",
@@ -36792,7 +36792,7 @@
         "760 mm Hg"
       ],
       "c": 0,
-      "n": 23
+      "n": 592
     },
     {
       "s": "Physiology: Aviation, Space & Diving",
@@ -36804,7 +36804,7 @@
         "450 mm Hg"
       ],
       "c": 3,
-      "n": 24
+      "n": 593
     },
     {
       "s": "Physiology: Digestion",
@@ -36816,7 +36816,7 @@
         "Convert it to glucose absorbed in blood"
       ],
       "c": 1,
-      "n": 1
+      "n": 594
     },
     {
       "s": "Physiology: Digestion",
@@ -36828,7 +36828,7 @@
         "Insulin is excessive"
       ],
       "c": 2,
-      "n": 2
+      "n": 595
     },
     {
       "s": "Physiology: Digestion",
@@ -36840,7 +36840,7 @@
         "Oxygen and nitrogen"
       ],
       "c": 2,
-      "n": 3
+      "n": 596
     },
     {
       "s": "Physiology: Digestion",
@@ -36852,7 +36852,7 @@
         "Intestino-intestinal reflex"
       ],
       "c": 0,
-      "n": 4
+      "n": 597
     },
     {
       "s": "Physiology: Digestion",
@@ -36864,7 +36864,7 @@
         "Blood flow"
       ],
       "c": 2,
-      "n": 5
+      "n": 598
     },
     {
       "s": "Physiology: Digestion",
@@ -36876,7 +36876,7 @@
         "Causes mass movement"
       ],
       "c": 2,
-      "n": 6
+      "n": 599
     },
     {
       "s": "Physiology: Digestion",
@@ -36888,7 +36888,7 @@
         "The stomach is distended"
       ],
       "c": 2,
-      "n": 7
+      "n": 600
     },
     {
       "s": "Physiology: Digestion",
@@ -36900,7 +36900,7 @@
         "Bile enters the duodenum"
       ],
       "c": 1,
-      "n": 8
+      "n": 601
     },
     {
       "s": "Physiology: Digestion",
@@ -36912,7 +36912,7 @@
         "99.9%"
       ],
       "c": 1,
-      "n": 9
+      "n": 602
     },
     {
       "s": "Physiology: Digestion",
@@ -36924,7 +36924,7 @@
         "Colon"
       ],
       "c": 1,
-      "n": 10
+      "n": 603
     },
     {
       "s": "Physiology: Digestion",
@@ -36936,7 +36936,7 @@
         "Ileum with intrinsic factor"
       ],
       "c": 3,
-      "n": 11
+      "n": 604
     },
     {
       "s": "Physiology: Digestion",
@@ -36948,7 +36948,7 @@
         "Mucous neck cells"
       ],
       "c": 0,
-      "n": 12
+      "n": 605
     },
     {
       "s": "Physiology: Digestion",
@@ -36960,7 +36960,7 @@
         "Excess acid"
       ],
       "c": 2,
-      "n": 13
+      "n": 606
     },
     {
       "s": "Physiology: Digestion",
@@ -36972,7 +36972,7 @@
         "Saliva into the stomach"
       ],
       "c": 2,
-      "n": 14
+      "n": 607
     },
     {
       "s": "Physiology: Digestion",
@@ -36984,7 +36984,7 @@
         "Adenocarcinoma"
       ],
       "c": 3,
-      "n": 15
+      "n": 608
     },
     {
       "s": "Physiology: Digestion",
@@ -36996,7 +36996,7 @@
         "Seven"
       ],
       "c": 0,
-      "n": 16
+      "n": 609
     },
     {
       "s": "Physiology: Digestion",
@@ -37008,7 +37008,7 @@
         "50 to 70 mEq/L"
       ],
       "c": 3,
-      "n": 17
+      "n": 610
     },
     {
       "s": "Physiology: Digestion",
@@ -37020,7 +37020,7 @@
         "50%"
       ],
       "c": 2,
-      "n": 18
+      "n": 611
     },
     {
       "s": "Physiology: Digestion",
@@ -37032,7 +37032,7 @@
         "Plasma"
       ],
       "c": 3,
-      "n": 19
+      "n": 612
     },
     {
       "s": "Physiology: Digestion",
@@ -37044,7 +37044,7 @@
         "Not moved"
       ],
       "c": 0,
-      "n": 20
+      "n": 613
     },
     {
       "s": "Physiology: Digestion",
@@ -37056,7 +37056,7 @@
         "CCK"
       ],
       "c": 2,
-      "n": 21
+      "n": 614
     },
     {
       "s": "Physiology: Digestion",
@@ -37068,7 +37068,7 @@
         "Fat and protein in the small intestine"
       ],
       "c": 3,
-      "n": 22
+      "n": 615
     },
     {
       "s": "Physiology: Digestion",
@@ -37080,7 +37080,7 @@
         "Fat"
       ],
       "c": 1,
-      "n": 23
+      "n": 616
     },
     {
       "s": "Physiology: Digestion",
@@ -37092,7 +37092,7 @@
         "Gastrin"
       ],
       "c": 2,
-      "n": 24
+      "n": 617
     },
     {
       "s": "Physiology: Digestion",
@@ -37104,7 +37104,7 @@
         "CCK"
       ],
       "c": 2,
-      "n": 25
+      "n": 618
     },
     {
       "s": "Physiology: Digestion",
@@ -37116,7 +37116,7 @@
         "Lack of peristalsis in colon"
       ],
       "c": 0,
-      "n": 26
+      "n": 619
     },
     {
       "s": "Physiology: Digestion",
@@ -37128,7 +37128,7 @@
         "Failure to secrete intrinsic factor only"
       ],
       "c": 2,
-      "n": 27
+      "n": 620
     },
     {
       "s": "Physiology: Digestion",
@@ -37140,7 +37140,7 @@
         "Pentagastrin stimulation"
       ],
       "c": 3,
-      "n": 28
+      "n": 621
     },
     {
       "s": "Physiology: Digestion",
@@ -37152,7 +37152,7 @@
         "Bile is lacking"
       ],
       "c": 0,
-      "n": 29
+      "n": 622
     },
     {
       "s": "Physiology: Digestion",
@@ -37164,7 +37164,7 @@
         "Peptic (chief) cells"
       ],
       "c": 3,
-      "n": 30
+      "n": 623
     },
     {
       "s": "Physiology: Digestion",
@@ -37176,7 +37176,7 @@
         "HCl or pepsin"
       ],
       "c": 3,
-      "n": 31
+      "n": 624
     },
     {
       "s": "Physiology: Digestion",
@@ -37188,7 +37188,7 @@
         "Starch"
       ],
       "c": 1,
-      "n": 32
+      "n": 625
     },
     {
       "s": "Physiology: Digestion",
@@ -37200,7 +37200,7 @@
         "Stimulates gastric emptying"
       ],
       "c": 0,
-      "n": 33
+      "n": 626
     },
     {
       "s": "Physiology: Digestion",
@@ -37212,7 +37212,7 @@
         "Stimulating peristalsis"
       ],
       "c": 1,
-      "n": 34
+      "n": 627
     },
     {
       "s": "Physiology: Digestion",
@@ -37224,7 +37224,7 @@
         "Reduce further eating"
       ],
       "c": 3,
-      "n": 35
+      "n": 628
     },
     {
       "s": "Physiology: Digestion",
@@ -37236,7 +37236,7 @@
         "Gallbladder contraction, sphincter of Oddi relaxation and pancreatic enzyme secretion"
       ],
       "c": 3,
-      "n": 36
+      "n": 629
     },
     {
       "s": "Physiology: Digestion",
@@ -37248,7 +37248,7 @@
         "Gallbladder contraction"
       ],
       "c": 2,
-      "n": 37
+      "n": 630
     },
     {
       "s": "Physiology: Digestion",
@@ -37260,7 +37260,7 @@
         "Secretin and GLIP"
       ],
       "c": 3,
-      "n": 38
+      "n": 631
     },
     {
       "s": "Physiology: Digestion",
@@ -37272,7 +37272,7 @@
         "Gastrin"
       ],
       "c": 2,
-      "n": 39
+      "n": 632
     },
     {
       "s": "Physiology: Digestion",
@@ -37284,7 +37284,7 @@
         "Neurally mediated decrease in acid secretion"
       ],
       "c": 3,
-      "n": 40
+      "n": 633
     },
     {
       "s": "Physiology: Digestion",
@@ -37296,7 +37296,7 @@
         "The vagus nerve"
       ],
       "c": 3,
-      "n": 41
+      "n": 634
     },
     {
       "s": "Physiology: Digestion",
@@ -37308,7 +37308,7 @@
         "Smell, taste, chewing and thought of food"
       ],
       "c": 3,
-      "n": 42
+      "n": 635
     },
     {
       "s": "Physiology: Digestion",
@@ -37320,7 +37320,7 @@
         "Increase it"
       ],
       "c": 1,
-      "n": 43
+      "n": 636
     },
     {
       "s": "Physiology: Digestion",
@@ -37332,7 +37332,7 @@
         "Histamine H2 receptors"
       ],
       "c": 0,
-      "n": 44
+      "n": 637
     },
     {
       "s": "Physiology: Digestion",
@@ -37344,7 +37344,7 @@
         "Cause mass movements"
       ],
       "c": 1,
-      "n": 45
+      "n": 638
     },
     {
       "s": "Physiology: Digestion",
@@ -37356,7 +37356,7 @@
         "Absent"
       ],
       "c": 3,
-      "n": 46
+      "n": 639
     },
     {
       "s": "Physiology: Digestion",
@@ -37368,7 +37368,7 @@
         "Insulin"
       ],
       "c": 0,
-      "n": 47
+      "n": 640
     },
     {
       "s": "Physiology: Digestion",
@@ -37380,7 +37380,7 @@
         "Potassium channels"
       ],
       "c": 1,
-      "n": 48
+      "n": 641
     },
     {
       "s": "Physiology: Digestion",
@@ -37392,7 +37392,7 @@
         "Water channels"
       ],
       "c": 1,
-      "n": 49
+      "n": 642
     },
     {
       "s": "Physiology: Digestion",
@@ -37404,7 +37404,7 @@
         "Crypts of Lieberkuhn"
       ],
       "c": 3,
-      "n": 50
+      "n": 643
     },
     {
       "s": "Physiology: Digestion",
@@ -37416,7 +37416,7 @@
         "60 days"
       ],
       "c": 2,
-      "n": 51
+      "n": 644
     },
     {
       "s": "Physiology: Digestion",
@@ -37428,7 +37428,7 @@
         "Immediately after a meal"
       ],
       "c": 0,
-      "n": 52
+      "n": 645
     },
     {
       "s": "Physiology: Digestion",
@@ -37440,7 +37440,7 @@
         "Pylorus contraction"
       ],
       "c": 1,
-      "n": 53
+      "n": 646
     },
     {
       "s": "Physiology: Digestion",
@@ -37452,7 +37452,7 @@
         "Four terminal amino acids of gastrin plus alanine"
       ],
       "c": 3,
-      "n": 54
+      "n": 647
     },
     {
       "s": "Physiology: Digestion",
@@ -37464,7 +37464,7 @@
         "Closure of upper esophageal sphincter"
       ],
       "c": 2,
-      "n": 55
+      "n": 648
     },
     {
       "s": "Physiology: Digestion",
@@ -37476,7 +37476,7 @@
         "A sagittal slit that selects food bolus size"
       ],
       "c": 3,
-      "n": 56
+      "n": 649
     },
     {
       "s": "Physiology: Digestion",
@@ -37488,7 +37488,7 @@
         "The slow-wave frequency"
       ],
       "c": 3,
-      "n": 57
+      "n": 650
     },
     {
       "s": "Physiology: Digestion",
@@ -37500,7 +37500,7 @@
         "Closing of internal sphincter"
       ],
       "c": 0,
-      "n": 58
+      "n": 651
     },
     {
       "s": "Physiology: Digestion",
@@ -37512,7 +37512,7 @@
         "No defecation"
       ],
       "c": 0,
-      "n": 59
+      "n": 652
     },
     {
       "s": "Physiology: Digestion",
@@ -37524,7 +37524,7 @@
         "The conscious brain"
       ],
       "c": 3,
-      "n": 60
+      "n": 653
     },
     {
       "s": "Physiology: Digestion",
@@ -37536,7 +37536,7 @@
         "Pancreatitis"
       ],
       "c": 2,
-      "n": 61
+      "n": 654
     },
     {
       "s": "Physiology: Digestion",
@@ -37548,7 +37548,7 @@
         "Reduced acid secretion"
       ],
       "c": 3,
-      "n": 62
+      "n": 655
     },
     {
       "s": "Physiology: Digestion",
@@ -37560,7 +37560,7 @@
         "GLIP"
       ],
       "c": 1,
-      "n": 63
+      "n": 656
     },
     {
       "s": "Physiology: Digestion",
@@ -37572,7 +37572,7 @@
         "Gastrin"
       ],
       "c": 2,
-      "n": 64
+      "n": 657
     },
     {
       "s": "Physiology: Digestion",
@@ -37584,7 +37584,7 @@
         "Histamine"
       ],
       "c": 1,
-      "n": 65
+      "n": 658
     },
     {
       "s": "Physiology: Digestion",
@@ -37596,7 +37596,7 @@
         "Have no effect on acid secretion"
       ],
       "c": 3,
-      "n": 66
+      "n": 659
     },
     {
       "s": "Physiology: Digestion",
@@ -37608,7 +37608,7 @@
         "Vagal stimulation"
       ],
       "c": 0,
-      "n": 67
+      "n": 660
     },
     {
       "s": "Physiology: Digestion",
@@ -37620,7 +37620,7 @@
         "Peristalsis"
       ],
       "c": 0,
-      "n": 68
+      "n": 661
     },
     {
       "s": "Physiology: Digestion",
@@ -37632,7 +37632,7 @@
         "Upper GI tract, especially the duodenum"
       ],
       "c": 3,
-      "n": 69
+      "n": 662
     },
     {
       "s": "Physiology: Digestion",
@@ -37644,7 +37644,7 @@
         "Abdominal relaxation"
       ],
       "c": 0,
-      "n": 70
+      "n": 663
     },
     {
       "s": "Physiology: Digestion",
@@ -37656,7 +37656,7 @@
         "Chief cells"
       ],
       "c": 0,
-      "n": 71
+      "n": 664
     },
     {
       "s": "Physiology: Digestion",
@@ -37668,7 +37668,7 @@
         "Pepsin"
       ],
       "c": 0,
-      "n": 72
+      "n": 665
     },
     {
       "s": "Physiology: Digestion",
@@ -37680,7 +37680,7 @@
         "Chymotrypsinogen, procarboxypeptidase, proelastase and more trypsinogen"
       ],
       "c": 3,
-      "n": 73
+      "n": 666
     },
     {
       "s": "Physiology: Digestion",
@@ -37692,7 +37692,7 @@
         "Bile loss"
       ],
       "c": 2,
-      "n": 74
+      "n": 667
     },
     {
       "s": "Physiology: Digestion",
@@ -37704,7 +37704,7 @@
         "Synergistically"
       ],
       "c": 3,
-      "n": 75
+      "n": 668
     },
     {
       "s": "Physiology: Digestion",
@@ -37716,7 +37716,7 @@
         "Increased acid secretion and decreased plasma gastrin"
       ],
       "c": 3,
-      "n": 76
+      "n": 669
     },
     {
       "s": "Physiology: Digestion",
@@ -37728,7 +37728,7 @@
         "Duodenal ulcer"
       ],
       "c": 3,
-      "n": 77
+      "n": 670
     },
     {
       "s": "Physiology: Digestion",
@@ -37740,7 +37740,7 @@
         "Antagonistic effects"
       ],
       "c": 0,
-      "n": 78
+      "n": 671
     },
     {
       "s": "Physiology: Digestion",
@@ -37752,7 +37752,7 @@
         "Only CCK acts"
       ],
       "c": 1,
-      "n": 79
+      "n": 672
     },
     {
       "s": "Physiology: Digestion",
@@ -37764,7 +37764,7 @@
         "Open permanently"
       ],
       "c": 2,
-      "n": 80
+      "n": 673
     },
     {
       "s": "Physiology: Digestion",
@@ -37776,7 +37776,7 @@
         "Be unchanged"
       ],
       "c": 1,
-      "n": 81
+      "n": 674
     },
     {
       "s": "Physiology: Digestion",
@@ -37788,7 +37788,7 @@
         "20%"
       ],
       "c": 1,
-      "n": 82
+      "n": 675
     },
     {
       "s": "Physiology: Digestion",
@@ -37800,7 +37800,7 @@
         "Amylase"
       ],
       "c": 2,
-      "n": 83
+      "n": 676
     },
     {
       "s": "Physiology: Digestion",
@@ -37812,7 +37812,7 @@
         "Ammonia (then ammonium)"
       ],
       "c": 3,
-      "n": 84
+      "n": 677
     },
     {
       "s": "Physiology: Digestion",
@@ -37824,7 +37824,7 @@
         "Raises mucosal pH only"
       ],
       "c": 1,
-      "n": 85
+      "n": 678
     },
     {
       "s": "Physiology: Digestion",
@@ -37836,7 +37836,7 @@
         "Antral function"
       ],
       "c": 2,
-      "n": 86
+      "n": 679
     },
     {
       "s": "Physiology: Digestion",
@@ -37848,7 +37848,7 @@
         "Only by gastrin"
       ],
       "c": 0,
-      "n": 87
+      "n": 680
     },
     {
       "s": "Physiology: Digestion",
@@ -37860,7 +37860,7 @@
         "Threshold"
       ],
       "c": 3,
-      "n": 88
+      "n": 681
     },
     {
       "s": "Physiology: Digestion",
@@ -37872,7 +37872,7 @@
         "Depolarizes smooth muscle"
       ],
       "c": 0,
-      "n": 89
+      "n": 682
     },
     {
       "s": "Physiology: Digestion",
@@ -37884,7 +37884,7 @@
         "Is destroyed"
       ],
       "c": 0,
-      "n": 90
+      "n": 683
     },
     {
       "s": "Physiology: Digestion",
@@ -37896,7 +37896,7 @@
         "By vagus only"
       ],
       "c": 0,
-      "n": 91
+      "n": 684
     },
     {
       "s": "Physiology: Digestion",
@@ -37908,7 +37908,7 @@
         "The lacteal and vein"
       ],
       "c": 0,
-      "n": 92
+      "n": 685
     },
     {
       "s": "Physiology: Digestion",
@@ -37920,7 +37920,7 @@
         "Thick walls"
       ],
       "c": 1,
-      "n": 93
+      "n": 686
     },
     {
       "s": "Physiology: Digestion",
@@ -37932,7 +37932,7 @@
         "GI mucosa and exocrine pancreas"
       ],
       "c": 3,
-      "n": 94
+      "n": 687
     },
     {
       "s": "Physiology: Digestion",
@@ -37944,7 +37944,7 @@
         "Atrophies"
       ],
       "c": 3,
-      "n": 95
+      "n": 688
     },
     {
       "s": "Physiology: Digestion",
@@ -37956,7 +37956,7 @@
         "Causes atrophy"
       ],
       "c": 1,
-      "n": 96
+      "n": 689
     },
     {
       "s": "Physiology: Digestion",
@@ -37968,7 +37968,7 @@
         "Motilin only"
       ],
       "c": 2,
-      "n": 97
+      "n": 690
     },
     {
       "s": "Physiology: Digestion",
@@ -37980,7 +37980,7 @@
         "Enterogastric reflex"
       ],
       "c": 1,
-      "n": 98
+      "n": 691
     },
     {
       "s": "Physiology: Digestion",
@@ -37992,7 +37992,7 @@
         "Ileal relaxation"
       ],
       "c": 0,
-      "n": 99
+      "n": 692
     },
     {
       "s": "Physiology: Digestion",
@@ -38004,7 +38004,7 @@
         "By hormone"
       ],
       "c": 1,
-      "n": 100
+      "n": 693
     },
     {
       "s": "Physiology: Digestion",
@@ -38016,7 +38016,7 @@
         "Healing"
       ],
       "c": 1,
-      "n": 101
+      "n": 694
     },
     {
       "s": "Physiology: Digestion",
@@ -38028,7 +38028,7 @@
         "Mucus, gastrin, prostaglandins, growth factors"
       ],
       "c": 3,
-      "n": 102
+      "n": 695
     },
     {
       "s": "Physiology: Digestion",
@@ -38040,7 +38040,7 @@
         "Mucus"
       ],
       "c": 2,
-      "n": 103
+      "n": 696
     },
     {
       "s": "Physiology: Digestion",
@@ -38052,7 +38052,7 @@
         "Lipase"
       ],
       "c": 2,
-      "n": 104
+      "n": 697
     },
     {
       "s": "Physiology: Digestion",
@@ -38064,7 +38064,7 @@
         "Colipase"
       ],
       "c": 3,
-      "n": 105
+      "n": 698
     },
     {
       "s": "Physiology: Digestion",
@@ -38076,7 +38076,7 @@
         "Bile salts"
       ],
       "c": 0,
-      "n": 106
+      "n": 699
     },
     {
       "s": "Physiology: Digestion",
@@ -38088,7 +38088,7 @@
         "Monoglycerides and free fatty acids surrounded by bile salts"
       ],
       "c": 3,
-      "n": 107
+      "n": 700
     },
     {
       "s": "Physiology: Digestion",
@@ -38100,7 +38100,7 @@
         "New triglycerides packaged into chylomicrons"
       ],
       "c": 3,
-      "n": 108
+      "n": 701
     },
     {
       "s": "Physiology: Digestion",
@@ -38112,7 +38112,7 @@
         "Hepatic artery"
       ],
       "c": 1,
-      "n": 109
+      "n": 702
     },
     {
       "s": "Physiology: Digestion",
@@ -38124,7 +38124,7 @@
         "Gastrin"
       ],
       "c": 0,
-      "n": 110
+      "n": 703
     },
     {
       "s": "Physiology: Digestion",
@@ -38136,7 +38136,7 @@
         "Muscarinic receptors"
       ],
       "c": 2,
-      "n": 111
+      "n": 704
     },
     {
       "s": "Physiology: Digestion",
@@ -38148,7 +38148,7 @@
         "Increase mucus"
       ],
       "c": 1,
-      "n": 112
+      "n": 705
     },
     {
       "s": "Physiology: Digestion",
@@ -38160,7 +38160,7 @@
         "Sodium channels"
       ],
       "c": 1,
-      "n": 113
+      "n": 706
     },
     {
       "s": "Physiology: Digestion",
@@ -38172,7 +38172,7 @@
         "cAMP-regulated chloride channel"
       ],
       "c": 3,
-      "n": 114
+      "n": 707
     },
     {
       "s": "Physiology: Digestion",
@@ -38184,7 +38184,7 @@
         "Gallstones"
       ],
       "c": 2,
-      "n": 115
+      "n": 708
     },
     {
       "s": "Physiology: Digestion",
@@ -38196,7 +38196,7 @@
         "Acid secretion"
       ],
       "c": 1,
-      "n": 116
+      "n": 709
     },
     {
       "s": "Physiology: Digestion",
@@ -38208,7 +38208,7 @@
         "Norepinephrine"
       ],
       "c": 1,
-      "n": 117
+      "n": 710
     },
     {
       "s": "Physiology: Digestion",
@@ -38220,7 +38220,7 @@
         "Esophagus only"
       ],
       "c": 0,
-      "n": 118
+      "n": 711
     },
     {
       "s": "Physiology: Digestion",
@@ -38232,7 +38232,7 @@
         "Bile release"
       ],
       "c": 0,
-      "n": 119
+      "n": 712
     },
     {
       "s": "Physiology: Digestion",
@@ -38244,7 +38244,7 @@
         "Ileum"
       ],
       "c": 0,
-      "n": 120
+      "n": 713
     },
     {
       "s": "Physiology: Digestion",
@@ -38256,7 +38256,7 @@
         "Small intestine"
       ],
       "c": 1,
-      "n": 121
+      "n": 714
     },
     {
       "s": "Physiology: Digestion",
@@ -38268,7 +38268,7 @@
         "Vagus nerve"
       ],
       "c": 3,
-      "n": 122
+      "n": 715
     },
     {
       "s": "Physiology: Digestion",
@@ -38280,7 +38280,7 @@
         "2%"
       ],
       "c": 2,
-      "n": 123
+      "n": 716
     },
     {
       "s": "Physiology: Digestion",
@@ -38292,7 +38292,7 @@
         "Stimulate CCK"
       ],
       "c": 2,
-      "n": 124
+      "n": 717
     },
     {
       "s": "Physiology: Digestion",
@@ -38304,7 +38304,7 @@
         "CCK"
       ],
       "c": 2,
-      "n": 125
+      "n": 718
     },
     {
       "s": "Physiology: Digestion",
@@ -38316,7 +38316,7 @@
         "Spinal cord"
       ],
       "c": 1,
-      "n": 126
+      "n": 719
     },
     {
       "s": "Physiology: Digestion",
@@ -38328,7 +38328,7 @@
         "Hunger"
       ],
       "c": 0,
-      "n": 127
+      "n": 720
     },
     {
       "s": "Physiology: Digestion",
@@ -38340,7 +38340,7 @@
         "1 billion"
       ],
       "c": 2,
-      "n": 128
+      "n": 721
     },
     {
       "s": "Physiology: Digestion",
@@ -38352,7 +38352,7 @@
         "Reduced"
       ],
       "c": 3,
-      "n": 129
+      "n": 722
     },
     {
       "s": "Physiology: Digestion",
@@ -38364,7 +38364,7 @@
         "Gastrin secretion"
       ],
       "c": 3,
-      "n": 130
+      "n": 723
     },
     {
       "s": "Physiology: Digestion",
@@ -38376,7 +38376,7 @@
         "Acid secretion in chronic gastritis"
       ],
       "c": 3,
-      "n": 131
+      "n": 724
     },
     {
       "s": "Physiology: Digestion",
@@ -38388,7 +38388,7 @@
         "Pepsin"
       ],
       "c": 1,
-      "n": 132
+      "n": 725
     },
     {
       "s": "Physiology: Digestion",
@@ -38400,7 +38400,7 @@
         "Digest lactose"
       ],
       "c": 1,
-      "n": 133
+      "n": 726
     },
     {
       "s": "Physiology: Digestion",
@@ -38412,7 +38412,7 @@
         "Antacid"
       ],
       "c": 2,
-      "n": 134
+      "n": 727
     },
     {
       "s": "Physiology: Digestion",
@@ -38424,7 +38424,7 @@
         "Increase mucus"
       ],
       "c": 1,
-      "n": 135
+      "n": 728
     },
     {
       "s": "Physiology: Digestion",
@@ -38436,7 +38436,7 @@
         "Casein"
       ],
       "c": 1,
-      "n": 136
+      "n": 729
     },
     {
       "s": "Physiology: Digestion",
@@ -38448,7 +38448,7 @@
         "Rice only"
       ],
       "c": 1,
-      "n": 137
+      "n": 730
     },
     {
       "s": "Physiology: Digestion",
@@ -38460,7 +38460,7 @@
         "Trypsin is high"
       ],
       "c": 1,
-      "n": 138
+      "n": 731
     },
     {
       "s": "Physiology: Digestion",
@@ -38472,7 +38472,7 @@
         "Lactose avoidance"
       ],
       "c": 0,
-      "n": 139
+      "n": 732
     },
     {
       "s": "Physiology: Digestion",
@@ -38484,7 +38484,7 @@
         "Histamine"
       ],
       "c": 1,
-      "n": 140
+      "n": 733
     },
     {
       "s": "Physiology: Digestion",
@@ -38496,7 +38496,7 @@
         "Congenital absence of ganglion cells in the distal colon"
       ],
       "c": 3,
-      "n": 141
+      "n": 734
     },
     {
       "s": "Physiology: Digestion",
@@ -38508,7 +38508,7 @@
         "Diffusion"
       ],
       "c": 2,
-      "n": 142
+      "n": 735
     },
     {
       "s": "Physiology: Digestion",
@@ -38520,7 +38520,7 @@
         "Biliary obstruction"
       ],
       "c": 3,
-      "n": 143
+      "n": 736
     },
     {
       "s": "Physiology: Digestion",
@@ -38532,7 +38532,7 @@
         "Direct (conjugated) bilirubin"
       ],
       "c": 3,
-      "n": 144
+      "n": 737
     },
     {
       "s": "Physiology: Digestion",
@@ -38544,7 +38544,7 @@
         "Increasing parietal cell mass"
       ],
       "c": 3,
-      "n": 145
+      "n": 738
     },
     {
       "s": "Physiology: Digestion",
@@ -38556,7 +38556,7 @@
         "Crohn disease"
       ],
       "c": 2,
-      "n": 146
+      "n": 739
     },
     {
       "s": "Physiology: Digestion",
@@ -38568,7 +38568,7 @@
         "Secretin test"
       ],
       "c": 3,
-      "n": 147
+      "n": 740
     },
     {
       "s": "Physiology: Digestion",
@@ -38580,7 +38580,7 @@
         "10 pg/ml"
       ],
       "c": 2,
-      "n": 148
+      "n": 741
     },
     {
       "s": "Physiology: Digestion",
@@ -38592,7 +38592,7 @@
         "1 day"
       ],
       "c": 1,
-      "n": 149
+      "n": 742
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -38604,7 +38604,7 @@
         "Glycolysis"
       ],
       "c": 1,
-      "n": 1
+      "n": 743
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -38616,7 +38616,7 @@
         "Pyrogens"
       ],
       "c": 3,
-      "n": 2
+      "n": 744
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -38628,7 +38628,7 @@
         "Sweating"
       ],
       "c": 0,
-      "n": 3
+      "n": 745
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -38640,7 +38640,7 @@
         "Sweating and cutaneous vasodilation"
       ],
       "c": 3,
-      "n": 4
+      "n": 746
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -38652,7 +38652,7 @@
         "Convection"
       ],
       "c": 2,
-      "n": 5
+      "n": 747
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -38664,7 +38664,7 @@
         "0.058 kilocalorie"
       ],
       "c": 0,
-      "n": 6
+      "n": 748
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -38676,7 +38676,7 @@
         "5 L/day"
       ],
       "c": 1,
-      "n": 7
+      "n": 749
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -38688,7 +38688,7 @@
         "1 to 2"
       ],
       "c": 0,
-      "n": 8
+      "n": 750
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -38700,7 +38700,7 @@
         "15%"
       ],
       "c": 1,
-      "n": 9
+      "n": 751
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -38712,7 +38712,7 @@
         "Evaporation"
       ],
       "c": 0,
-      "n": 10
+      "n": 752
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -38724,7 +38724,7 @@
         "Producing heat"
       ],
       "c": 0,
-      "n": 11
+      "n": 753
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -38736,7 +38736,7 @@
         "Removing the unstirred layer of air near the skin"
       ],
       "c": 3,
-      "n": 12
+      "n": 754
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -38748,7 +38748,7 @@
         "Heat is balanced"
       ],
       "c": 0,
-      "n": 13
+      "n": 755
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -38760,7 +38760,7 @@
         "105 to 108 degrees F"
       ],
       "c": 3,
-      "n": 14
+      "n": 756
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -38772,7 +38772,7 @@
         "Moist"
       ],
       "c": 1,
-      "n": 15
+      "n": 757
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -38784,7 +38784,7 @@
         "Thalamus"
       ],
       "c": 1,
-      "n": 16
+      "n": 758
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -38796,7 +38796,7 @@
         "Vasoconstriction"
       ],
       "c": 0,
-      "n": 17
+      "n": 759
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -38808,7 +38808,7 @@
         "Cold"
       ],
       "c": 3,
-      "n": 18
+      "n": 760
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -38820,7 +38820,7 @@
         "Evaporation"
       ],
       "c": 1,
-      "n": 19
+      "n": 761
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -38832,7 +38832,7 @@
         "Sweating and vasodilation"
       ],
       "c": 3,
-      "n": 20
+      "n": 762
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -38844,7 +38844,7 @@
         "Piloerection"
       ],
       "c": 2,
-      "n": 21
+      "n": 763
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -38856,7 +38856,7 @@
         "Hunger"
       ],
       "c": 0,
-      "n": 22
+      "n": 764
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -38868,7 +38868,7 @@
         "1%"
       ],
       "c": 0,
-      "n": 23
+      "n": 765
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -38880,7 +38880,7 @@
         "60%"
       ],
       "c": 2,
-      "n": 24
+      "n": 766
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -38892,7 +38892,7 @@
         "1 hour"
       ],
       "c": 0,
-      "n": 25
+      "n": 767
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -38904,7 +38904,7 @@
         "10%"
       ],
       "c": 2,
-      "n": 26
+      "n": 768
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -38916,7 +38916,7 @@
         "25%"
       ],
       "c": 2,
-      "n": 27
+      "n": 769
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -38928,7 +38928,7 @@
         "50%"
       ],
       "c": 0,
-      "n": 28
+      "n": 770
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -38940,7 +38940,7 @@
         "2%"
       ],
       "c": 1,
-      "n": 29
+      "n": 771
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -38952,7 +38952,7 @@
         "50%"
       ],
       "c": 1,
-      "n": 30
+      "n": 772
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -38964,7 +38964,7 @@
         "1%"
       ],
       "c": 2,
-      "n": 31
+      "n": 773
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -38976,7 +38976,7 @@
         "60%"
       ],
       "c": 1,
-      "n": 32
+      "n": 774
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -38988,7 +38988,7 @@
         "Lipase"
       ],
       "c": 2,
-      "n": 33
+      "n": 775
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39000,7 +39000,7 @@
         "Increase phosphofructokinase activity"
       ],
       "c": 3,
-      "n": 34
+      "n": 776
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39012,7 +39012,7 @@
         "Primary active transport"
       ],
       "c": 0,
-      "n": 35
+      "n": 777
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39024,7 +39024,7 @@
         "Facilitated diffusion"
       ],
       "c": 1,
-      "n": 36
+      "n": 778
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39036,7 +39036,7 @@
         "Esophagitis"
       ],
       "c": 0,
-      "n": 37
+      "n": 779
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39048,7 +39048,7 @@
         "Increased plasma proteins"
       ],
       "c": 0,
-      "n": 38
+      "n": 780
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39060,7 +39060,7 @@
         "5%"
       ],
       "c": 1,
-      "n": 39
+      "n": 781
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39072,7 +39072,7 @@
         "5%"
       ],
       "c": 2,
-      "n": 40
+      "n": 782
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39084,7 +39084,7 @@
         "2 mm Hg"
       ],
       "c": 2,
-      "n": 41
+      "n": 783
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39096,7 +39096,7 @@
         "Very high"
       ],
       "c": 2,
-      "n": 42
+      "n": 784
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39108,7 +39108,7 @@
         "Pigment (bilirubin) gallstones"
       ],
       "c": 3,
-      "n": 43
+      "n": 785
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39120,7 +39120,7 @@
         "Spleen"
       ],
       "c": 0,
-      "n": 44
+      "n": 786
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39132,7 +39132,7 @@
         "Citrate"
       ],
       "c": 2,
-      "n": 45
+      "n": 787
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39144,7 +39144,7 @@
         "50%"
       ],
       "c": 0,
-      "n": 46
+      "n": 788
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39156,7 +39156,7 @@
         "Thirty-six"
       ],
       "c": 0,
-      "n": 47
+      "n": 789
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39168,7 +39168,7 @@
         "A vitamin"
       ],
       "c": 1,
-      "n": 48
+      "n": 790
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39180,7 +39180,7 @@
         "Alanine, glycine, serine, tyrosine"
       ],
       "c": 3,
-      "n": 49
+      "n": 791
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39192,7 +39192,7 @@
         "Conjugated (direct) bilirubin"
       ],
       "c": 3,
-      "n": 50
+      "n": 792
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39204,7 +39204,7 @@
         "Tenth"
       ],
       "c": 1,
-      "n": 51
+      "n": 793
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39216,7 +39216,7 @@
         "A breakdown product of creatine phosphate"
       ],
       "c": 3,
-      "n": 52
+      "n": 794
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39228,7 +39228,7 @@
         "ATP and phosphocreatine only"
       ],
       "c": 0,
-      "n": 53
+      "n": 795
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39240,7 +39240,7 @@
         "10 minutes"
       ],
       "c": 1,
-      "n": 54
+      "n": 796
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39252,7 +39252,7 @@
         "Two NH3 and one CO2 in the liver"
       ],
       "c": 3,
-      "n": 55
+      "n": 797
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39264,7 +39264,7 @@
         "Fever"
       ],
       "c": 2,
-      "n": 56
+      "n": 798
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39276,7 +39276,7 @@
         "Neutrophils"
       ],
       "c": 2,
-      "n": 57
+      "n": 799
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39288,7 +39288,7 @@
         "Albumin"
       ],
       "c": 0,
-      "n": 58
+      "n": 800
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39300,7 +39300,7 @@
         "Lactate only"
       ],
       "c": 2,
-      "n": 59
+      "n": 801
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39312,7 +39312,7 @@
         "Splitting of glucose"
       ],
       "c": 2,
-      "n": 60
+      "n": 802
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39324,7 +39324,7 @@
         "Formation of glycogen"
       ],
       "c": 3,
-      "n": 61
+      "n": 803
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39336,7 +39336,7 @@
         "Formation of urea"
       ],
       "c": 1,
-      "n": 62
+      "n": 804
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39348,7 +39348,7 @@
         "Insulin"
       ],
       "c": 1,
-      "n": 63
+      "n": 805
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39360,7 +39360,7 @@
         "Lipase"
       ],
       "c": 1,
-      "n": 64
+      "n": 806
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39372,7 +39372,7 @@
         "Pellagra (niacin deficiency)"
       ],
       "c": 3,
-      "n": 65
+      "n": 807
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39384,7 +39384,7 @@
         "Vitamin A"
       ],
       "c": 2,
-      "n": 66
+      "n": 808
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39396,7 +39396,7 @@
         "Vitamin C"
       ],
       "c": 3,
-      "n": 67
+      "n": 809
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39408,7 +39408,7 @@
         "Vitamin C"
       ],
       "c": 0,
-      "n": 68
+      "n": 810
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39420,7 +39420,7 @@
         "Bile"
       ],
       "c": 0,
-      "n": 69
+      "n": 811
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39432,7 +39432,7 @@
         "0.85"
       ],
       "c": 0,
-      "n": 70
+      "n": 812
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39444,7 +39444,7 @@
         "1.0"
       ],
       "c": 1,
-      "n": 71
+      "n": 813
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39456,7 +39456,7 @@
         "Anorexia"
       ],
       "c": 2,
-      "n": 72
+      "n": 814
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39468,7 +39468,7 @@
         "50%"
       ],
       "c": 1,
-      "n": 73
+      "n": 815
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39480,7 +39480,7 @@
         "Beriberi"
       ],
       "c": 1,
-      "n": 74
+      "n": 816
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39492,7 +39492,7 @@
         "An orexigenic neurotransmitter increased by food deprivation"
       ],
       "c": 3,
-      "n": 75
+      "n": 817
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39504,7 +39504,7 @@
         "Leptin, PYY, CCK and POMC neuron activity"
       ],
       "c": 3,
-      "n": 76
+      "n": 818
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39516,7 +39516,7 @@
         "Unaffected"
       ],
       "c": 1,
-      "n": 77
+      "n": 819
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39528,7 +39528,7 @@
         "Vagal afferents from the duodenum"
       ],
       "c": 3,
-      "n": 78
+      "n": 820
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39540,7 +39540,7 @@
         "Ileum and colon after food intake"
       ],
       "c": 3,
-      "n": 79
+      "n": 821
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39552,7 +39552,7 @@
         "Food intake"
       ],
       "c": 3,
-      "n": 80
+      "n": 822
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39564,7 +39564,7 @@
         "XI and XII"
       ],
       "c": 1,
-      "n": 81
+      "n": 823
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39576,7 +39576,7 @@
         "100"
       ],
       "c": 0,
-      "n": 82
+      "n": 824
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39588,7 +39588,7 @@
         "6.25%"
       ],
       "c": 0,
-      "n": 83
+      "n": 825
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39600,7 +39600,7 @@
         "Urea"
       ],
       "c": 0,
-      "n": 84
+      "n": 826
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39612,7 +39612,7 @@
         "Only in starvation"
       ],
       "c": 0,
-      "n": 85
+      "n": 827
     },
     {
       "s": "Physiology: Metabolism & Thermoregulation",
@@ -39624,7 +39624,7 @@
         "Increasing energy use"
       ],
       "c": 1,
-      "n": 86
+      "n": 828
     },
     {
       "s": "Physiology: Excretion",
@@ -39636,7 +39636,7 @@
         "Hypertonic mannitol"
       ],
       "c": 2,
-      "n": 1
+      "n": 829
     },
     {
       "s": "Physiology: Excretion",
@@ -39648,7 +39648,7 @@
         "Isotonic"
       ],
       "c": 3,
-      "n": 2
+      "n": 830
     },
     {
       "s": "Physiology: Excretion",
@@ -39660,7 +39660,7 @@
         "Both intracellular and extracellular fluid volumes"
       ],
       "c": 3,
-      "n": 3
+      "n": 831
     },
     {
       "s": "Physiology: Excretion",
@@ -39672,7 +39672,7 @@
         "Isotonic"
       ],
       "c": 0,
-      "n": 4
+      "n": 832
     },
     {
       "s": "Physiology: Excretion",
@@ -39684,7 +39684,7 @@
         "Increased ECF and ICF volumes and decreased osmolarity"
       ],
       "c": 3,
-      "n": 5
+      "n": 833
     },
     {
       "s": "Physiology: Excretion",
@@ -39696,7 +39696,7 @@
         "Hypernatremia"
       ],
       "c": 1,
-      "n": 6
+      "n": 834
     },
     {
       "s": "Physiology: Excretion",
@@ -39708,7 +39708,7 @@
         "Excess ADH"
       ],
       "c": 1,
-      "n": 7
+      "n": 835
     },
     {
       "s": "Physiology: Excretion",
@@ -39720,7 +39720,7 @@
         "30 g"
       ],
       "c": 3,
-      "n": 8
+      "n": 836
     },
     {
       "s": "Physiology: Excretion",
@@ -39732,7 +39732,7 @@
         "Hematocrit"
       ],
       "c": 1,
-      "n": 9
+      "n": 837
     },
     {
       "s": "Physiology: Excretion",
@@ -39744,7 +39744,7 @@
         "5.2 liters"
       ],
       "c": 1,
-      "n": 10
+      "n": 838
     },
     {
       "s": "Physiology: Excretion",
@@ -39756,7 +39756,7 @@
         "Interstitial protein"
       ],
       "c": 1,
-      "n": 11
+      "n": 839
     },
     {
       "s": "Physiology: Excretion",
@@ -39768,7 +39768,7 @@
         "Decreased filtration"
       ],
       "c": 2,
-      "n": 12
+      "n": 840
     },
     {
       "s": "Physiology: Excretion",
@@ -39780,7 +39780,7 @@
         "Interstitial volume"
       ],
       "c": 0,
-      "n": 13
+      "n": 841
     },
     {
       "s": "Physiology: Excretion",
@@ -39792,7 +39792,7 @@
         "Polyuria"
       ],
       "c": 0,
-      "n": 14
+      "n": 842
     },
     {
       "s": "Physiology: Excretion",
@@ -39804,7 +39804,7 @@
         "Primary aldosteronism"
       ],
       "c": 1,
-      "n": 15
+      "n": 843
     },
     {
       "s": "Physiology: Excretion",
@@ -39816,7 +39816,7 @@
         "Excess ADH"
       ],
       "c": 1,
-      "n": 16
+      "n": 844
     },
     {
       "s": "Physiology: Excretion",
@@ -39828,7 +39828,7 @@
         "Very high"
       ],
       "c": 2,
-      "n": 17
+      "n": 845
     },
     {
       "s": "Physiology: Excretion",
@@ -39840,7 +39840,7 @@
         "Polyuria"
       ],
       "c": 1,
-      "n": 18
+      "n": 846
     },
     {
       "s": "Physiology: Excretion",
@@ -39852,7 +39852,7 @@
         "Markedly elevated"
       ],
       "c": 3,
-      "n": 19
+      "n": 847
     },
     {
       "s": "Physiology: Excretion",
@@ -39864,7 +39864,7 @@
         "Decreased ADH secretion"
       ],
       "c": 3,
-      "n": 20
+      "n": 848
     },
     {
       "s": "Physiology: Excretion",
@@ -39876,7 +39876,7 @@
         "Secrete water"
       ],
       "c": 1,
-      "n": 21
+      "n": 849
     },
     {
       "s": "Physiology: Excretion",
@@ -39888,7 +39888,7 @@
         "Water"
       ],
       "c": 1,
-      "n": 22
+      "n": 850
     },
     {
       "s": "Physiology: Excretion",
@@ -39900,7 +39900,7 @@
         "Urine inulin / urine flow"
       ],
       "c": 1,
-      "n": 23
+      "n": 851
     },
     {
       "s": "Physiology: Excretion",
@@ -39912,7 +39912,7 @@
         "GFR"
       ],
       "c": 3,
-      "n": 24
+      "n": 852
     },
     {
       "s": "Physiology: Excretion",
@@ -39924,7 +39924,7 @@
         "3 ml/min"
       ],
       "c": 3,
-      "n": 25
+      "n": 853
     },
     {
       "s": "Physiology: Excretion",
@@ -39936,7 +39936,7 @@
         "Plasma K+ x GFR"
       ],
       "c": 1,
-      "n": 26
+      "n": 854
     },
     {
       "s": "Physiology: Excretion",
@@ -39948,7 +39948,7 @@
         "0.06 mEq/min"
       ],
       "c": 3,
-      "n": 27
+      "n": 855
     },
     {
       "s": "Physiology: Excretion",
@@ -39960,7 +39960,7 @@
         "Filtered load minus urinary excretion"
       ],
       "c": 3,
-      "n": 28
+      "n": 856
     },
     {
       "s": "Physiology: Excretion",
@@ -39972,7 +39972,7 @@
         "25 mg/min"
       ],
       "c": 2,
-      "n": 29
+      "n": 857
     },
     {
       "s": "Physiology: Excretion",
@@ -39984,7 +39984,7 @@
         "GFR divided by renal plasma flow"
       ],
       "c": 3,
-      "n": 30
+      "n": 858
     },
     {
       "s": "Physiology: Excretion",
@@ -39996,7 +39996,7 @@
         "0.35"
       ],
       "c": 3,
-      "n": 31
+      "n": 859
     },
     {
       "s": "Physiology: Excretion",
@@ -40008,7 +40008,7 @@
         "Kf x (glomerular pressure - Bowman's pressure - glomerular colloid osmotic pressure)"
       ],
       "c": 3,
-      "n": 32
+      "n": 860
     },
     {
       "s": "Physiology: Excretion",
@@ -40020,7 +40020,7 @@
         "20 mm Hg"
       ],
       "c": 1,
-      "n": 33
+      "n": 861
     },
     {
       "s": "Physiology: Excretion",
@@ -40032,7 +40032,7 @@
         "Permeability and viscosity"
       ],
       "c": 2,
-      "n": 34
+      "n": 862
     },
     {
       "s": "Physiology: Excretion",
@@ -40044,7 +40044,7 @@
         "Decrease RBF"
       ],
       "c": 2,
-      "n": 35
+      "n": 863
     },
     {
       "s": "Physiology: Excretion",
@@ -40056,7 +40056,7 @@
         "Increased glomerular pressure"
       ],
       "c": 1,
-      "n": 36
+      "n": 864
     },
     {
       "s": "Physiology: Excretion",
@@ -40068,7 +40068,7 @@
         "Decreases GFR"
       ],
       "c": 3,
-      "n": 37
+      "n": 865
     },
     {
       "s": "Physiology: Excretion",
@@ -40080,7 +40080,7 @@
         "Decrease RBF"
       ],
       "c": 1,
-      "n": 38
+      "n": 866
     },
     {
       "s": "Physiology: Excretion",
@@ -40092,7 +40092,7 @@
         "Decrease GFR substantially"
       ],
       "c": 3,
-      "n": 39
+      "n": 867
     },
     {
       "s": "Physiology: Excretion",
@@ -40104,7 +40104,7 @@
         "Doubles it"
       ],
       "c": 1,
-      "n": 40
+      "n": 868
     },
     {
       "s": "Physiology: Excretion",
@@ -40116,7 +40116,7 @@
         "Increased GFR"
       ],
       "c": 1,
-      "n": 41
+      "n": 869
     },
     {
       "s": "Physiology: Excretion",
@@ -40128,7 +40128,7 @@
         "Pores are larger"
       ],
       "c": 2,
-      "n": 42
+      "n": 870
     },
     {
       "s": "Physiology: Excretion",
@@ -40140,7 +40140,7 @@
         "Molecular size"
       ],
       "c": 3,
-      "n": 43
+      "n": 871
     },
     {
       "s": "Physiology: Excretion",
@@ -40152,7 +40152,7 @@
         "Filtered if small"
       ],
       "c": 0,
-      "n": 44
+      "n": 872
     },
     {
       "s": "Physiology: Excretion",
@@ -40164,7 +40164,7 @@
         "Plasma glucose x urine flow"
       ],
       "c": 2,
-      "n": 45
+      "n": 873
     },
     {
       "s": "Physiology: Excretion",
@@ -40176,7 +40176,7 @@
         "150 mg/min"
       ],
       "c": 3,
-      "n": 46
+      "n": 874
     },
     {
       "s": "Physiology: Excretion",
@@ -40188,7 +40188,7 @@
         "50 mg/min"
       ],
       "c": 1,
-      "n": 47
+      "n": 875
     },
     {
       "s": "Physiology: Excretion",
@@ -40200,7 +40200,7 @@
         "Creatinine is secreted"
       ],
       "c": 1,
-      "n": 48
+      "n": 876
     },
     {
       "s": "Physiology: Excretion",
@@ -40212,7 +40212,7 @@
         "Five times"
       ],
       "c": 0,
-      "n": 49
+      "n": 877
     },
     {
       "s": "Physiology: Excretion",
@@ -40224,7 +40224,7 @@
         "Increased renal blood flow"
       ],
       "c": 2,
-      "n": 50
+      "n": 878
     },
     {
       "s": "Physiology: Excretion",
@@ -40236,7 +40236,7 @@
         "All"
       ],
       "c": 2,
-      "n": 51
+      "n": 879
     },
     {
       "s": "Physiology: Excretion",
@@ -40248,7 +40248,7 @@
         "Secreting water"
       ],
       "c": 1,
-      "n": 52
+      "n": 880
     },
     {
       "s": "Physiology: Excretion",
@@ -40260,7 +40260,7 @@
         "Descending limb"
       ],
       "c": 1,
-      "n": 53
+      "n": 881
     },
     {
       "s": "Physiology: Excretion",
@@ -40272,7 +40272,7 @@
         "300 mOsm/L"
       ],
       "c": 1,
-      "n": 54
+      "n": 882
     },
     {
       "s": "Physiology: Excretion",
@@ -40284,7 +40284,7 @@
         "Na+-2Cl--K+ cotransport in the ascending loop of Henle"
       ],
       "c": 3,
-      "n": 55
+      "n": 883
     },
     {
       "s": "Physiology: Excretion",
@@ -40296,7 +40296,7 @@
         "Hypercalcemia"
       ],
       "c": 1,
-      "n": 56
+      "n": 884
     },
     {
       "s": "Physiology: Excretion",
@@ -40308,7 +40308,7 @@
         "Aldosterone excess"
       ],
       "c": 2,
-      "n": 57
+      "n": 885
     },
     {
       "s": "Physiology: Excretion",
@@ -40320,7 +40320,7 @@
         "Increased renin and ADH, decreased ANP"
       ],
       "c": 3,
-      "n": 58
+      "n": 886
     },
     {
       "s": "Physiology: Excretion",
@@ -40332,7 +40332,7 @@
         "Plasma volume"
       ],
       "c": 2,
-      "n": 59
+      "n": 887
     },
     {
       "s": "Physiology: Excretion",
@@ -40344,7 +40344,7 @@
         "30% to 40% of the filtered urea"
       ],
       "c": 3,
-      "n": 60
+      "n": 888
     },
     {
       "s": "Physiology: Excretion",
@@ -40356,7 +40356,7 @@
         "Equal"
       ],
       "c": 1,
-      "n": 61
+      "n": 889
     },
     {
       "s": "Physiology: Excretion",
@@ -40368,7 +40368,7 @@
         "Acidosis"
       ],
       "c": 2,
-      "n": 62
+      "n": 890
     },
     {
       "s": "Physiology: Excretion",
@@ -40380,7 +40380,7 @@
         "Glomerulus"
       ],
       "c": 1,
-      "n": 63
+      "n": 891
     },
     {
       "s": "Physiology: Excretion",
@@ -40392,7 +40392,7 @@
         "Large rise in plasma K+"
       ],
       "c": 0,
-      "n": 64
+      "n": 892
     },
     {
       "s": "Physiology: Excretion",
@@ -40404,7 +40404,7 @@
         "Increases sodium excretion"
       ],
       "c": 0,
-      "n": 65
+      "n": 893
     },
     {
       "s": "Physiology: Excretion",
@@ -40416,7 +40416,7 @@
         "Alkalosis"
       ],
       "c": 1,
-      "n": 66
+      "n": 894
     },
     {
       "s": "Physiology: Excretion",
@@ -40428,7 +40428,7 @@
         "Acidosis"
       ],
       "c": 1,
-      "n": 67
+      "n": 895
     },
     {
       "s": "Physiology: Excretion",
@@ -40440,7 +40440,7 @@
         "Aldosterone deficiency"
       ],
       "c": 0,
-      "n": 68
+      "n": 896
     },
     {
       "s": "Physiology: Excretion",
@@ -40452,7 +40452,7 @@
         "H+ reabsorption"
       ],
       "c": 1,
-      "n": 69
+      "n": 897
     },
     {
       "s": "Physiology: Excretion",
@@ -40464,7 +40464,7 @@
         "Insulin"
       ],
       "c": 2,
-      "n": 70
+      "n": 898
     },
     {
       "s": "Physiology: Excretion",
@@ -40476,7 +40476,7 @@
         "8 mmol/L"
       ],
       "c": 2,
-      "n": 71
+      "n": 899
     },
     {
       "s": "Physiology: Excretion",
@@ -40488,7 +40488,7 @@
         "Calcium"
       ],
       "c": 2,
-      "n": 72
+      "n": 900
     },
     {
       "s": "Physiology: Excretion",
@@ -40500,7 +40500,7 @@
         "Low arterial pressure"
       ],
       "c": 1,
-      "n": 73
+      "n": 901
     },
     {
       "s": "Physiology: Excretion",
@@ -40512,7 +40512,7 @@
         "Becomes zero"
       ],
       "c": 0,
-      "n": 74
+      "n": 902
     },
     {
       "s": "Physiology: Excretion",
@@ -40524,7 +40524,7 @@
         "Phosphate balance"
       ],
       "c": 0,
-      "n": 75
+      "n": 903
     },
     {
       "s": "Physiology: Excretion",
@@ -40536,7 +40536,7 @@
         "Sodium"
       ],
       "c": 0,
-      "n": 76
+      "n": 904
     },
     {
       "s": "Physiology: Excretion",
@@ -40548,7 +40548,7 @@
         "Zero"
       ],
       "c": 1,
-      "n": 77
+      "n": 905
     },
     {
       "s": "Physiology: Excretion",
@@ -40560,7 +40560,7 @@
         "Four times normal"
       ],
       "c": 3,
-      "n": 78
+      "n": 906
     },
     {
       "s": "Physiology: Excretion",
@@ -40572,7 +40572,7 @@
         "60%"
       ],
       "c": 2,
-      "n": 79
+      "n": 907
     },
     {
       "s": "Physiology: Excretion",
@@ -40584,7 +40584,7 @@
         "Increased GFR"
       ],
       "c": 0,
-      "n": 80
+      "n": 908
     },
     {
       "s": "Physiology: Excretion",
@@ -40596,7 +40596,7 @@
         "GFR"
       ],
       "c": 2,
-      "n": 81
+      "n": 909
     },
     {
       "s": "Physiology: Excretion",
@@ -40608,7 +40608,7 @@
         "Tubular secretion"
       ],
       "c": 3,
-      "n": 82
+      "n": 910
     },
     {
       "s": "Physiology: Excretion",
@@ -40620,7 +40620,7 @@
         "12 mEq/L"
       ],
       "c": 0,
-      "n": 83
+      "n": 911
     },
     {
       "s": "Physiology: Excretion",
@@ -40632,7 +40632,7 @@
         "Decreased HCO3-"
       ],
       "c": 1,
-      "n": 84
+      "n": 912
     },
     {
       "s": "Physiology: Excretion",
@@ -40644,7 +40644,7 @@
         "Increased PCO2"
       ],
       "c": 2,
-      "n": 85
+      "n": 913
     },
     {
       "s": "Physiology: Excretion",
@@ -40656,7 +40656,7 @@
         "Decreased PCO2"
       ],
       "c": 3,
-      "n": 86
+      "n": 914
     },
     {
       "s": "Physiology: Excretion",
@@ -40668,7 +40668,7 @@
         "Decreased HCO3-"
       ],
       "c": 3,
-      "n": 87
+      "n": 915
     },
     {
       "s": "Physiology: Excretion",
@@ -40680,7 +40680,7 @@
         "Metabolic alkalosis"
       ],
       "c": 0,
-      "n": 88
+      "n": 916
     },
     {
       "s": "Physiology: Excretion",
@@ -40692,7 +40692,7 @@
         "Increased HCO3- excretion"
       ],
       "c": 2,
-      "n": 89
+      "n": 917
     },
     {
       "s": "Physiology: Excretion",
@@ -40704,7 +40704,7 @@
         "Mixed metabolic and respiratory acidosis"
       ],
       "c": 3,
-      "n": 90
+      "n": 918
     },
     {
       "s": "Physiology: Excretion",
@@ -40716,7 +40716,7 @@
         "Na+ - Cl- - HCO3-"
       ],
       "c": 3,
-      "n": 91
+      "n": 919
     },
     {
       "s": "Physiology: Excretion",
@@ -40728,7 +40728,7 @@
         "Alkalosis"
       ],
       "c": 0,
-      "n": 92
+      "n": 920
     },
     {
       "s": "Physiology: Excretion",
@@ -40740,7 +40740,7 @@
         "High HCO3-"
       ],
       "c": 0,
-      "n": 93
+      "n": 921
     },
     {
       "s": "Physiology: Excretion",
@@ -40752,7 +40752,7 @@
         "Excess bicarbonate"
       ],
       "c": 0,
-      "n": 94
+      "n": 922
     },
     {
       "s": "Physiology: Excretion",
@@ -40764,7 +40764,7 @@
         "Decreased titratable acid"
       ],
       "c": 0,
-      "n": 95
+      "n": 923
     },
     {
       "s": "Physiology: Excretion",
@@ -40776,7 +40776,7 @@
         "Decreased GFR"
       ],
       "c": 0,
-      "n": 96
+      "n": 924
     },
     {
       "s": "Physiology: Excretion",
@@ -40788,7 +40788,7 @@
         "ANP"
       ],
       "c": 0,
-      "n": 97
+      "n": 925
     },
     {
       "s": "Physiology: Excretion",
@@ -40800,7 +40800,7 @@
         "Urine osmolarity divided by plasma osmolarity"
       ],
       "c": 1,
-      "n": 98
+      "n": 926
     },
     {
       "s": "Physiology: Excretion",
@@ -40812,7 +40812,7 @@
         "Less than 100 mOsm/L"
       ],
       "c": 3,
-      "n": 99
+      "n": 927
     },
     {
       "s": "Physiology: Excretion",
@@ -40824,7 +40824,7 @@
         "Almost none"
       ],
       "c": 0,
-      "n": 100
+      "n": 928
     },
     {
       "s": "Physiology: Excretion",
@@ -40836,7 +40836,7 @@
         "99%"
       ],
       "c": 1,
-      "n": 101
+      "n": 929
     },
     {
       "s": "Physiology: Excretion",
@@ -40848,7 +40848,7 @@
         "Aldosterone"
       ],
       "c": 0,
-      "n": 102
+      "n": 930
     },
     {
       "s": "Physiology: Excretion",
@@ -40860,7 +40860,7 @@
         "Even during maximal antidiuresis"
       ],
       "c": 3,
-      "n": 103
+      "n": 931
     },
     {
       "s": "Physiology: Excretion",
@@ -40872,7 +40872,7 @@
         "Secreting water"
       ],
       "c": 1,
-      "n": 104
+      "n": 932
     },
     {
       "s": "Physiology: Excretion",
@@ -40884,7 +40884,7 @@
         "Plasma volume minus ECF"
       ],
       "c": 0,
-      "n": 105
+      "n": 933
     },
     {
       "s": "Physiology: Excretion",
@@ -40896,7 +40896,7 @@
         "125I-albumin"
       ],
       "c": 0,
-      "n": 106
+      "n": 934
     },
     {
       "s": "Physiology: Excretion",
@@ -40908,7 +40908,7 @@
         "Deuterium oxide"
       ],
       "c": 1,
-      "n": 107
+      "n": 935
     },
     {
       "s": "Physiology: Excretion",
@@ -40920,7 +40920,7 @@
         "16 liters"
       ],
       "c": 0,
-      "n": 108
+      "n": 936
     },
     {
       "s": "Physiology: Excretion",
@@ -40932,7 +40932,7 @@
         "12.8 liters"
       ],
       "c": 0,
-      "n": 109
+      "n": 937
     },
     {
       "s": "Physiology: Excretion",
@@ -40944,7 +40944,7 @@
         "34.2 liters"
       ],
       "c": 2,
-      "n": 110
+      "n": 938
     },
     {
       "s": "Physiology: Excretion",
@@ -40956,7 +40956,7 @@
         "2.6 liters"
       ],
       "c": 3,
-      "n": 111
+      "n": 939
     },
     {
       "s": "Physiology: Excretion",
@@ -40968,7 +40968,7 @@
         "Blood volume x hematocrit"
       ],
       "c": 2,
-      "n": 112
+      "n": 940
     },
     {
       "s": "Physiology: Excretion",
@@ -40980,7 +40980,7 @@
         "2.6 liters"
       ],
       "c": 2,
-      "n": 113
+      "n": 941
     },
     {
       "s": "Physiology: Excretion",
@@ -40992,7 +40992,7 @@
         "Insulin, aldosterone, beta-adrenergic stimulation, alkalosis"
       ],
       "c": 3,
-      "n": 114
+      "n": 942
     },
     {
       "s": "Physiology: Excretion",
@@ -41004,7 +41004,7 @@
         "Aldosterone"
       ],
       "c": 0,
-      "n": 115
+      "n": 943
     },
     {
       "s": "Physiology: Excretion",
@@ -41016,7 +41016,7 @@
         "Hypernatremia"
       ],
       "c": 0,
-      "n": 116
+      "n": 944
     },
     {
       "s": "Physiology: Excretion",
@@ -41028,7 +41028,7 @@
         "Into cells"
       ],
       "c": 2,
-      "n": 117
+      "n": 945
     },
     {
       "s": "Physiology: Excretion",
@@ -41040,7 +41040,7 @@
         "Collecting duct"
       ],
       "c": 1,
-      "n": 118
+      "n": 946
     },
     {
       "s": "Physiology: Excretion",
@@ -41052,7 +41052,7 @@
         "90%"
       ],
       "c": 1,
-      "n": 119
+      "n": 947
     },
     {
       "s": "Physiology: Excretion",
@@ -41064,7 +41064,7 @@
         "Less than 5%"
       ],
       "c": 3,
-      "n": 120
+      "n": 948
     },
     {
       "s": "Physiology: Excretion",
@@ -41076,7 +41076,7 @@
         "Na+-Cl- cotransport"
       ],
       "c": 1,
-      "n": 121
+      "n": 949
     },
     {
       "s": "Physiology: Excretion",
@@ -41088,7 +41088,7 @@
         "Aldosterone"
       ],
       "c": 0,
-      "n": 122
+      "n": 950
     },
     {
       "s": "Physiology: Excretion",
@@ -41100,7 +41100,7 @@
         "Sodium channel activity"
       ],
       "c": 1,
-      "n": 123
+      "n": 951
     },
     {
       "s": "Physiology: Excretion",
@@ -41112,7 +41112,7 @@
         "The action of mineralocorticoids"
       ],
       "c": 3,
-      "n": 124
+      "n": 952
     },
     {
       "s": "Physiology: Excretion",
@@ -41124,7 +41124,7 @@
         "Inhibiting aldosterone"
       ],
       "c": 0,
-      "n": 125
+      "n": 953
     },
     {
       "s": "Physiology: Excretion",
@@ -41136,7 +41136,7 @@
         "GFR decreases"
       ],
       "c": 1,
-      "n": 126
+      "n": 954
     },
     {
       "s": "Physiology: Excretion",
@@ -41148,7 +41148,7 @@
         "600 mg/min"
       ],
       "c": 2,
-      "n": 127
+      "n": 955
     },
     {
       "s": "Physiology: Excretion",
@@ -41160,7 +41160,7 @@
         "Increases GFR"
       ],
       "c": 3,
-      "n": 128
+      "n": 956
     },
     {
       "s": "Physiology: Excretion",
@@ -41172,7 +41172,7 @@
         "1.5 mg/min"
       ],
       "c": 1,
-      "n": 129
+      "n": 957
     },
     {
       "s": "Physiology: Excretion",
@@ -41184,7 +41184,7 @@
         "Decreased plasma sodium with increased intracellular volume"
       ],
       "c": 3,
-      "n": 130
+      "n": 958
     },
     {
       "s": "Physiology: Excretion",
@@ -41196,7 +41196,7 @@
         "80 ml/min"
       ],
       "c": 0,
-      "n": 131
+      "n": 959
     },
     {
       "s": "Physiology: Excretion",
@@ -41208,7 +41208,7 @@
         "Glomerular binding"
       ],
       "c": 1,
-      "n": 132
+      "n": 960
     },
     {
       "s": "Physiology: Excretion",
@@ -41220,7 +41220,7 @@
         "Zero"
       ],
       "c": 0,
-      "n": 133
+      "n": 961
     },
     {
       "s": "Physiology: Excretion",
@@ -41232,7 +41232,7 @@
         "Urea reabsorption"
       ],
       "c": 2,
-      "n": 134
+      "n": 962
     },
     {
       "s": "Physiology: Excretion",
@@ -41244,7 +41244,7 @@
         "ECF volume expansion"
       ],
       "c": 3,
-      "n": 135
+      "n": 963
     },
     {
       "s": "Physiology: Excretion",
@@ -41256,7 +41256,7 @@
         "Proximal tubule"
       ],
       "c": 0,
-      "n": 136
+      "n": 964
     },
     {
       "s": "Physiology: Excretion",
@@ -41268,7 +41268,7 @@
         "Increased PTH"
       ],
       "c": 0,
-      "n": 137
+      "n": 965
     },
     {
       "s": "Physiology: Excretion",
@@ -41280,7 +41280,7 @@
         "Loop of Henle"
       ],
       "c": 0,
-      "n": 138
+      "n": 966
     },
     {
       "s": "Physiology: Excretion",
@@ -41292,7 +41292,7 @@
         "25%"
       ],
       "c": 2,
-      "n": 139
+      "n": 967
     },
     {
       "s": "Physiology: Excretion",
@@ -41304,7 +41304,7 @@
         "Permeable to sodium"
       ],
       "c": 1,
-      "n": 140
+      "n": 968
     },
     {
       "s": "Physiology: Excretion",
@@ -41316,7 +41316,7 @@
         "Lower potassium"
       ],
       "c": 2,
-      "n": 141
+      "n": 969
     },
     {
       "s": "Physiology: Excretion",
@@ -41328,7 +41328,7 @@
         "Increasing Na+-K+ ATPase"
       ],
       "c": 0,
-      "n": 142
+      "n": 970
     },
     {
       "s": "Physiology: Excretion",
@@ -41340,7 +41340,7 @@
         "Hypertonic always"
       ],
       "c": 2,
-      "n": 143
+      "n": 971
     },
     {
       "s": "Physiology: Excretion",
@@ -41352,7 +41352,7 @@
         "Equal to plasma"
       ],
       "c": 1,
-      "n": 144
+      "n": 972
     },
     {
       "s": "Physiology: Excretion",
@@ -41364,7 +41364,7 @@
         "Medullary collecting ducts"
       ],
       "c": 3,
-      "n": 145
+      "n": 973
     },
     {
       "s": "Physiology: Excretion",
@@ -41376,7 +41376,7 @@
         "Potassium"
       ],
       "c": 0,
-      "n": 146
+      "n": 974
     },
     {
       "s": "Physiology: Excretion",
@@ -41388,7 +41388,7 @@
         "40% to 50% of filtered urea"
       ],
       "c": 3,
-      "n": 147
+      "n": 975
     },
     {
       "s": "Physiology: Excretion",
@@ -41400,7 +41400,7 @@
         "Bicarbonate"
       ],
       "c": 1,
-      "n": 148
+      "n": 976
     },
     {
       "s": "Physiology: Excretion",
@@ -41412,7 +41412,7 @@
         "High anion gap"
       ],
       "c": 2,
-      "n": 149
+      "n": 977
     },
     {
       "s": "Physiology: Excretion",
@@ -41424,7 +41424,7 @@
         "Aldosterone secretion"
       ],
       "c": 2,
-      "n": 150
+      "n": 978
     },
     {
       "s": "Physiology: Excretion",
@@ -41436,7 +41436,7 @@
         "Metabolic acidosis with normal anion gap"
       ],
       "c": 3,
-      "n": 151
+      "n": 979
     },
     {
       "s": "Physiology: Excretion",
@@ -41448,7 +41448,7 @@
         "Hypokalemia"
       ],
       "c": 0,
-      "n": 152
+      "n": 980
     },
     {
       "s": "Physiology: Excretion",
@@ -41460,7 +41460,7 @@
         "Tubular reabsorption"
       ],
       "c": 2,
-      "n": 153
+      "n": 981
     },
     {
       "s": "Physiology: Excretion",
@@ -41472,7 +41472,7 @@
         "Decreased H+ secretion"
       ],
       "c": 0,
-      "n": 154
+      "n": 982
     },
     {
       "s": "Physiology: Excretion",
@@ -41484,7 +41484,7 @@
         "Decreased renin"
       ],
       "c": 2,
-      "n": 155
+      "n": 983
     },
     {
       "s": "Physiology: Excretion",
@@ -41496,7 +41496,7 @@
         "High HCO3-"
       ],
       "c": 2,
-      "n": 156
+      "n": 984
     },
     {
       "s": "Physiology: Excretion",
@@ -41508,7 +41508,7 @@
         "Alkalosis"
       ],
       "c": 2,
-      "n": 157
+      "n": 985
     },
     {
       "s": "Physiology: Excretion",
@@ -41520,7 +41520,7 @@
         "GFR x RPF"
       ],
       "c": 1,
-      "n": 158
+      "n": 986
     },
     {
       "s": "Physiology: Excretion",
@@ -41532,7 +41532,7 @@
         "Loop descending limb"
       ],
       "c": 0,
-      "n": 159
+      "n": 987
     },
     {
       "s": "Physiology: Excretion",
@@ -41544,7 +41544,7 @@
         "75% of water reabsorbed"
       ],
       "c": 3,
-      "n": 160
+      "n": 988
     },
     {
       "s": "Physiology: Excretion",
@@ -41556,7 +41556,7 @@
         "95%"
       ],
       "c": 0,
-      "n": 161
+      "n": 989
     },
     {
       "s": "Physiology: Excretion",
@@ -41568,7 +41568,7 @@
         "Decreased RBF"
       ],
       "c": 0,
-      "n": 162
+      "n": 990
     },
     {
       "s": "Physiology: Excretion",
@@ -41580,7 +41580,7 @@
         "Raises RBF only"
       ],
       "c": 1,
-      "n": 163
+      "n": 991
     },
     {
       "s": "Physiology: Excretion",
@@ -41592,7 +41592,7 @@
         "Increasing pressure"
       ],
       "c": 1,
-      "n": 164
+      "n": 992
     },
     {
       "s": "Physiology: Excretion",
@@ -41604,7 +41604,7 @@
         "Dehydration from decreased fluid intake"
       ],
       "c": 3,
-      "n": 165
+      "n": 993
     },
     {
       "s": "Physiology: Excretion",
@@ -41616,7 +41616,7 @@
         "Hyponatremia"
       ],
       "c": 0,
-      "n": 166
+      "n": 994
     },
     {
       "s": "Physiology: Excretion",
@@ -41628,7 +41628,7 @@
         "Increased pH"
       ],
       "c": 2,
-      "n": 167
+      "n": 995
     },
     {
       "s": "Physiology: Excretion",
@@ -41640,7 +41640,7 @@
         "To bone"
       ],
       "c": 0,
-      "n": 168
+      "n": 996
     },
     {
       "s": "Physiology: Excretion",
@@ -41652,7 +41652,7 @@
         "About 25%"
       ],
       "c": 2,
-      "n": 169
+      "n": 997
     },
     {
       "s": "Physiology: Excretion",
@@ -41664,7 +41664,7 @@
         "Zero"
       ],
       "c": 2,
-      "n": 170
+      "n": 998
     },
     {
       "s": "Physiology: Excretion",
@@ -41676,7 +41676,7 @@
         "Increased GFR and urine flow per nephron"
       ],
       "c": 3,
-      "n": 171
+      "n": 999
     },
     {
       "s": "Physiology: Excretion",
@@ -41688,7 +41688,7 @@
         "Proximal tubule"
       ],
       "c": 1,
-      "n": 172
+      "n": 1000
     }
   ]
 }
