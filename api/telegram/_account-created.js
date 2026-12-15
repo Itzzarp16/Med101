@@ -108,10 +108,12 @@ export default async function handler(req, res) {
     // IMPORTANT:
     // Account-creation notifications use a DIFFERENT chat.
     const botToken = process.env.TELEGRAM_BOT_TOKEN;
-    const chatId = process.env.TELEGRAM_ACCOUNT_CHAT_ID;
-    // Optional: topic id of the "New account" topic when chatId is a topics group.
+    // TELEGRAM_ACCOUNT_CHAT_ID may be "<group id>:<topic id>" (e.g. -100123...:2),
+    // or a plain id with the topic in TELEGRAM_ACCOUNT_THREAD_ID.
+    const accountChat = (process.env.TELEGRAM_ACCOUNT_CHAT_ID || '').trim();
+    const [chatId, accountThread] = accountChat.split(':');
     const messageThreadId =
-      Number(process.env.TELEGRAM_ACCOUNT_THREAD_ID) || undefined;
+      Number(accountThread || process.env.TELEGRAM_ACCOUNT_THREAD_ID) || undefined;
 
     if (!botToken || !chatId) {
       console.error(

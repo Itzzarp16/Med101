@@ -63,13 +63,15 @@ export default async function handler(req, res) {
 
   const botToken = process.env.TELEGRAM_BOT_TOKEN;
 
-  // Telegram group + "Payment" topic. Set TELEGRAM_CHAT_ID (the group's -100... id)
-  // and TELEGRAM_PAYMENT_THREAD_ID (the topic id) in Vercel. The old hardcoded
+  // Telegram group + "Payment" topic. Set TELEGRAM_CHAT_ID in Vercel to
+  // "<group id>:<topic id>" (e.g. -100123...:4). A plain group id also works,
+  // with the topic taken from TELEGRAM_PAYMENT_THREAD_ID if set. The old hardcoded
   // group/topic is only a fallback when TELEGRAM_CHAT_ID is not set.
-  const envChatId = process.env.TELEGRAM_CHAT_ID;
+  const envChat = (process.env.TELEGRAM_CHAT_ID || '').trim();
+  const [envChatId, envThread] = envChat.split(':');
   const chatId = envChatId || '-1004372584895';
   const messageThreadId = envChatId
-    ? Number(process.env.TELEGRAM_PAYMENT_THREAD_ID) || undefined
+    ? Number(envThread || process.env.TELEGRAM_PAYMENT_THREAD_ID) || undefined
     : 8;
 
   if (!botToken) {
