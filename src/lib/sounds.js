@@ -94,7 +94,7 @@ export function playWrongSound() {
 const APPRECIATION_CLIPS = [
   { min: 90, file: 'waah-clap.mp3' },   // >90%  - "Waah" + clap
   { min: 70, file: 'nudge-do-better.mp3' }, // 70–90% - random pick, see NUDGE_CLIPS
-  { min: 50, file: 'do-better.mp3' },   // 50–70% - "Do better"
+  { min: 50, file: 'not-bad-keep-going.mp3' }, // 50–70% - "Not bad, keep going"
   { min: 0, file: 'faah.mp3' },         // <=50% - "Faah"
 ];
 
