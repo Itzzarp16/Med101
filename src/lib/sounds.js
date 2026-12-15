@@ -93,12 +93,14 @@ export function playWrongSound() {
 // uploaded yet, so this is safe to ship ahead of having all 4 files.
 const APPRECIATION_CLIPS = [
   { min: 90, file: 'waah-clap.mp3' },   // >90%  - "Waah" + clap
-  { min: 70, file: 'clap.mp3' },        // 70–90% - clap only
+  { min: 70, file: 'nudge-do-better.mp3' }, // 70–90% - random pick, see NUDGE_CLIPS
   { min: 50, file: 'do-better.mp3' },   // 50–70% - "Do better"
   { min: 0, file: 'faah.mp3' },         // <=50% - "Faah"
 ];
 
 const FAIL_CLIPS = ['faah.mp3', 'fail-wah-wah.mp3', 'fail-no-luck.mp3', 'fail-fanfare.mp3'];
+
+const NUDGE_CLIPS = ['nudge-do-better.mp3', 'nudge-better-than-that.mp3'];
 
 function clipForPct(pct) {
   return APPRECIATION_CLIPS.find((tier) => pct >= tier.min) || APPRECIATION_CLIPS[APPRECIATION_CLIPS.length - 1];
@@ -112,6 +114,8 @@ export function playAppreciationSound(pct) {
   let file = tier.min >= 90 && Math.random() < 0.5 ? 'cheer.mp3' : tier.file;
   // Below 50%: pick one of the "fail" clips at random (the original "Faah" plus three more).
   if (tier.min === 0) file = FAIL_CLIPS[Math.floor(Math.random() * FAIL_CLIPS.length)];
+  // 70-90%: one of two encouraging "you can do better" voice clips, at random.
+  if (tier.min === 70) file = NUDGE_CLIPS[Math.floor(Math.random() * NUDGE_CLIPS.length)];
   const audio = new Audio(`/sounds/${file}`);
   audio.volume = 0.85;
   // If the clip for this tier hasn't been uploaded yet, fail quietly
