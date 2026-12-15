@@ -415,42 +415,50 @@
     "Physiology: Blood": {
       "emoji": "🩸",
       "desc": "",
-      "accent": "var(--cyan)"
+      "accent": "var(--cyan)",
+      "addedAt": "2026-12-15T14:32:27Z"
     },
     "Physiology: Heart": {
       "emoji": "🫀",
       "desc": "",
-      "accent": "var(--cyan)"
+      "accent": "var(--cyan)",
+      "addedAt": "2026-12-15T14:32:27Z"
     },
     "Physiology: Circulation": {
       "emoji": "🔄",
       "desc": "",
-      "accent": "var(--cyan)"
+      "accent": "var(--cyan)",
+      "addedAt": "2026-12-15T14:32:27Z"
     },
     "Physiology: Respiration": {
       "emoji": "🫁",
       "desc": "",
-      "accent": "var(--cyan)"
+      "accent": "var(--cyan)",
+      "addedAt": "2026-12-15T14:32:27Z"
     },
     "Physiology: Aviation, Space & Diving": {
       "emoji": "🚀",
       "desc": "",
-      "accent": "var(--cyan)"
+      "accent": "var(--cyan)",
+      "addedAt": "2026-12-15T14:32:27Z"
     },
     "Physiology: Digestion": {
       "emoji": "🍽️",
       "desc": "",
-      "accent": "var(--cyan)"
+      "accent": "var(--cyan)",
+      "addedAt": "2026-12-15T14:32:27Z"
     },
     "Physiology: Metabolism & Thermoregulation": {
       "emoji": "🌡️",
       "desc": "",
-      "accent": "var(--cyan)"
+      "accent": "var(--cyan)",
+      "addedAt": "2026-12-15T14:32:27Z"
     },
     "Physiology: Excretion": {
       "emoji": "💧",
       "desc": "",
-      "accent": "var(--cyan)"
+      "accent": "var(--cyan)",
+      "addedAt": "2026-12-15T14:32:27Z"
     }
   },
   "subjectGroup": {
