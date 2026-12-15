@@ -8,6 +8,7 @@ import { subscribeToOnlineCount, subscribeToOnlineNames } from '../lib/presenceL
 import { subscribeToMyInvites } from '../lib/invites';
 import { subscribeToFriendRequests } from '../lib/friends';
 import usePremiumPaused from '../lib/usePremiumPaused';
+import SignOutConfirmModal from './SignOutConfirmModal';
 
 // Everything except the Med101 logo/signature and the user's own name
 // now lives behind a hamburger menu - matches the drawer content the
@@ -18,6 +19,7 @@ import usePremiumPaused from '../lib/usePremiumPaused';
 export default function TopBar({ onHome, onLeaderboard, onSettings, onFriends, onNotifications, onProfile, onWeakTopics, onWrongFlagged, onImportantMarked, onHistory, onSearch, onAnswerKey, onPremium, onAdminNotice, onAdminExams, onAdminReports, onAdminBroadcast, onAdminBackup, onAdminSecurity, onAdminCalendar, onAdminUploadQuestions, onAdminUserDetail, onAdminAnalytics, onAdminPayments, onAdminSubscribers, onViewUser, screen }) {
   const { user, profile, isAdmin, logOut } = useAuth();
   const [menuOpen, setMenuOpen] = useState(false);
+  const [confirmSignOut, setConfirmSignOut] = useState(false);
   // Closing plays an exit animation (see .menu-overlay.is-closing in
   // tokens.css) before the menu is actually unmounted.
   const [menuClosing, setMenuClosing] = useState(false);
@@ -231,13 +233,19 @@ export default function TopBar({ onHome, onLeaderboard, onSettings, onFriends, o
               </>
             )}
 
-            <button className="menu-item signout" onClick={() => go(logOut)}>⏏ Sign Out</button>
+            <button className="menu-item signout" onClick={() => go(() => setConfirmSignOut(true))}>⏏ Sign Out</button>
           </div>
         </div>,
         document.body,
       )}
     </div>
 
+    {confirmSignOut && (
+      <SignOutConfirmModal
+        onCancel={() => setConfirmSignOut(false)}
+        onConfirm={() => { setConfirmSignOut(false); logOut(); }}
+      />
+    )}
     </>
   );
 }

@@ -9,11 +9,13 @@ import { playTapSound } from '../lib/sounds';
 import useLockBodyScroll from '../lib/useLockBodyScroll';
 import './ProfileScreen.css';
 import { BackButton } from './ScreenHeader';
+import SignOutConfirmModal from './SignOutConfirmModal';
 import './ScreenHeader.css';
 
 export default function ProfileScreen({ onBack }) {
   const { user, profile, logOut } = useAuth();
 
+  const [confirmSignOut, setConfirmSignOut] = useState(false);
   const [name, setName] = useState(user?.displayName || '');
   const [nameSaving, setNameSaving] = useState(false);
   const [nameMsg, setNameMsg] = useState(null);
@@ -392,13 +394,19 @@ export default function ProfileScreen({ onBack }) {
           <div className="profile-row">
             <button
               className="btn-ghost profile-signout-btn"
-              onClick={() => { playTapSound(); logOut(); }}
+              onClick={() => { playTapSound(); setConfirmSignOut(true); }}
             >
               Sign out
             </button>
           </div>
         </div>
       </div>
+      {confirmSignOut && (
+        <SignOutConfirmModal
+          onCancel={() => setConfirmSignOut(false)}
+          onConfirm={() => { setConfirmSignOut(false); logOut(); }}
+        />
+      )}
     </div>
   );
 }

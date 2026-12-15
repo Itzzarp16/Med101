@@ -8,6 +8,7 @@ import { pushConfigured, pushSupported, pushPermission, pushEnabled, enablePush,
 import { isInstallable, isStandalone, isIOS, onInstallabilityChange, promptInstall } from '../lib/installPrompt';
 import LegalFooter from './LegalFooter';
 import LiquidSwitch from './LiquidSwitch';
+import SignOutConfirmModal from './SignOutConfirmModal';
 import './SettingsScreen.css';
 
 // Same options as the signup dropdown - kept in sync there manually
@@ -26,6 +27,7 @@ const YEAR_SEMESTER_OPTIONS = [
 // this screen has no old-site equivalent to port from.
 export default function SettingsScreen({ onBack, onProfile }) {
   const { user, profile, logOut } = useAuth();
+  const [confirmSignOut, setConfirmSignOut] = useState(false);
   const [light, setLight] = useState(isLightMode());
   const [muted, setMutedState] = useState(isMuted());
   const [pushOk, setPushOk] = useState(false);       // supported + set up on this device
@@ -201,11 +203,17 @@ export default function SettingsScreen({ onBack, onProfile }) {
       )}
 
       <div className="glass set-card set-rows" style={{ marginTop: 24 }}>
-        <button className="set-row set-link set-signout" onClick={() => { playTapSound(); logOut(); }}>
+        <button className="set-row set-link set-signout" onClick={() => { playTapSound(); setConfirmSignOut(true); }}>
           <span>⏏ Sign Out</span>
         </button>
       </div>
     </div>
+      {confirmSignOut && (
+        <SignOutConfirmModal
+          onCancel={() => setConfirmSignOut(false)}
+          onConfirm={() => { setConfirmSignOut(false); logOut(); }}
+        />
+      )}
       <LegalFooter />
     </>
   );
