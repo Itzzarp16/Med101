@@ -63,11 +63,14 @@ export default async function handler(req, res) {
 
   const botToken = process.env.TELEGRAM_BOT_TOKEN;
 
-  // Your MED101 Telegram group
-  const chatId = '-1004372584895';
-
-  // Payment notification topic
-  const messageThreadId = 8;
+  // Telegram group + "Payment" topic. Set TELEGRAM_CHAT_ID (the group's -100... id)
+  // and TELEGRAM_PAYMENT_THREAD_ID (the topic id) in Vercel. The old hardcoded
+  // group/topic is only a fallback when TELEGRAM_CHAT_ID is not set.
+  const envChatId = process.env.TELEGRAM_CHAT_ID;
+  const chatId = envChatId || '-1004372584895';
+  const messageThreadId = envChatId
+    ? Number(process.env.TELEGRAM_PAYMENT_THREAD_ID) || undefined
+    : 8;
 
   if (!botToken) {
     console.error('Missing TELEGRAM_BOT_TOKEN.');
