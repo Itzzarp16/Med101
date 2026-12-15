@@ -102,6 +102,61 @@ function clipForPct(pct) {
   return APPRECIATION_CLIPS.find((tier) => pct >= tier.min) || APPRECIATION_CLIPS[APPRECIATION_CLIPS.length - 1];
 }
 
+// Synthesized applause for top scores (no audio file needed): lots of tiny band-passed
+// noise bursts (individual claps) whose density swells and then fades, over a faint
+// crowd-noise bed. Plays alongside the "Waah" clip for results above 90%.
+function playApplause(startDelay = 0.35, duration = 4) {
+  const ctx = getCtx();
+  if (!ctx) return;
+  const t0 = ctx.currentTime + startDelay;
+  const rate = ctx.sampleRate;
+  const buf = ctx.createBuffer(1, Math.floor(rate * 0.06), rate);
+  const d = buf.getChannelData(0);
+  for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / d.length);
+
+  const master = ctx.createGain();
+  master.gain.setValueAtTime(0.0001, t0);
+  master.gain.exponentialRampToValueAtTime(0.9, t0 + 0.4);
+  master.gain.setValueAtTime(0.9, t0 + duration - 1.2);
+  master.gain.exponentialRampToValueAtTime(0.0001, t0 + duration);
+  master.connect(ctx.destination);
+
+  // Crowd bed
+  const bed = ctx.createBufferSource();
+  const bedBuf = ctx.createBuffer(1, Math.floor(rate * duration), rate);
+  const bd = bedBuf.getChannelData(0);
+  for (let i = 0; i < bd.length; i++) bd[i] = Math.random() * 2 - 1;
+  bed.buffer = bedBuf;
+  const bedFilter = ctx.createBiquadFilter();
+  bedFilter.type = 'bandpass';
+  bedFilter.frequency.value = 1400;
+  bedFilter.Q.value = 0.7;
+  const bedGain = ctx.createGain();
+  bedGain.gain.value = 0.05;
+  bed.connect(bedFilter); bedFilter.connect(bedGain); bedGain.connect(master);
+  bed.start(t0);
+
+  // Individual claps: dense in the middle, thinner at the edges
+  const claps = 110;
+  for (let i = 0; i < claps; i++) {
+    const x = Math.random();
+    const at = t0 + x * (duration - 0.3);
+    const density = Math.sin(Math.PI * x);
+    if (Math.random() > 0.35 + 0.65 * density) continue;
+    const src = ctx.createBufferSource();
+    src.buffer = buf;
+    src.playbackRate.value = 0.8 + Math.random() * 0.5;
+    const f = ctx.createBiquadFilter();
+    f.type = 'bandpass';
+    f.frequency.value = 1200 + Math.random() * 2400;
+    f.Q.value = 0.9 + Math.random() * 1.2;
+    const g = ctx.createGain();
+    g.gain.value = 0.18 + Math.random() * 0.32;
+    src.connect(f); f.connect(g); g.connect(master);
+    src.start(at);
+  }
+}
+
 export function playAppreciationSound(pct) {
   if (trialSilence || isMuted()) return;
   const tier = clipForPct(pct);
@@ -111,4 +166,6 @@ export function playAppreciationSound(pct) {
   // instead of throwing a console error the student would never see
   // the point of.
   audio.play().catch(() => {});
+  // Above 90%: add a round of applause on top of the clip.
+  if (tier.min >= 90) playApplause();
 }
