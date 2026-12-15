@@ -7,7 +7,8 @@ This adds a secure Vercel serverless endpoint that sends a Telegram alert after 
 Add these to the Vercel project (Production, and Preview if you want to test there):
 
 - `TELEGRAM_BOT_TOKEN` = the token from @BotFather
-- `TELEGRAM_CHAT_ID` = `8077094125`
+- `TELEGRAM_CHAT_ID` = `8282682503` (payment alerts)
+- `TELEGRAM_ACCOUNT_CHAT_ID` = `8282682503` (new-account alerts)
 - `FIREBASE_WEB_API_KEY` = the `apiKey` value from `src/lib/firebase.js`
 - `FIREBASE_PROJECT_ID` = `med101-1`
 
