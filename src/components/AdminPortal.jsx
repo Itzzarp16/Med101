@@ -23,6 +23,7 @@ import AdminSecurityScreen from './AdminSecurityScreen';
 import AdminSignInPageScreen from './AdminSignInPageScreen';
 import AdminRedeemCodesScreen from './AdminRedeemCodesScreen';
 import AdminBackupScreen from './AdminBackupScreen';
+import AdminMaintenanceScreen from './AdminMaintenanceScreen';
 import { enrolledTotpFactors } from '../lib/mfa';
 import './AdminPortal.css';
 import './AdminTheme.css';
@@ -44,6 +45,9 @@ const NAV_GROUPS = [
     { id: 'redeem-codes', icon: '🎟️', label: 'Maxx Codes', desc: 'Make codes that turn on Maxx' },
     { id: 'invoices', icon: '🧾', label: 'Invoices', desc: 'Find any invoice by its number' },
     { id: 'backup', icon: '💾', label: 'Backups', desc: 'Keep a safe copy of your data' },
+  ] },
+  { title: 'Site', hue: 25, tabs: [
+    { id: 'maintenance', icon: '🛠️', label: 'Maintenance', desc: 'Close the student site for updates' },
   ] },
   { title: 'Content', hue: 215, tabs: [
     { id: 'notice', icon: '📢', label: 'Home Notice', desc: 'The banner on the student home screen' },
@@ -91,6 +95,7 @@ function AdminScreenFor({ tab, semesters, semesterMainSubjects, home }) {
     case 'subscribers': return <AdminSubscribersScreen onBack={noop} hideBack />;
     case 'invoices': return <AdminInvoicesScreen />;
     case 'backup': return <AdminBackupScreen />;
+    case 'maintenance': return <AdminMaintenanceScreen />;
     case 'security': return <AdminSecurityScreen />;
     case 'signin-page': return <AdminSignInPageScreen />;
     case 'redeem-codes': return <AdminRedeemCodesScreen />;

@@ -284,6 +284,13 @@ service cloud.firestore {
       allow write: if isAdmin();
     }
 
+    // Maintenance switch: readable by anyone, including signed-out visitors,
+    // so the maintenance page can hold everyone. Only admins can change it.
+    match /config/maintenance {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
     // ── uploadedQuestions/{semesterId} ───────────────────────────
     // Question banks parsed from admin-uploaded PDFs (see
     // api/upload-questions.py) - merged into the question set at

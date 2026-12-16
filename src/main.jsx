@@ -15,6 +15,7 @@ import { startLockupFit } from './lib/lockup'
 import { initViewTransitions } from './lib/viewTransition'
 import { startVersionWatcher } from './lib/versionCheck'
 import OfflineGuard from './components/OfflineGuard.jsx'
+import MaintenanceGate from './components/MaintenanceGate.jsx'
 import LegalShell from './components/LegalShell'
 import ErrorBoundary from './components/ErrorBoundary'
 import { IS_ADMIN_HOST } from './lib/adminHost'
@@ -118,7 +119,7 @@ createRoot(document.getElementById('root')).render(
             <Suspense fallback={<div className="std-loading">Loading…</div>}><AdminPortal /></Suspense>
           ) : IS_AUTH_HOST ? (
             <Suspense fallback={<div className="std-loading">Loading…</div>}><AuthHostApp /></Suspense>
-          ) : <App />}
+          ) : <MaintenanceGate><App /></MaintenanceGate>}
         </AuthProvider>
       )}
     </ErrorBoundary>

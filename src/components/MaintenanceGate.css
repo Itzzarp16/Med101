@@ -1,0 +1,15 @@
+.mt-page {
+  position: fixed; inset: 0; z-index: 999990; display: flex; align-items: center; justify-content: center;
+  padding: 24px; background: var(--bg, #05070f); color: var(--text, #eef4ff);
+  font-family: var(--font-body, sans-serif);
+}
+.mt-card { max-width: 380px; text-align: center; }
+.mt-icon { font-size: 52px; margin-bottom: 14px; }
+.mt-title { margin: 0 0 12px; font-family: var(--font-heading, sans-serif); font-size: 26px; font-weight: 800; color: var(--text, #eef4ff); background: none; -webkit-text-fill-color: currentColor; }
+.mt-text { margin: 0; font-size: 15px; line-height: 1.65; color: var(--text2, #c0d4f0); white-space: pre-line; }
+.mt-back { margin: 16px 0 0; font-size: 14px; font-weight: 700; color: var(--cyan, #7cc4ff); }
+.mt-foot { margin: 22px 0 0; font-size: 12px; color: var(--text3, #8aa0c0); }
+.mt-admin-bar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 999980; padding: 8px 12px; text-align: center;
+  font-size: 12px; font-weight: 700; background: #5a3d00; color: #ffd98a;
+}
