@@ -33,6 +33,9 @@
      --bg) and are now black-tinted to match, at the same alpha/blur -
      same depth relationships, recolored. */
   --chrome-bg-topbar: #050505;
+  /* Translucent glass version for the sticky top bar: content scrolling
+     underneath shows through (blurred) so it looks like it dissolves. */
+  --chrome-bg-topbar-glass: rgba(5, 5, 5, 0.50);
   --chrome-bg-menu: rgba(5, 5, 5, 0.92);
   --chrome-bg-popover: rgba(5, 5, 5, 0.94);
   --chrome-bg-strip: #0a0a0a;
@@ -141,6 +144,7 @@ body.light-mode {
   --spec-top: rgba(255, 255, 255, 0.60);
   --spec-side: rgba(255, 255, 255, 0.30);
   --chrome-bg-topbar: #ffffff;
+  --chrome-bg-topbar-glass: rgba(255, 255, 255, 0.55);
   --chrome-bg-menu: rgba(255, 255, 255, 0.96);
   --chrome-bg-popover: rgba(255, 255, 255, 0.97);
   --chrome-bg-strip: #ffffff;
@@ -367,16 +371,16 @@ h1, h2, .display {
   top: 0;
   z-index: 10;
   height: 52px;
-  background: var(--chrome-bg-topbar);
-  backdrop-filter: blur(40px) saturate(200%);
-  -webkit-backdrop-filter: blur(40px) saturate(200%);
+  background: var(--chrome-bg-topbar-glass, var(--chrome-bg-topbar));
+  backdrop-filter: blur(22px) saturate(160%);
+  -webkit-backdrop-filter: blur(22px) saturate(160%);
   border-bottom: 1px solid var(--chrome-border);
   display: flex;
   align-items: center;
   justify-content: space-between;
   padding: 6px 14px;
   gap: 8px;
-  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.10), 0 4px 28px rgba(0, 0, 0, 0.40), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.06), 0 8px 24px rgba(0, 0, 0, 0.22);
   overflow-x: auto;
   overflow-y: hidden;
   white-space: nowrap;
