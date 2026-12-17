@@ -642,6 +642,32 @@ export default function QuizScreen({ guest = false, onSignIn, mainSubject, topic
     if (!roomCode) deleteCloudSnapshot(user.uid);
   }, [finished, user, mainSubject, topic, semesterId, total, answeredCount, correctCount, pct, roomCode]);
 
+  // Keyboard controls for laptops / external keyboards: ←/→ (or PgUp/PgDn)
+  // for previous/next, A-E to pick an option. Kept in a ref so the single
+  // listener always sees the latest question state.
+  const keysRef = useRef(null);
+  keysRef.current = { cur, total, q, nav, answerQ, blocked: finished || navOpen || !!reportQ || confirmSubmit };
+  useEffect(() => {
+    function onKey(e) {
+      const k = keysRef.current;
+      if (!k || k.blocked || e.ctrlKey || e.metaKey || e.altKey) return;
+      const tag = (e.target && e.target.tagName) || '';
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || e.target?.isContentEditable) return;
+      const key = e.key;
+      if (key === 'ArrowRight' || key === 'PageDown') {
+        // Never finishes the quiz by accident - use the Finish button for that.
+        if (k.cur < k.total - 1) { e.preventDefault(); k.nav(1); }
+      } else if (key === 'ArrowLeft' || key === 'PageUp') {
+        if (k.cur > 0) { e.preventDefault(); k.nav(-1); }
+      } else if (key.length === 1 && !e.repeat) {
+        const idx = LABELS.indexOf(key.toUpperCase());
+        if (idx !== -1 && k.q && idx < k.q.o.length) { e.preventDefault(); k.answerQ(idx); }
+      }
+    }
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, []);
+
   if (total === 0) {
     return (
       <div className="quiz-empty">
