@@ -35,7 +35,7 @@
   --chrome-bg-topbar: #050505;
   /* Translucent glass version for the sticky top bar: content scrolling
      underneath shows through (blurred) so it looks like it dissolves. */
-  --chrome-bg-topbar-glass: rgba(5, 5, 5, 0.50);
+  --chrome-bg-topbar-glass: rgba(5, 5, 5, 0.80);
   --chrome-bg-menu: rgba(5, 5, 5, 0.92);
   --chrome-bg-popover: rgba(5, 5, 5, 0.94);
   --chrome-bg-strip: #0a0a0a;
@@ -144,7 +144,7 @@ body.light-mode {
   --spec-top: rgba(255, 255, 255, 0.60);
   --spec-side: rgba(255, 255, 255, 0.30);
   --chrome-bg-topbar: #ffffff;
-  --chrome-bg-topbar-glass: rgba(255, 255, 255, 0.55);
+  --chrome-bg-topbar-glass: rgba(255, 255, 255, 0.80);
   --chrome-bg-menu: rgba(255, 255, 255, 0.96);
   --chrome-bg-popover: rgba(255, 255, 255, 0.97);
   --chrome-bg-strip: #ffffff;
@@ -372,8 +372,8 @@ h1, h2, .display {
   z-index: 10;
   height: 52px;
   background: var(--chrome-bg-topbar-glass, var(--chrome-bg-topbar));
-  backdrop-filter: blur(22px) saturate(160%);
-  -webkit-backdrop-filter: blur(22px) saturate(160%);
+  backdrop-filter: blur(28px) saturate(140%);
+  -webkit-backdrop-filter: blur(28px) saturate(140%);
   border-bottom: 1px solid var(--chrome-border);
   display: flex;
   align-items: center;
@@ -384,6 +384,29 @@ h1, h2, .display {
   overflow-x: auto;
   overflow-y: hidden;
   white-space: nowrap;
+}
+
+/* Fade-out zone under the sticky top bar: content scrolling up dissolves
+   into the page background just below the bar instead of being cut off
+   or showing through at full strength. Fixed + pointer-events:none so it
+   never blocks taps; only on screens that actually have a top bar. */
+body:has(.topbar)::after {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 96px;
+  pointer-events: none;
+  z-index: 9;
+  background: linear-gradient(
+    to bottom,
+    color-mix(in srgb, var(--bg) 94%, transparent) 0,
+    color-mix(in srgb, var(--bg) 90%, transparent) 52px,
+    color-mix(in srgb, var(--bg) 70%, transparent) 62px,
+    color-mix(in srgb, var(--bg) 30%, transparent) 78px,
+    transparent 96px
+  );
 }
 
 .topbar-subrow {
