@@ -370,43 +370,31 @@ h1, h2, .display {
   position: sticky;
   top: 0;
   z-index: 10;
-  height: 52px;
+  /* 52px of real bar + 28px of invisible fade zone. The negative bottom
+     margin keeps page layout identical to a 52px bar; the mask fades the
+     glass (and its blur) out below the bar so scrolled content dissolves
+     smoothly - no border, no shadow, no visible edge. */
+  box-sizing: border-box;
+  height: 80px;
+  margin-bottom: -28px;
   background: var(--chrome-bg-topbar-glass, var(--chrome-bg-topbar));
   backdrop-filter: blur(28px) saturate(140%);
   -webkit-backdrop-filter: blur(28px) saturate(140%);
-  border-bottom: 1px solid var(--chrome-border);
+  -webkit-mask-image: linear-gradient(to bottom, #000 0, #000 52px, rgba(0,0,0,0.55) 62px, rgba(0,0,0,0.18) 72px, transparent 80px);
+  mask-image: linear-gradient(to bottom, #000 0, #000 52px, rgba(0,0,0,0.55) 62px, rgba(0,0,0,0.18) 72px, transparent 80px);
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 6px 14px;
+  padding: 6px 14px 34px;
   gap: 8px;
-  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.06), 0 8px 24px rgba(0, 0, 0, 0.22);
   overflow-x: auto;
   overflow-y: hidden;
   white-space: nowrap;
+  pointer-events: none; /* the invisible fade zone must not eat taps */
 }
 
-/* Fade-out zone under the sticky top bar: content scrolling up dissolves
-   into the page background just below the bar instead of being cut off
-   or showing through at full strength. Fixed + pointer-events:none so it
-   never blocks taps; only on screens that actually have a top bar. */
-body:has(.topbar)::after {
-  content: "";
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 96px;
-  pointer-events: none;
-  z-index: 9;
-  background: linear-gradient(
-    to bottom,
-    color-mix(in srgb, var(--bg) 94%, transparent) 0,
-    color-mix(in srgb, var(--bg) 90%, transparent) 52px,
-    color-mix(in srgb, var(--bg) 70%, transparent) 62px,
-    color-mix(in srgb, var(--bg) 30%, transparent) 78px,
-    transparent 96px
-  );
+.topbar > * {
+  pointer-events: auto;
 }
 
 .topbar-subrow {
