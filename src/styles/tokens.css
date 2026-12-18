@@ -370,27 +370,72 @@ h1, h2, .display {
   position: sticky;
   top: 0;
   z-index: 10;
-  /* 52px of real bar + 28px of invisible fade zone. The negative bottom
-     margin keeps page layout identical to a 52px bar; the mask fades the
-     glass (and its blur) out below the bar so scrolled content dissolves
-     smoothly - no border, no shadow, no visible edge. */
   box-sizing: border-box;
-  height: 80px;
-  margin-bottom: -28px;
-  background: var(--chrome-bg-topbar-glass, var(--chrome-bg-topbar));
-  backdrop-filter: blur(28px) saturate(140%);
-  -webkit-backdrop-filter: blur(28px) saturate(140%);
-  -webkit-mask-image: linear-gradient(to bottom, #000 0, #000 52px, rgba(0,0,0,0.55) 62px, rgba(0,0,0,0.18) 72px, transparent 80px);
-  mask-image: linear-gradient(to bottom, #000 0, #000 52px, rgba(0,0,0,0.55) 62px, rgba(0,0,0,0.18) 72px, transparent 80px);
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 6px 14px 34px;
+  padding: 6px 14px;
   gap: 8px;
-  overflow-x: auto;
-  overflow-y: hidden;
   white-space: nowrap;
-  pointer-events: none; /* the invisible fade zone must not eat taps */
+  max-width: 100%;
+  /* overflow stays visible so the fade layer below can hang off the bar */
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+/* Layer 1 (::before): the frosted glass behind the bar contents.
+   Layer 2 (::after): a long soft gradient hanging BELOW the bar, so
+   content scrolling up dissolves gradually (over ~110px) into the page
+   background instead of being chopped at an edge. Both sit inside the
+   bar's own stacking context (never over the logo) and ignore taps. */
+.topbar::before,
+.topbar::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  pointer-events: none;
+}
+.topbar::before {
+  inset: 0;
+  z-index: -1;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  -webkit-backdrop-filter: blur(24px) saturate(140%);
+  backdrop-filter: blur(24px) saturate(140%);
+}
+.topbar::after {
+  top: 100%;
+  height: 110px;
+  z-index: -1;
+  /* eased (smoothstep-like) stops so there is no visible band */
+  background: linear-gradient(
+    to bottom,
+    color-mix(in srgb, var(--bg) 88%, transparent) 0%,
+    color-mix(in srgb, var(--bg) 80%, transparent) 12%,
+    color-mix(in srgb, var(--bg) 62%, transparent) 30%,
+    color-mix(in srgb, var(--bg) 38%, transparent) 52%,
+    color-mix(in srgb, var(--bg) 16%, transparent) 74%,
+    color-mix(in srgb, var(--bg) 4%, transparent) 90%,
+    transparent 100%
+  );
+}
+
+/* At the very top of the page there is nothing scrolled under the bar,
+   so both layers start invisible (logo floats on the page) and fade in
+   over the first ~48px of scrolling. Browsers without scroll-driven
+   animations simply keep the layers on all the time. */
+@supports (animation-timeline: scroll()) {
+  .topbar::before,
+  .topbar::after {
+    animation: topbar-glass-in linear both;
+    animation-timeline: scroll(nearest);
+    animation-range: 0px 48px;
+  }
+}
+@keyframes topbar-glass-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
 }
 
 .topbar > * {
