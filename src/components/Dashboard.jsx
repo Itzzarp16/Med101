@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
+import { questionKeyFor } from '../lib/reviewQueue';
 import SubjectCard from './SubjectCard';
 import HomeNoticeBanner from './HomeNoticeBanner';
 import ExamCountdown from './ExamCountdown';
@@ -245,18 +246,55 @@ export default function Dashboard({ resumeCard, mainSubjectMeta, subjectGroup, s
     return result;
   }, [questions, subjectGroup, mainSubjectMeta]);
 
-  // Per-subject practice summary from the same topicStats the Weak
-  // Topics screen reads ({ [subtopic]: { mainSubject, answered, correct } }).
+  // Per-subject practice summary, counted in UNIQUE questions: practising the
+  // same 50 questions three times is 50 answered, not 150. Built from the
+  // per-question records (answeredKeys / correctKeys) plus the older
+  // seenQuestions list for practice done before those existed. Accuracy uses
+  // each question's most recent answer; for subjects with no per-question
+  // records yet it falls back to the old attempt-based topicStats figure.
   const subjectProgress = useMemo(() => {
     const out = {};
-    for (const s of Object.values(profile?.topicStats || {})) {
-      if (!s?.mainSubject) continue;
-      const p = out[s.mainSubject] || (out[s.mainSubject] = { answered: 0, correct: 0 });
-      p.answered += s.answered || 0;
-      p.correct += s.correct || 0;
+    const answeredSet = new Set(profile?.answeredKeys || []);
+    const correctSet = new Set(profile?.correctKeys || []);
+    const seenSet = new Set(profile?.seenQuestions || []);
+    const legacy = {};
+    for (const st of Object.values(profile?.topicStats || {})) {
+      if (!st?.mainSubject) continue;
+      const l = legacy[st.mainSubject] || (legacy[st.mainSubject] = { answered: 0, correct: 0 });
+      l.answered += st.answered || 0;
+      l.correct += st.correct || 0;
     }
-    return out;
-  }, [profile]);
+    if (answeredSet.size || seenSet.size) {
+      for (const q of questions) {
+        const main = subjectGroup[q.s];
+        if (!main) continue;
+        const key = questionKeyFor(main, q);
+        const tracked = answeredSet.has(key);
+        if (!tracked && !seenSet.has(key)) continue;
+        const p = out[main] || (out[main] = { answered: 0, tracked: 0, correct: 0 });
+        p.answered += 1;
+        if (tracked) {
+          p.tracked += 1;
+          if (correctSet.has(key)) p.correct += 1;
+        }
+      }
+    }
+    const result = {};
+    for (const main of new Set([...Object.keys(out), ...Object.keys(legacy)])) {
+      const u = out[main];
+      const l = legacy[main];
+      if (u && u.answered > 0) {
+        const pct = u.tracked > 0
+          ? Math.round((u.correct / u.tracked) * 100)
+          : (l && l.answered ? Math.round((l.correct / l.answered) * 100) : 0);
+        result[main] = { answered: u.answered, correct: Math.round((pct / 100) * u.answered) };
+      } else if (l) {
+        // Nothing mapped to the current question bank - keep the old figure.
+        result[main] = { answered: l.answered, correct: l.correct };
+      }
+    }
+    return result;
+  }, [profile?.answeredKeys, profile?.correctKeys, profile?.seenQuestions, profile?.topicStats, questions, subjectGroup]);
 
   // Subjects with an upcoming exam come first, nearest exam on top; the rest
   // keep their normal order after them. (No exam dates shown = normal order.)
