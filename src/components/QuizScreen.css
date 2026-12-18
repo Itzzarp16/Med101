@@ -880,6 +880,12 @@ body.light-mode .opt-btn.correct .opt-label {
   background: linear-gradient(to top, var(--bg2) 70%, transparent);
 }
 
+/* While a confirm dialog (Leave / Sign out) is open, fade the sticky Prev/Next bar
+   out: it was staying sharp above the dialog's blur, with its dark gradient box
+   showing as a hard-edged strip. */
+.quiz-nav { transition: opacity 0.18s ease-out; }
+body:has(.leave-overlay, .so-overlay) .quiz-nav { opacity: 0; pointer-events: none; }
+
 /* Question change: the question card slides in from the side you are
    moving toward (next = from the right, previous = from the left). */
 .q-enter { animation: q-in-next 0.3s var(--ease-out-expo, cubic-bezier(0.22, 1, 0.36, 1)) backwards; }
