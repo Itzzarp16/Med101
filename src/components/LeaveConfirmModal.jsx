@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { createPortal } from 'react-dom';
 import { playTapSound } from '../lib/sounds';
+import Mascot from './Mascot';
 
 // "Do you want to leave?" with Cancel / OK. Rendered in a portal so it sits above
 // everything, whatever animated screen it was opened from.
@@ -20,6 +21,7 @@ export default function LeaveConfirmModal({ note, onCancel, onConfirm }) {
         aria-labelledby="leave-title"
         onClick={(e) => e.stopPropagation()}
       >
+        <Mascot mood="wave" size={78} className="leave-mascot" />
         <h2 id="leave-title" className="leave-title">Do you want to leave?</h2>
         {note ? <p className="leave-note">{note}</p> : null}
         <div className="leave-actions">

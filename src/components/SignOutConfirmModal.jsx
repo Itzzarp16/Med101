@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { createPortal } from 'react-dom';
 import { playTapSound } from '../lib/sounds';
+import Mascot from './Mascot';
 import './SignOutConfirmModal.css';
 
 // "Sign out?" with Cancel / Sign out. Rendered in a portal so it sits above
@@ -21,6 +22,7 @@ export default function SignOutConfirmModal({ onCancel, onConfirm }) {
         aria-labelledby="so-title"
         onClick={(e) => e.stopPropagation()}
       >
+        <Mascot mood="wave" size={78} className="so-mascot" />
         <h2 id="so-title" className="so-title">Sign out?</h2>
         <p className="so-note">You'll need to log in again to continue.</p>
         <div className="so-actions">
