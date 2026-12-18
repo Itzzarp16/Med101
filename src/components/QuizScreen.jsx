@@ -260,17 +260,21 @@ export default function QuizScreen({ guest = false, onSignIn, mainSubject, topic
     };
   }, [finished]);
 
-  // Cross-device copy: debounced Firestore save once at least 3 questions are
-  // answered (so instantly-abandoned quizzes cost nothing). Solo quizzes only.
+  // Cross-device copy: a Firestore save on every CLOUD_SAVE_EVERY-th answered
+  // question (not after each answer - that was the biggest source of writes),
+  // once at least 3 questions are answered so instantly-abandoned quizzes cost
+  // nothing. Anything newer than the last save is marked pending and pushed
+  // when the student leaves the quiz or hides the tab (see flushCloudRef).
+  // Solo quizzes only; the on-device copy above is still saved every time.
+  const CLOUD_SAVE_EVERY = 5;
   const cloudPendingRef = useRef(false);
   useEffect(() => {
     if (roomCode || !user || finished || answeredCount < 3) return;
     cloudPendingRef.current = true;
-    const t = setTimeout(() => {
+    if (answeredCount % CLOUD_SAVE_EVERY === 0) {
       cloudPendingRef.current = false;
       saveCloudSnapshot(user.uid, latestSnapshotRef.current());
-    }, 2500);
-    return () => clearTimeout(t);
+    }
   }, [answers, finished]);
 
   // Push any not-yet-sent save immediately when the tab is hidden or the
