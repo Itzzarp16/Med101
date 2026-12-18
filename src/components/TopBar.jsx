@@ -16,7 +16,7 @@ import SignOutConfirmModal from './SignOutConfirmModal';
 // own section. Items not yet built (change user ID/password/name, a
 // dedicated profile screen, wrong/flagged questions) are left out until
 // they actually exist.
-export default function TopBar({ onHome, onLeaderboard, onSettings, onFriends, onNotifications, onProfile, onWeakTopics, onWrongFlagged, onImportantMarked, onHistory, onSearch, onAnswerKey, onPremium, onAdminNotice, onAdminExams, onAdminReports, onAdminBroadcast, onAdminBackup, onAdminSecurity, onAdminCalendar, onAdminUploadQuestions, onAdminUserDetail, onAdminAnalytics, onAdminPayments, onAdminSubscribers, onViewUser, screen }) {
+export default function TopBar({ onHome, onLeaderboard, onSettings, onFriends, onNotifications, onProfile, onWeakTopics, onWrongFlagged, onImportantMarked, onHistory, onSearch, onAnswerKey, onPremium, onAdminNotice, onAdminExams, onAdminReports, onAdminBroadcast, onAdminBackup, onAdminSecurity, onAdminCalendar, onAdminUploadQuestions, onAdminUserDetail, onAdminAnalytics, onAdminInsights, onAdminPayments, onAdminSubscribers, onViewUser, screen }) {
   const { user, profile, isAdmin, logOut } = useAuth();
   const [menuOpen, setMenuOpen] = useState(false);
   const [confirmSignOut, setConfirmSignOut] = useState(false);
@@ -229,6 +229,7 @@ export default function TopBar({ onHome, onLeaderboard, onSettings, onFriends, o
                 <button className="menu-item admin" onClick={() => go(onAdminReports)}>🚩 Question Reports</button>
                 <button className="menu-item admin" onClick={() => go(onAdminUserDetail)}>🔍 View User Detail</button>
                 <button className="menu-item admin" onClick={() => go(onAdminAnalytics)}>📊 Usage Analytics</button>
+                <button className="menu-item admin" onClick={() => go(onAdminInsights)}>🧭 Feature Insights</button>
                 <button className="menu-item admin" onClick={() => go(onAdminSecurity)}>🔐 Two-step login</button>
               </>
             )}

@@ -13,6 +13,7 @@ import AdminExamScheduleScreen from './AdminExamScheduleScreen';
 import AdminQuestionReportsScreen from './AdminQuestionReportsScreen';
 import AdminUserDetailScreen from './AdminUserDetailScreen';
 import AdminAnalyticsScreen from './AdminAnalyticsScreen';
+import AdminInsightsScreen from './AdminInsightsScreen';
 import AdminPaymentsScreen from './AdminPaymentsScreen';
 import AdminSubscribersScreen from './AdminSubscribersScreen';
 import AdminInvoicesScreen from './AdminInvoicesScreen';
@@ -62,6 +63,7 @@ const NAV_GROUPS = [
   { title: 'Students', hue: 160, tabs: [
     { id: 'users', icon: '🔍', label: 'User Detail', desc: 'Look up and manage a student' },
     { id: 'analytics', icon: '📊', label: 'Usage Analytics', desc: 'See how the site is being used' },
+    { id: 'insights', icon: '🧭', label: 'Feature Insights', desc: 'Which features and quiz modes students use' },
   ] },
   { title: 'Account', hue: 280, tabs: [
     { id: 'security', icon: '🔐', label: 'Two-step login', desc: 'Protect your admin account' },
@@ -90,6 +92,7 @@ function AdminScreenFor({ tab, semesters, semesterMainSubjects, home }) {
     case 'answer-keys': return <AdminAnswerKeysScreen semesters={semesters} semesterMainSubjects={semesterMainSubjects} />;
     case 'pdf-library': return <AdminPdfLibraryScreen />;
     case 'users': return <AdminUserDetailScreen onBack={noop} initialUid={null} hideBack />;
+    case 'insights': return <AdminInsightsScreen onBack={noop} hideBack />;
     case 'analytics': return <AdminAnalyticsScreen onBack={noop} hideBack semesterMainSubjects={semesterMainSubjects} />;
     case 'payments': return <AdminPaymentsScreen onBack={noop} hideBack />;
     case 'subscribers': return <AdminSubscribersScreen onBack={noop} hideBack />;

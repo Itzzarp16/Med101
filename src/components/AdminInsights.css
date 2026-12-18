@@ -1,0 +1,28 @@
+.in-ranges { display: flex; flex-wrap: wrap; gap: 8px; margin: 2px 0 14px; }
+.in-range {
+  padding: 8px 16px; border-radius: 999px; cursor: pointer; font: inherit; font-size: 13px; font-weight: 700;
+  color: var(--text2); background: transparent; border: 1.5px solid var(--border2); transition: all 0.2s;
+}
+.in-range:hover { color: var(--text); border-color: rgba(var(--cyan-rgb), 0.45); }
+.in-range.on { color: #fff; border-color: transparent; background: linear-gradient(135deg, var(--cyan2) 0%, var(--btn-grad-end, var(--violet)) 100%); }
+.in-kpis { grid-template-columns: repeat(2, 1fr); }
+.in-note { margin-bottom: 12px; font-size: 13.5px; line-height: 1.55; color: var(--text2); }
+.in-head { display: grid; grid-template-columns: minmax(140px, 1.3fr) 1fr 150px 110px; gap: 12px; margin: 10px 0 4px; font-size: 11px; color: var(--text3); text-transform: uppercase; letter-spacing: 0.06em; }
+.in-head span:nth-child(3), .in-head span:nth-child(4) { text-align: right; }
+.in-rows { display: flex; flex-direction: column; }
+.in-row { display: grid; grid-template-columns: minmax(140px, 1.3fr) 1fr 150px 110px; align-items: center; gap: 12px; padding: 10px 0; border-top: 1px solid var(--border); }
+.in-name { font-size: 14px; font-weight: 600; color: var(--text); display: flex; align-items: center; gap: 8px; min-width: 0; }
+.in-ico { font-size: 16px; }
+.in-bar { display: block; height: 8px; border-radius: 999px; background: var(--surface2); overflow: hidden; }
+.in-bar span { display: block; height: 100%; min-width: 2px; border-radius: 999px; background: linear-gradient(90deg, var(--cyan2), var(--btn-grad-end, var(--violet))); }
+.in-num { text-align: right; display: flex; flex-direction: column; line-height: 1.25; }
+.in-num b { font-size: 15px; color: var(--text); }
+.in-num span { font-size: 11px; color: var(--text3); }
+.in-empty { padding: 14px 0 4px; font-size: 13.5px; color: var(--text3); }
+.in-foot { margin: 6px 2px 0; font-size: 12px; line-height: 1.55; color: var(--text3); }
+@media (max-width: 640px) {
+  .in-head { display: none; }
+  .in-row { grid-template-columns: 1fr auto; row-gap: 6px; }
+  .in-bar { grid-column: 1 / -1; order: 3; }
+  .in-num-2 { display: none; }
+}

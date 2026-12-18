@@ -156,6 +156,17 @@ service cloud.firestore {
     // seen by everyone), but a student can only write their OWN
     // entry - never someone else's score. Admin write is used only to
     // remove an entry when an account is deleted.
+    // ── featureStats/{date}_{shard} ───────────────────────────
+    // Anonymous daily usage counters for the admin "Feature Insights" tab
+    // (which screens / quiz modes students use). Any signed-in student may
+    // add to a shard document (batched increments, ~1 write per student per
+    // 45s of activity); only admins can read the totals.
+    match /featureStats/{docId} {
+      allow read: if isAdmin();
+      allow create, update: if request.auth != null
+                            && docId.matches('[0-9]{4}-[0-9]{2}-[0-9]{2}_[0-4]');
+    }
+
     match /leaderboard/{uid} {
       allow read: if request.auth != null;
       allow write: if request.auth != null && request.auth.uid == uid;

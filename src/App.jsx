@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, lazy, Suspense } from 'react';
+import { initFeatureTracking, trackScreen } from './lib/featureTracking';
 import { Analytics } from '@vercel/analytics/react';
 import TopBar from './components/TopBar';
 import GuestBar from './components/GuestBar';
@@ -97,6 +98,7 @@ const AdminBackupScreen = lazy(() => import('./components/AdminBackupScreen'));
 const AdminSecurityScreen = lazy(() => import('./components/AdminSecurityScreen'));
 const AdminUserDetailScreen = lazy(() => import('./components/AdminUserDetailScreen'));
 const AdminAnalyticsScreen = lazy(() => import('./components/AdminAnalyticsScreen'));
+const AdminInsightsScreen = lazy(() => import('./components/AdminInsightsScreen'));
 const AdminPaymentsScreen = lazy(() => import('./components/AdminPaymentsScreen'));
 const AdminSubscribersScreen = lazy(() => import('./components/AdminSubscribersScreen'));
 
@@ -403,6 +405,10 @@ export default function App() {
     });
   }
 
+  // Feature-usage insights for the admin portal (students only, batched writes).
+  useEffect(() => { initFeatureTracking(user?.uid || null, !!user && !isAdmin); }, [user?.uid, isAdmin]);
+  useEffect(() => { trackScreen(screen); }, [screen, user?.uid]);
+
   // Back navigation: goes through the browser's own history stack so it
   // stays perfectly in sync with the device back gesture.
   function goBack() {
@@ -426,7 +432,7 @@ export default function App() {
       'search', 'answer-key', 'wrong-flagged', 'important-marked', 'premium', 'settings', 'profile',
       'admin-payments', 'admin-subscribers', 'admin-backup', 'admin-notice', 'admin-broadcast',
       'admin-calendar', 'admin-exams', 'admin-upload-questions', 'admin-reports',
-      'admin-user-detail', 'admin-analytics', 'admin-security',
+      'admin-user-detail', 'admin-analytics', 'admin-insights', 'admin-security',
     ];
     const params = new URLSearchParams(window.location.search);
     const target = params.get('open');
@@ -685,6 +691,7 @@ export default function App() {
     onAdminUserDetail: () => { setViewUserUid(null); goTo('admin-user-detail'); },
     onViewUser: (uid) => { setViewUserUid(uid); goTo('admin-user-detail'); },
     onAdminAnalytics: () => goTo('admin-analytics'),
+    onAdminInsights: () => goTo('admin-insights'),
     onAdminNotice: () => goTo('admin-notice'),
     onAdminExams: () => goTo('admin-exams'),
     onAdminReports: () => goTo('admin-reports'),
@@ -866,6 +873,19 @@ export default function App() {
         <div className="screen-fade admin-wide admin-portal" style={{ minHeight: 0, background: 'transparent', textAlign: 'left' }} key={screen}>
           <Suspense fallback={<AdminScreenFallback />}>
             <AdminAnalyticsScreen onBack={goBack} />
+          </Suspense>
+        </div>
+      </div>
+    );
+  }
+
+  if (screen === 'admin-insights' && isAdmin) {
+    return (
+      <div>
+        <TopBar {...topBarProps} />
+        <div className="screen-fade admin-wide admin-portal" style={{ minHeight: 0, background: 'transparent', textAlign: 'left' }} key={screen}>
+          <Suspense fallback={<AdminScreenFallback />}>
+            <AdminInsightsScreen onBack={goBack} />
           </Suspense>
         </div>
       </div>

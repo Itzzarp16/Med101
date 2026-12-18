@@ -40,6 +40,7 @@ const TOP_BAR_PROPS = {
   onAdminUserDetail: open('admin-user-detail'),
   onViewUser: open('admin-user-detail'),
   onAdminAnalytics: open('admin-analytics'),
+  onAdminInsights: open('admin-insights'),
   onAdminSecurity: open('admin-security'),
   screen: 'legal',
 };

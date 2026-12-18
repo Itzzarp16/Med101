@@ -1,6 +1,7 @@
 import { useMemo, useRef, useState } from 'react';
 import { useAuth } from '../lib/AuthContext';
 import { filterUnseen } from '../lib/seenQuestions';
+import { trackQuizStart } from '../lib/featureTracking';
 import { playTapSound } from '../lib/sounds';
 import { MOCK_EXAM_ENABLED } from '../lib/featureFlags';
 import './QuizModeScreen.css';
@@ -93,6 +94,7 @@ export default function QuizModeScreen({ pool, subjectMeta, subjectName, emoji, 
 
   function handleStart() {
     playTapSound();
+    trackQuizStart({ mode: isPremium ? mode : 'free-preview', unseenOnly: isPremium && unseenOnly, autoAdvance, timer: timerOn });
 
     // Free preview: regardless of whatever mode is/was selected, a
     // non-premium student always gets exactly the first 25 questions
