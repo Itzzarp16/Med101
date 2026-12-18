@@ -1663,3 +1663,47 @@ html[data-vt][data-nav='back']::view-transition-new(root) { animation-name: vt-n
   margin-left: 8px; min-width: 20px; padding: 1px 7px; border-radius: 999px;
   background: var(--red, #ff3b5c); color: #fff; font-size: 12px; font-weight: 700; text-align: center;
 }
+/* ── Laptop / desktop scaling ───────────────────────────────────────────
+   The single-column screens (Profile/Settings and the other .std-screen
+   pages, Quiz Mode, the quiz itself, Leaderboard) were fixed at 520-720px
+   even on a 1920px monitor, leaving huge empty sides and small text.
+   On wide screens we widen the column AND zoom its contents so text,
+   buttons and cards grow with the screen. Phones/tablets (<1024px) are
+   untouched. Admin screens keep their own full-width layout. ── */
+@media (min-width: 1024px) {
+  .std-screen,
+  .qmode-body,
+  .qmode-hero-inner,
+  .qmode-v2 .qm-head,
+  .quiz-hero-inner,
+  .quiz-body,
+  .lb-wrap {
+    max-width: 780px;
+    zoom: 1.1;
+  }
+  .admin-wide .std-screen { max-width: 1600px; zoom: 1; }
+}
+@media (min-width: 1280px) {
+  .std-screen,
+  .qmode-body,
+  .qmode-hero-inner,
+  .qmode-v2 .qm-head,
+  .quiz-hero-inner,
+  .quiz-body,
+  .lb-wrap {
+    zoom: 1.25;
+  }
+  .admin-wide .std-screen { zoom: 1; }
+}
+@media (min-width: 1600px) {
+  .std-screen,
+  .qmode-body,
+  .qmode-hero-inner,
+  .qmode-v2 .qm-head,
+  .quiz-hero-inner,
+  .quiz-body,
+  .lb-wrap {
+    zoom: 1.4;
+  }
+  .admin-wide .std-screen { zoom: 1; }
+}
