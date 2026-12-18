@@ -30,7 +30,7 @@ const AVATAR_MAX_DIMENSION = 200;
 const AVATAR_JPEG_QUALITY = 0.7;
 const MAX_DATA_URI_BYTES = 300 * 1024; // sanity ceiling, well under Firestore's 1MB doc limit
 
-function resizeImageToJpegDataUri(file) {
+function resizeImageToJpegDataUri(file /* File | Blob */) {
   return new Promise((resolve, reject) => {
     const img = new Image();
     const objectUrl = URL.createObjectURL(file);
@@ -77,6 +77,63 @@ export async function uploadProfilePhoto(user, file) {
   }
 
   return dataUri;
+}
+
+// ── Google account photo import ────────────────────────────────────
+// When a student signs in with Google, Firebase gives us their Google
+// profile picture URL (user.photoURL / the google.com providerData entry).
+// We copy it ONCE into users/{uid}.photoURL, resized exactly like an
+// uploaded photo, so it stays stable (Google's URLs can change/expire) and
+// every screen that already reads that field just works. It never
+// overwrites a photo the student chose themselves (photoURL already set),
+// and `googlePhotoImported` stops it from being retried on every login.
+// Best-effort: any failure (offline, CORS, bad image) is swallowed.
+export async function importGooglePhoto(user) {
+  try {
+    if (!user) return null;
+
+    const google = user.providerData?.find((p) => p.providerId === 'google.com');
+    const src = google?.photoURL || user.photoURL;
+
+    if (!src) return null;
+
+    const ref = doc(db, 'users', user.uid);
+    const snap = await getDoc(ref);
+
+    if (!snap.exists()) return null;
+
+    const data = snap.data();
+
+    if (data.photoURL || data.googlePhotoImported) return null;
+
+    // Google serves a small 96px thumbnail by default; ask for a larger one.
+    const url = String(src).replace(/=s\d+(-c)?$/, '=s200-c');
+    const res = await fetch(url, { mode: 'cors' });
+
+    if (!res.ok) return null;
+
+    const blob = await res.blob();
+
+    if (!blob.type.startsWith('image/') || blob.size > MAX_SOURCE_BYTES) return null;
+
+    const dataUri = await resizeImageToJpegDataUri(blob);
+
+    if (dataUri.length > MAX_DATA_URI_BYTES) return null;
+
+    await setDoc(ref, { photoURL: dataUri, googlePhotoImported: true }, { merge: true });
+
+    const lbRef = doc(db, 'leaderboard', user.uid);
+    const lbSnap = await getDoc(lbRef);
+
+    if (lbSnap.exists()) {
+      await setDoc(lbRef, { photoURL: dataUri }, { merge: true });
+    }
+
+    return dataUri;
+  } catch (e) {
+    console.warn('Google photo import skipped:', e);
+    return null;
+  }
 }
 
 // Usernames have no length or character limit - anything the student

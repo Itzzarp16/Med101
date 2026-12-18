@@ -13,7 +13,7 @@ import {
 import { doc, getDoc, getDocFromServer, onSnapshot, serverTimestamp, setDoc } from 'firebase/firestore';
 import { auth, db } from './firebase';
 import { startTimeTracking } from './timeTracking';
-import { claimUsername } from './profile';
+import { claimUsername, importGooglePhoto } from './profile';
 import { getDeviceId } from './deviceId';
 import { takeHandoffFromUrl } from './authHandoff';
 
@@ -256,6 +256,9 @@ export function AuthProvider({ children }) {
       }
     }
 
+    // Copy their Google account photo in (best-effort, never blocks signup).
+    importGooglePhoto(user);
+
     // Fire-and-forget, same as email/password signup - never block on these.
     sendWelcomeEmail(user);
     sendAccountCreatedTelegram(user, name, yearSemester, username);
@@ -406,6 +409,10 @@ export function AuthProvider({ children }) {
 
         const ok = await attachProfileSession(u);
         if (!ok) return;
+
+        // Existing Google students without a photo get their Google photo too
+        // (skips anyone who already has one; no-op for email/password users).
+        if (isGoogleUser) importGooglePhoto(u);
 
         setUser(u);
       } else {
