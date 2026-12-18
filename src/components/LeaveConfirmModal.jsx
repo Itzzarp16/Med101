@@ -21,7 +21,7 @@ export default function LeaveConfirmModal({ note, onCancel, onConfirm }) {
         aria-labelledby="leave-title"
         onClick={(e) => e.stopPropagation()}
       >
-        <Mascot mood="wave" size={78} className="leave-mascot" />
+        <Mascot mood="sad" size={78} className="leave-mascot" />
         <h2 id="leave-title" className="leave-title">Do you want to leave?</h2>
         {note ? <p className="leave-note">{note}</p> : null}
         <div className="leave-actions">

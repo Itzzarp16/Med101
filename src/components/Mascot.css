@@ -22,6 +22,11 @@ body.light-mode .mascot { --mc-body: #d9566f; }
 .mascot .mc-mouth { stroke: var(--mc-ink); stroke-width: 3; stroke-linecap: round; fill: none; }
 .mascot .mc-mouth-open { fill: var(--mc-ink); stroke: var(--mc-ink); stroke-width: 2; stroke-linejoin: round; }
 .mascot .mc-tongue { fill: #ff9aa9; }
+.mascot .mc-brow { stroke: var(--mc-ink); stroke-width: 3; stroke-linecap: round; fill: none; }
+.mascot .mc-tear { fill: #9fdcff; stroke: rgba(255, 255, 255, 0.85); stroke-width: 0.8; transform-box: fill-box; transform-origin: center top; animation: mc-tear 2.6s ease-in infinite; opacity: 0; }
+.mascot .mc-tear-2 { animation-delay: 1.3s; }
+.mascot .mc-quiver { transform-box: fill-box; transform-origin: center; animation: mc-quiver 0.7s ease-in-out infinite; }
+.mascot--sad .mc-cheek { fill: rgba(150, 200, 255, 0.22); }
 .mascot .mc-cheek { fill: rgba(255, 255, 255, 0.28); }
 .mascot .mc-spark { fill: #ffd35c; transform-box: fill-box; transform-origin: center; animation: mc-twinkle 0.9s ease-in-out infinite; }
 .mascot .mc-s2 { animation-delay: -0.3s; }
@@ -35,6 +40,8 @@ body.light-mode .mascot { --mc-body: #d9566f; }
 .mascot--wave .mc-all { animation: mc-bob 3.2s ease-in-out infinite; }
 .mascot--shy .mc-all { animation: mc-bob 3.2s ease-in-out infinite; }
 .mascot--cheer .mc-all { animation: mc-jump 0.55s cubic-bezier(.3, .8, .4, 1) 2; }
+.mascot--sad .mc-all { animation: mc-sigh 4s ease-in-out infinite; }
+.mascot--sad .mc-beat { transform-box: view-box; transform-origin: 50% 84%; animation: mc-beat-sad 2.8s ease-in-out infinite; }
 .mascot--nap .mc-all { animation: mc-breathe 3.6s ease-in-out infinite; }
 .mascot .mc-eyes { transform-box: fill-box; transform-origin: center; animation: mc-blink 4.6s ease-in-out infinite; }
 .mascot .mc-arm-r.mc-wave { transform-box: fill-box; transform-origin: left bottom; animation: mc-wave-loop 5.2s ease-in-out infinite; }
@@ -48,6 +55,10 @@ body.light-mode .mascot { --mc-body: #d9566f; }
 .mascot--idle .mc-cheek, .mascot--wave .mc-cheek { animation: mc-glow 1.7s ease-in-out infinite; }
 .mascot--idle .mc-all > ellipse.mc-dark:nth-of-type(1), .mascot--wave .mc-all > ellipse.mc-dark:nth-of-type(1) { transform-box: fill-box; transform-origin: center bottom; animation: mc-tap 3.4s ease-in-out infinite; }
 
+@keyframes mc-sigh { 0%, 100% { transform: translateY(2px) scale(1, 0.985); } 50% { transform: translateY(4px) scale(1.01, 0.97); } }
+@keyframes mc-beat-sad { 0%, 100% { transform: scale(1); } 14% { transform: scale(1.025); } 30% { transform: scale(1); } }
+@keyframes mc-tear { 0% { transform: translateY(-3px) scale(0.3); opacity: 0; } 14% { transform: translateY(0) scale(1); opacity: 1; } 78% { transform: translateY(18px) scale(1); opacity: 0.95; } 100% { transform: translateY(26px) scale(0.85); opacity: 0; } }
+@keyframes mc-quiver { 0%, 100% { transform: translateY(0) scaleX(1); } 50% { transform: translateY(0.7px) scaleX(0.96); } }
 @keyframes mc-bob { 50% { transform: translateY(-2.5px); } }
 @keyframes mc-jump { 0%, 100% { transform: translateY(0) scale(1, 1); } 35% { transform: translateY(-14px) scale(0.96, 1.05); } 70% { transform: translateY(0) scale(1.05, 0.95); } }
 @keyframes mc-breathe { 50% { transform: scale(1.035, 1.045); } }
@@ -68,6 +79,7 @@ body.light-mode .mascot { --mc-body: #d9566f; }
 
 @media (prefers-reduced-motion: reduce) {
   .mascot .mc-all, .mascot .mc-eyes, .mascot .mc-arm-r.mc-wave, .mascot .mc-spark,
+  .mascot .mc-tear, .mascot .mc-quiver,
   .mascot .mc-beat, .mascot .mc-steth, .mascot .mc-steth-head, .mascot .mc-steth-dot, .mascot .mc-face, .mascot .mc-cheek,
   .mascot .mc-all > ellipse.mc-dark { animation: none !important; }
   .mascot .mc-z { animation: none; opacity: 0.8; }

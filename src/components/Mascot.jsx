@@ -8,6 +8,8 @@ import './Mascot.css';
 //         cheer - jumps with arms up and sparkles (correct answer)
 //         nap   - eyes shut, breathing slowly, floating z's (empty screens)
 //         shy   - covers its eyes with both hands (sign-in password field)
+//         sad   - big teary eyes, worried brows, trembling frown, drooped arms,
+//                 slow sad heartbeat ("Do you want to leave?")
 //
 // Decorative only (aria-hidden): whatever it accompanies carries the meaning.
 export default function Mascot({ mood = 'idle', size = 72, className = '' }) {
@@ -15,6 +17,7 @@ export default function Mascot({ mood = 'idle', size = 72, className = '' }) {
   const nap = mood === 'nap';
   const wave = mood === 'wave';
   const shy = mood === 'shy';
+  const sad = mood === 'sad';
 
   return (
     <svg
@@ -35,7 +38,12 @@ export default function Mascot({ mood = 'idle', size = 72, className = '' }) {
         <g className="mc-beat">
 
         {/* arms (behind the body) */}
-        {shy ? null : cheer ? (
+        {shy ? null : sad ? (
+          <>
+            <path className="mc-arm" d="M13 54 Q3 65 6 80" />
+            <path className="mc-arm mc-arm-r" d="M87 54 Q97 65 94 80" />
+          </>
+        ) : cheer ? (
           <>
             <path className="mc-arm mc-arm-l" d="M13 52 Q1 48 0 33" />
             <path className="mc-arm mc-arm-r" d="M87 52 Q99 48 100 33" />
@@ -87,6 +95,26 @@ export default function Mascot({ mood = 'idle', size = 72, className = '' }) {
               <path className="mc-eye-line" d="M57 46 Q63 38 69 46" />
               <path className="mc-mouth-open" d="M40 54 Q50 70 60 54 Z" />
               <path className="mc-tongue" d="M45 62 Q50 67 55 62 Q50 59 45 62 Z" />
+            </>
+          ) : sad ? (
+            <>
+              {/* worried brows: inner ends raised */}
+              <path className="mc-brow" d="M29 37 Q35 36 43 30" />
+              <path className="mc-brow" d="M71 37 Q65 36 57 30" />
+              {/* big glossy eyes, looking slightly down */}
+              <g className="mc-eyes">
+                <ellipse className="mc-eye" cx="37" cy="45" rx="5" ry="6.2" />
+                <ellipse className="mc-eye" cx="63" cy="45" rx="5" ry="6.2" />
+                <circle className="mc-glint" cx="39" cy="42.4" r="2" />
+                <circle className="mc-glint" cx="65" cy="42.4" r="2" />
+                <circle className="mc-glint" cx="35" cy="48" r="1" />
+                <circle className="mc-glint" cx="61" cy="48" r="1" />
+              </g>
+              {/* trembling frown */}
+              <path className="mc-mouth mc-quiver" d="M42 61 Q50 52 58 61" />
+              {/* tears rolling down */}
+              <path className="mc-tear mc-tear-1" d="M31 52 Q27 58.5 31 62 Q35 58.5 31 52 Z" />
+              <path className="mc-tear mc-tear-2" d="M69 52 Q65 58.5 69 62 Q73 58.5 69 52 Z" />
             </>
           ) : (
             <>
