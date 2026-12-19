@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { useAuth } from '../lib/AuthContext';
 import { fetchQuizHistory, deleteQuizHistoryEntry } from '../lib/quizHistory';
 import { playTapSound } from '../lib/sounds';
+import { shareScoreCard } from '../lib/scoreCard';
 import './HistoryScreen.css';
 import LoadingLine from './LoadingLine';
 import EmptyIllustration from './EmptyIllustration';
@@ -36,6 +37,25 @@ function formatDuration(ms) {
   const m = Math.floor(totalSec / 60);
   const s = totalSec % 60;
   return m > 0 ? `${m}m ${s}s` : `${s}s`;
+}
+
+// Same score card as the end-of-quiz screen, rebuilt from a saved attempt.
+async function shareEntryCard(entry, name) {
+  const total = entry.total || 0;
+  const ms = entry.timeMs || 0;
+  const sec = Math.floor(ms / 1000);
+  return shareScoreCard({
+    subject: entry.mainSubject || 'Med101 Quiz',
+    topic: entry.topic || 'All Topics',
+    label: entry.mock ? 'Mock Exam' : null,
+    correct: entry.correct || 0,
+    total,
+    answered: entry.answered || 0,
+    pct: entry.pct || 0,
+    letter: gradeFor(entry.pct || 0).letter,
+    timeText: ms > 0 ? `${String(Math.floor(sec / 60)).padStart(2, '0')}:${String(sec % 60).padStart(2, '0')}` : '--:--',
+    name: name || '',
+  });
 }
 
 // One finished attempt: the exact question set + per-question answers
@@ -145,8 +165,10 @@ function ReviewItem({ qq, i, ua }) {
 // Full breakdown for one past attempt, rebuilt from what's saved in the
 // history entry (not live quiz state). Per-question timing isn't stored per
 // attempt, only the total, so the time card shows Total / Avg / Pace.
-function QuizResultDetail({ entry, onBack, onRetry }) {
+function QuizResultDetail({ entry, onBack, onRetry, userName }) {
   const [tab, setTab] = useState('all');
+  const [sharing, setSharing] = useState(false);
+  const [shareNote, setShareNote] = useState('');
   const total = entry.total || 0;
   const correctCount = entry.correct || 0;
   const answeredCount = entry.answered || 0;
@@ -247,6 +269,26 @@ function QuizResultDetail({ entry, onBack, onRetry }) {
           </div>
         )}
       </div>
+
+      <button
+        className="btn-ghost hd-share-btn"
+        disabled={sharing}
+        onClick={async () => {
+          playTapSound();
+          setSharing(true);
+          setShareNote('');
+          try {
+            const res = await shareEntryCard(entry, userName);
+            if (res === 'downloaded') setShareNote('Score card saved to your downloads.');
+          } catch {
+            setShareNote('Could not make the score card. Try again.');
+          }
+          setSharing(false);
+        }}
+      >
+        {sharing ? 'Making your card…' : '📤 Share Score Card'}
+      </button>
+      {shareNote && <div className="hd-opt-note" style={{ textAlign: 'center' }}>{shareNote}</div>}
 
       {hasSet && (
         <div className="hist-actions hd-actions">
@@ -382,6 +424,7 @@ export default function HistoryScreen({ onRetry, onBack }) {
         entry={detailEntry}
         onBack={() => { playTapSound(); setDetailEntry(null); }}
         onRetry={handleRetry}
+        userName={user?.displayName || ''}
       />
     );
   }
@@ -496,6 +539,13 @@ export default function HistoryScreen({ onRetry, onBack }) {
                               Skipped ({skippedCount})
                             </button>
                           )}
+                          <button
+                            className="btn-ghost hist-act"
+                            aria-label="Share score card"
+                            onClick={() => { playTapSound(); shareEntryCard(entry, user?.displayName || '').catch(() => {}); }}
+                          >
+                            📤
+                          </button>
                         </div>
 
                         <button className="hist-viewq" onClick={(e) => { e.stopPropagation(); toggleExpanded(entry.id); }}>
