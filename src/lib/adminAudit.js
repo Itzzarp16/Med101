@@ -46,13 +46,50 @@ export async function logAdminAction(action, details = {}) {
   }
 }
 
-export function subscribeToAdminAudit(callback, max = 500) {
-  const q = query(collection(db, 'adminAudit'), orderBy('at', 'desc'), limit(max));
-  return onSnapshot(
+// ONE shared listener for the whole admin portal (Payments, Subscribers, Redeem
+// Codes and the Activity tab all show "by …" labels). Each screen used to open
+// its own listener and re-read the whole log; now it is read once, then only
+// new entries are streamed. It stays open 60s after the last screen leaves, so
+// switching tabs doesn't re-read it.
+const AUDIT_MAX = 300;
+let sharedEntries = null;
+let sharedUnsub = null;
+let closeTimer = null;
+const subscribers = new Set();
+
+function openShared() {
+  if (sharedUnsub) return;
+  const q = query(collection(db, 'adminAudit'), orderBy('at', 'desc'), limit(AUDIT_MAX));
+  sharedUnsub = onSnapshot(
     q,
-    (snap) => callback(snap.docs.map((d) => ({ id: d.id, ...d.data() }))),
-    (e) => { console.warn('Could not read admin audit log:', e); callback([]); },
+    (snap) => {
+      sharedEntries = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
+      subscribers.forEach((cb) => cb(sharedEntries));
+    },
+    (e) => {
+      console.warn('Could not read admin audit log:', e);
+      sharedEntries = [];
+      subscribers.forEach((cb) => cb(sharedEntries));
+    },
   );
+}
+
+export function subscribeToAdminAudit(callback) {
+  if (closeTimer) { clearTimeout(closeTimer); closeTimer = null; }
+  subscribers.add(callback);
+  if (sharedEntries) callback(sharedEntries);
+  openShared();
+  return () => {
+    subscribers.delete(callback);
+    if (!subscribers.size) {
+      closeTimer = setTimeout(() => {
+        if (sharedUnsub) sharedUnsub();
+        sharedUnsub = null;
+        sharedEntries = null;
+        closeTimer = null;
+      }, 60 * 1000);
+    }
+  };
 }
 
 // All entries (newest first) plus a lookup: a UTR or a code -> the entries

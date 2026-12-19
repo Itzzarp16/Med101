@@ -123,9 +123,10 @@ export function useAdminSession({ user, loading, isAdmin, isAdminAccount, logOut
 }
 
 // Last 7 days of admin sign-ins, newest first (admin-only collection).
-export function useAdminLogins() {
+export function useAdminLogins(enabled = true) {
   const [rows, setRows] = useState(null);
   useEffect(() => {
+    if (!enabled) return undefined;
     const q = query(collection(db, 'adminLogins'), orderBy('at', 'desc'), limit(300));
     return onSnapshot(
       q,
@@ -139,6 +140,6 @@ export function useAdminLogins() {
       },
       (e) => { console.warn('Could not read admin sign-ins:', e); setRows([]); },
     );
-  }, []);
+  }, [enabled]);
   return rows;
 }

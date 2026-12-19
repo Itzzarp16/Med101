@@ -31,8 +31,8 @@ function describe(e) {
 
 export default function AdminActivityScreen() {
   const { entries } = useAdminAudit();
-  const logins = useAdminLogins();
   const [filter, setFilter] = useState('all');
+  const logins = useAdminLogins(filter === 'logins'); // only read while that chip is open
   const [q, setQ] = useState('');
   const [names, setNames] = useState({}); // uid -> name, for entries that only carry a uid
 
