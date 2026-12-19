@@ -1186,3 +1186,8 @@ body:has(.leave-overlay, .so-overlay) .quiz-nav { opacity: 0; pointer-events: no
 @keyframes leave-pop { from { opacity: 0; transform: translateY(14px) scale(0.94); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .leave-overlay, .leave-card { animation: none; } }
 
+
+.results-share-btn {
+  width: 100%;
+  margin: 0 0 10px;
+}

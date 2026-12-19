@@ -5,6 +5,7 @@ import { addQuizHistoryEntry, updateTopicStats } from '../lib/quizHistory';
 import { updateStreakOnActivity } from '../lib/streak';
 import { markQuestionsSeen, recordQuestionResults } from '../lib/seenQuestions';
 import { trackQuizFinish } from '../lib/featureTracking';
+import { shareScoreCard } from '../lib/scoreCard';
 import { recordBatchStats, loadBatchStats, trickyInfo } from '../lib/questionStats';
 import { submitLeaderboardResult } from '../lib/leaderboard';
 import { submitRoomResult } from '../lib/rooms';
@@ -154,6 +155,8 @@ export default function QuizScreen({ guest = false, onSignIn, mainSubject, topic
   const [showReview, setShowReview] = useState(false);
   const [markedIdx, setMarkedIdx] = useState(() => new Set()); // mock: questions marked for review
   const [confirmSubmit, setConfirmSubmit] = useState(false); // mock: "submit exam?" sheet
+  const [sharing, setSharing] = useState(false);
+  const [shareNote, setShareNote] = useState('');
   const [batchStats, setBatchStats] = useState(null); // batch-wide miss rates for the Tricky badge
   useEffect(() => {
     if (!user) return;
@@ -873,6 +876,35 @@ export default function QuizScreen({ guest = false, onSignIn, mainSubject, topic
                   ✕ Retry Wrong Questions ({wrongQuestions.length})
                 </button>
               )}
+              <button
+                className="btn-ghost results-share-btn"
+                disabled={sharing}
+                onClick={async () => {
+                  setSharing(true);
+                  setShareNote('');
+                  try {
+                    const res = await shareScoreCard({
+                      subject: mainSubject,
+                      topic: topic || 'All Topics',
+                      label: mock ? 'Mock Exam' : null,
+                      correct: correctCount,
+                      total,
+                      answered: answeredCount,
+                      pct,
+                      letter: grade.letter,
+                      timeText: formatElapsed(timeTakenMs),
+                      name: guest ? '' : (user?.displayName || ''),
+                    });
+                    if (res === 'downloaded') setShareNote('Score card saved to your downloads.');
+                  } catch {
+                    setShareNote('Could not make the score card. Try again.');
+                  }
+                  setSharing(false);
+                }}
+              >
+                {sharing ? 'Making your card…' : '📤 Share Score Card'}
+              </button>
+              {shareNote && <div className="results-hero-sub" style={{ textAlign: 'center', marginBottom: 8 }}>{shareNote}</div>}
               <div className="results-action-row">
                 <button className="btn-glow" onClick={handleRestartSame}>↺ Restart Same</button>
                 <button className="btn-ghost results-newquiz-btn" onClick={handleNewQuiz}>← New Quiz</button>
