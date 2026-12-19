@@ -25,8 +25,8 @@ const STEPS = [
   },
   {
     emoji: '📌',
-    title: 'Wrong Questions & Important Marked',
-    text: "Anything you get wrong is saved under Wrong Questions, and questions you star yourself go to Important Marked, so you can revisit them later.",
+    title: 'Review Mistakes & Important Marked',
+    text: "Anything you get wrong is saved under Review Mistakes, and questions you star yourself go to Important Marked, so you can revisit them later.",
   },
   {
     emoji: '🎉',

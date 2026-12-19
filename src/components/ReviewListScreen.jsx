@@ -46,8 +46,8 @@ function useReveal() {
 // kind='flagged' is "Important Marked" (questions starred during a quiz).
 const COPY = {
   wrong: {
-    title: 'Wrong Questions',
-    placeholder: 'Search wrong questions',
+    title: 'Review Mistakes',
+    placeholder: 'Search your mistakes',
     emptyArt: 'wrong',
     emptyTitle: 'Nothing missed yet',
     emptyText: 'Questions you get wrong will show up here for review.',

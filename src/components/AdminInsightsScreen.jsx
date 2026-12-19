@@ -13,7 +13,7 @@ const FEATURES = {
   'room-lobby': { icon: '🚪', label: 'Opened a challenge room' },
   'room-results': { icon: '🏁', label: 'Challenge room results' },
   friends: { icon: '👥', label: 'Friends' },
-  'wrong-flagged': { icon: '❌', label: 'Wrong Questions' },
+  'wrong-flagged': { icon: '❌', label: 'Review Mistakes' },
   'important-marked': { icon: '⭐', label: 'Important Marked' },
   history: { icon: '🕘', label: 'Quiz History' },
   'weak-topics': { icon: '🎯', label: 'Weak Topics' },

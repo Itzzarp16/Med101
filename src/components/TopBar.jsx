@@ -180,7 +180,7 @@ export default function TopBar({ onHome, onLeaderboard, onSettings, onFriends, o
             <button className="menu-item" onClick={() => go(onSearch)}>🔍 Search Questions</button>
             <button className="menu-item" onClick={() => go(onAnswerKey)}>🔑 Answerkey</button>
             <button className="menu-item" onClick={() => go(onWeakTopics)}>🎯 Your Weak Topics</button>
-            <button className="menu-item" onClick={() => go(onWrongFlagged)}>📌 Wrong Questions</button>
+            <button className="menu-item" onClick={() => go(onWrongFlagged)}>📌 Review Mistakes</button>
             <button className="menu-item" onClick={() => go(onImportantMarked)}>⭐ Important Marked</button>
             <button className="menu-item" onClick={() => go(onHistory)}>🕘 History</button>
 
