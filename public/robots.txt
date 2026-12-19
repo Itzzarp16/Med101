@@ -7,4 +7,7 @@ Disallow: /data/
 Disallow: /answer-keys/
 Disallow: /medpdf/pdfs/
 
-Sitemap: https://www.med101.space/sitemap.xml
+# One sitemap per public site (Google needs each sitemap's URLs to belong to one host;
+# listing both here lets either host's robots.txt point to its sitemap).
+Sitemap: https://med101.space/sitemap.xml
+Sitemap: https://med101.space/sitemap-medpdf.xml
