@@ -246,6 +246,20 @@ service cloud.firestore {
     // generated/deleted Maxx codes. Admin-only (students never see it), and
     // write-once: an entry must carry the writer's own uid + email, and can
     // never be edited or deleted afterwards.
+    // ── adminLogins/{id} ────────────────────────────────────────
+    // One entry per admin sign-in, kept 7 days (expireAt). Admin-only, written
+    // with the signer's own uid/email, never edited; only expired entries can
+    // be deleted.
+    match /adminLogins/{id} {
+      allow read: if isAdmin();
+      allow create: if isAdmin()
+                    && request.resource.data.adminUid == request.auth.uid
+                    && request.resource.data.adminEmail == request.auth.token.email
+                    && request.resource.data.expireAt <= request.time + duration.value(8, 'd');
+      allow update: if false;
+      allow delete: if isAdmin() && resource.data.expireAt < request.time;
+    }
+
     match /adminAudit/{id} {
       allow read: if isAdmin();
       allow create: if isAdmin()

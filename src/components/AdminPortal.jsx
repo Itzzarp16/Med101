@@ -27,6 +27,7 @@ import AdminActivityScreen from './AdminActivityScreen';
 import AdminBackupScreen from './AdminBackupScreen';
 import AdminMaintenanceScreen from './AdminMaintenanceScreen';
 import { enrolledTotpFactors } from '../lib/mfa';
+import { useAdminSession, wasSignedOutForIdle, clearIdleNotice } from '../lib/adminSession';
 import './AdminPortal.css';
 import './AdminTheme.css';
 import './AdminRevamp.css';
@@ -128,6 +129,7 @@ function AdminLogin() {
   async function handleSubmit(e) {
     e.preventDefault();
     setError(null);
+    clearIdleNotice();
     if (!email.trim() || !password) {
       setError('Enter your email and password.');
       return;
@@ -252,6 +254,9 @@ export default function AdminPortal() {
     return () => { window.removeEventListener('popstate', sync); window.removeEventListener('hashchange', sync); };
   }, []);
   const { semesters, semesterMainSubjects } = useSemesterData();
+  // Signs the admin out when the portal was closed for more than 5 minutes,
+  // and records each sign-in (kept 7 days).
+  const { idleLogout } = useAdminSession({ user, loading, isAdmin, isAdminAccount, logOut });
   // admin.med101.space is admin-only: drop any signed-in non-admin account (e.g. Google).
   useEffect(() => {
     if (IS_ADMIN_HOST && !loading && user && !isAdminAccount) logOut();
@@ -272,7 +277,7 @@ export default function AdminPortal() {
     };
   }, []);
 
-  if (loading) {
+  if (loading || idleLogout) {
     return <div className="admin-portal-loading">Loading…</div>;
   }
 
@@ -287,6 +292,11 @@ export default function AdminPortal() {
           <span className="admin-portal-badge">ADMIN</span>
           <div className="admin-portal-authnote">Med101 Portal</div>
           <p className="admin-login-sub">Sign in with your admin account.</p>
+          {wasSignedOutForIdle() && (
+            <p className="admin-login-sub" style={{ color: 'var(--amber, #ffb02e)' }}>
+              You were signed out because the portal was closed for more than 5 minutes. Please sign in again.
+            </p>
+          )}
           <AdminLogin />
         </div>
       </div>

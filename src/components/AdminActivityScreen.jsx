@@ -3,6 +3,7 @@ import { doc, getDoc } from 'firebase/firestore';
 import { db } from '../lib/firebase';
 import { fmtDate, SEMESTER_LABELS } from '../lib/subscription';
 import { useAdminAudit, AUDIT_LABELS, adminShortName } from '../lib/adminAudit';
+import { useAdminLogins } from '../lib/adminSession';
 import './AdminTheme.css';
 
 // Admin portal tab: who did what with money and access - payment approvals and
@@ -12,6 +13,7 @@ const FILTERS = [
   { id: 'pay', label: 'Payments', actions: ['payment-approved', 'payment-rejected'] },
   { id: 'grant', label: 'Grants', actions: ['maxx-granted', 'code-revoked'] },
   { id: 'codes', label: 'Maxx codes', actions: ['redeem-codes-created', 'redeem-code-deleted'] },
+  { id: 'logins', label: 'Sign-ins (7 days)', actions: [] },
 ];
 
 function describe(e) {
@@ -29,6 +31,7 @@ function describe(e) {
 
 export default function AdminActivityScreen() {
   const { entries } = useAdminAudit();
+  const logins = useAdminLogins();
   const [filter, setFilter] = useState('all');
   const [q, setQ] = useState('');
   const [names, setNames] = useState({}); // uid -> name, for entries that only carry a uid
@@ -36,6 +39,7 @@ export default function AdminActivityScreen() {
   const shown = useMemo(() => {
     const f = FILTERS.find((x) => x.id === filter);
     const needle = q.trim().toLowerCase();
+    if (f.id === 'logins') return [];
     return (entries || []).filter((e) => {
       if (f.actions && !f.actions.includes(e.action)) return false;
       if (!needle) return true;
@@ -75,7 +79,27 @@ export default function AdminActivityScreen() {
         style={{ width: '100%', marginBottom: 12 }}
       />
 
-      {entries == null ? (
+      {filter === 'logins' ? (
+        logins == null ? (
+          <div className="glass std-card" style={{ textAlign: 'center', color: 'var(--text3)' }}>Loading…</div>
+        ) : (() => {
+          const needle = q.trim().toLowerCase();
+          const rows = logins.filter((r) => !needle || String(r.adminEmail || '').toLowerCase().includes(needle));
+          return rows.length === 0 ? (
+            <div className="glass std-card" style={{ textAlign: 'center', color: 'var(--text3)' }}>
+              No sign-ins recorded in the last 7 days. They are logged from now on and removed after 7 days.
+            </div>
+          ) : rows.map((r) => (
+            <div key={r.id} className="glass std-card" style={{ marginTop: 10 }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', gap: 10, flexWrap: 'wrap' }}>
+                <strong>🔑 Signed in · <span title={r.adminEmail}>{adminShortName(r.adminEmail)}</span></strong>
+                <span style={{ fontSize: 12.5, color: 'var(--text3)' }}>{fmtDate(r.at)}</span>
+              </div>
+              {r.device && <div style={{ fontSize: 12, color: 'var(--text3)', marginTop: 4, wordBreak: 'break-word' }}>{r.device}</div>}
+            </div>
+          ));
+        })()
+      ) : entries == null ? (
         <div className="glass std-card" style={{ textAlign: 'center', color: 'var(--text3)' }}>Loading…</div>
       ) : shown.length === 0 ? (
         <div className="glass std-card" style={{ textAlign: 'center', color: 'var(--text3)' }}>
