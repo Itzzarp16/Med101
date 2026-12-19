@@ -25,6 +25,11 @@ function roundRect(ctx, x, y, w, h, r) {
 }
 
 // Centred text with manual letter-spacing (ctx.letterSpacing isn't in every browser).
+function spacedWidth(ctx, text, spacing) {
+  const widths = [...text].map((ch) => ctx.measureText(ch).width);
+  return widths.reduce((a, b) => a + b, 0) + spacing * (widths.length - 1);
+}
+
 function spacedText(ctx, text, cx, y, spacing) {
   const widths = [...text].map((ch) => ctx.measureText(ch).width);
   const total = widths.reduce((a, b) => a + b, 0) + spacing * (widths.length - 1);
@@ -76,13 +81,17 @@ export async function drawScoreCard({ subject, topic, label, correct, total, ans
   // Same soft blue glow and tight tracking as the app's top-bar wordmark.
   ctx.shadowColor = 'rgba(106,168,255,0.3)';
   ctx.shadowBlur = 40;
+  const wordW = spacedWidth(ctx, 'Med101', -0.01 * 92);
   spacedText(ctx, 'Med101', W / 2, 150, -0.01 * 92);
   ctx.shadowBlur = 0;
-  // Tagline exactly like the top bar: uppercase, 8:19 of the wordmark size,
-  // 0.06em tracking, the app's muted blue (--text3).
+  // Tagline like the top bar: uppercase, 0.06em tracking, the app's muted blue
+  // (--text3), and sized so it spans exactly the width of the wordmark.
   ctx.fillStyle = '#8aaed0';
-  ctx.font = '600 39px Inter, "Space Grotesk", sans-serif';
-  spacedText(ctx, 'LEARN. PRACTICE. IMPROVE.', W / 2, 200, 0.06 * 39);
+  const TAG = 'LEARN. PRACTICE. IMPROVE.';
+  ctx.font = '600 100px Inter, "Space Grotesk", sans-serif';
+  const tagSize = (100 * wordW) / spacedWidth(ctx, TAG, 0.06 * 100);
+  ctx.font = `600 ${tagSize.toFixed(1)}px Inter, "Space Grotesk", sans-serif`;
+  spacedText(ctx, TAG, W / 2, 150 + 12 + tagSize * 0.73, 0.06 * tagSize);
 
   // Subject + mode
   ctx.fillStyle = '#e8eef8';
