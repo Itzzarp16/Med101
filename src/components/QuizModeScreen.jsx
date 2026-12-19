@@ -1,9 +1,10 @@
-import { useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { useAuth } from '../lib/AuthContext';
 import { filterUnseen } from '../lib/seenQuestions';
 import { trackQuizStart } from '../lib/featureTracking';
 import { playTapSound } from '../lib/sounds';
 import { MOCK_EXAM_ENABLED } from '../lib/featureFlags';
+import { loadBatchStats, hardestQuestions } from '../lib/questionStats';
 import './QuizModeScreen.css';
 import LiquidSwitch from './LiquidSwitch';
 
@@ -28,7 +29,16 @@ const TIMER_PRESETS = [20, 30, 45, 60];
 // multi-select topic chips at the very bottom (picking any chip
 // switches mode to "topic" and filters the pool to just those topics).
 export default function QuizModeScreen({ pool, subjectMeta, subjectName, emoji, hueIndex, isPremium, guest = false, onGetPremium, onStart, onBack }) {
-  const { profile } = useAuth();
+  const { profile, user } = useAuth();
+  // Batch-wide wrong counts -> the hardest questions of this subject.
+  const [batchStats, setBatchStats] = useState(null);
+  useEffect(() => {
+    if (!user || guest || !isPremium) return undefined;
+    let alive = true;
+    loadBatchStats(subjectName).then((st) => { if (alive) setBatchStats(st); });
+    return () => { alive = false; };
+  }, [subjectName, user, guest, isPremium]);
+  const hardest = useMemo(() => hardestQuestions(batchStats, subjectName, pool, 25), [batchStats, subjectName, pool]);
   const [mode, setMode] = useState('rand25');
   const [unseenOnly, setUnseenOnly] = useState(false);
   const [selectedTopics, setSelectedTopics] = useState(() => new Set());
@@ -122,6 +132,13 @@ export default function QuizModeScreen({ pool, subjectMeta, subjectName, emoji, 
     let quizQ;
     if (mode === 'topic' && selectedTopics.size > 0) {
       quizQ = shuffled(sourcePool.filter((q) => selectedTopics.has(q.s)));
+    } else if (mode === 'hardest') {
+      // Fixed order, hardest first; ignores Unseen Only on purpose.
+      quizQ = hardest;
+      if (!quizQ.length) {
+        alert('Not enough batch data yet. This list fills up as more students finish quizzes.');
+        return;
+      }
     } else if (mode === 'mock') {
       quizQ = shuffled(sourcePool).slice(0, Math.min(mockSize, sourcePool.length));
     } else if (mode === 'rand25') {
@@ -160,6 +177,7 @@ export default function QuizModeScreen({ pool, subjectMeta, subjectName, emoji, 
   const modeLabel = (() => {
     if (mode === 'topic' && selectedTopics.size > 0) return `${selectedTopics.size} topic${selectedTopics.size === 1 ? '' : 's'}`;
     if (mode === 'mock') { const n = Math.min(mockSize, (unseenOnly ? unseenPool : pool).length); return `🎓 Mock Exam · ${n} q · ${n} min`; }
+    if (mode === 'hardest') return `🔥 Batch's Hardest ${hardest.length || 25}`;
     if (mode === 'rand25') return 'Random 25';
     if (mode === 'rand50') return 'Random 50';
     if (mode === 'all-seq') return `All ${pool.length} in order`;
@@ -219,8 +237,9 @@ export default function QuizModeScreen({ pool, subjectMeta, subjectName, emoji, 
           <ModeCard index={2} emoji="📚" title={`All ${pool.length}`} desc="In order" selected={mode === 'all-seq'} onClick={() => selectMode('all-seq')} />
           <ModeCard index={3} emoji="🔀" title={`All ${pool.length}`} desc="Shuffled" selected={mode === 'all-rand'} onClick={() => selectMode('all-rand')} />
           <ModeCard index={4} emoji="✂️" title="Custom Range" desc="Pick your start & end question numbers" selected={mode === 'custom'} onClick={() => selectMode('custom')} wide />
+          <ModeCard index={5} emoji="🔥" title="Batch's Hardest 25" desc={batchStats == null ? 'Loading what your batch gets wrong…' : hardest.length ? `The ${hardest.length} questions your batch got wrong most times` : 'Fills up as more students finish quizzes'} selected={mode === 'hardest'} onClick={() => selectMode('hardest')} wide />
           {MOCK_EXAM_ENABLED && (
-            <ModeCard index={5} emoji="🎓" title="Mock Exam" desc="Timed like the real thing - answers shown only at the end" selected={mode === 'mock'} onClick={() => selectMode('mock')} wide />
+            <ModeCard index={6} emoji="🎓" title="Mock Exam" desc="Timed like the real thing - answers shown only at the end" selected={mode === 'mock'} onClick={() => selectMode('mock')} wide />
           )}
         </div>
 

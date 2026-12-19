@@ -76,3 +76,19 @@ export function trickyInfo(stats, mainSubject, question) {
   const rate = s.w / s.a;
   return { tricky: rate > TRICKY_MISS_RATE, missPct: Math.round(rate * 100) };
 }
+
+// "Batch's Hardest 25": the questions the batch has answered WRONG the most
+// times (raw wrong count, not miss rate), most-wrong first. Ties go to the
+// higher miss rate. A question needs a few wrong answers to count, so one
+// stray mistake never makes the list.
+export const HARDEST_MIN_WRONG = 3;
+
+export function hardestQuestions(stats, mainSubject, pool, limit = 25) {
+  if (!stats) return [];
+  return pool
+    .map((q) => ({ q, s: stats[questionKeyFor(mainSubject, q)] }))
+    .filter((x) => x.s && x.s.w >= HARDEST_MIN_WRONG)
+    .sort((a, b) => b.s.w - a.s.w || b.s.w / b.s.a - a.s.w / a.s.a)
+    .slice(0, limit)
+    .map((x) => x.q);
+}
