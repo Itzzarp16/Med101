@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { createRedeemCodes, deleteRedeemCode, subscribeToRedeemCodes, SEMESTER_LABELS } from '../lib/subscription';
 import { playTapSound } from '../lib/sounds';
+import { useAdminAudit, auditFor, adminShortName } from '../lib/adminAudit';
 
 // Admin portal tab: generate Med101 Maxx codes. A student types one into the Premium
 // screen ("Have an activation code?") and Maxx turns on for them straight away.
@@ -25,6 +26,7 @@ function fmt(ts) {
 }
 
 export default function AdminRedeemCodesScreen() {
+  const { byKey: auditByKey } = useAdminAudit(); // admin portal only
   const [days, setDays] = useState(90);
   const [semester, setSemester] = useState('');
   const [quantity, setQuantity] = useState(1);
@@ -158,6 +160,10 @@ export default function AdminRedeemCodesScreen() {
                     {c.durationDays} days · {scopeLabel(c.yearSemester)} · made {fmt(c.createdAt)}
                     {c.validUntil ? ` · until ${fmt(c.validUntil)}` : ''}
                     {c.note ? ` · ${c.note}` : ''}
+                    {(() => {
+                      const a = auditFor(auditByKey, c.code, ['redeem-codes-created']);
+                      return a ? <> · by <strong title={a.adminEmail}>{adminShortName(a.adminEmail)}</strong></> : null;
+                    })()}
                   </div>
                   <div style={{ display: 'flex', gap: 8, marginTop: 8 }}>
                     <button type="button" className="btn-ghost" style={{ padding: '6px 12px' }} onClick={() => copy(c.code, c.code)}>{copied === c.code ? 'Copied ✓' : 'Copy'}</button>

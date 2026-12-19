@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { subscribeToPendingPaymentRequests, subscribeToRejectedPaymentRequests, approvePaymentRequest, rejectPaymentRequest, getSubscriptionConfig, saveSubscriptionConfig, subscribeToAllActivationCodes, fmtDate, expiryLabel } from '../lib/subscription';
 import { playTapSound } from '../lib/sounds';
+import { useAdminAudit, auditFor, adminShortName } from '../lib/adminAudit';
 import LiquidSwitch from './LiquidSwitch';
 
 const DURATION_PRESETS = [
@@ -23,6 +24,7 @@ const YEAR_SEMESTER_OPTIONS = [
 ];
 
 export default function AdminPaymentsScreen({ onBack, hideBack = false }) {
+  const { byKey: auditByKey } = useAdminAudit(); // admin portal only
   const [requests, setRequests] = useState(null);
   const [loading, setLoading] = useState(true);
   const [rejected, setRejected] = useState(null);
@@ -478,6 +480,10 @@ export default function AdminPaymentsScreen({ onBack, hideBack = false }) {
                     <span>UTR: <strong style={{ fontFamily: 'var(--font-mono)' }}>{req.utr}</strong></span>
                     <span>Phone: <strong>{req.phone || '-'}</strong></span>
                     <span>Rejected on: <strong>{fmtDate(req.reviewedAt)}</strong></span>
+                    {(() => {
+                      const a = auditFor(auditByKey, req.utr, ['payment-rejected']);
+                      return a ? <span>Rejected by: <strong title={a.adminEmail}>{adminShortName(a.adminEmail)}</strong></span> : null;
+                    })()}
                     {req.timingAckAt && <span>Agreed to no-guarantee notice: <strong>{fmtDate(req.timingAckAt)}</strong></span>}
                     {req.timingAckText && <span style={{ fontSize: 11.5, color: 'var(--text3)' }}>“{req.timingAckText}”</span>}
                   </div>

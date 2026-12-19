@@ -168,7 +168,7 @@ export default function AdminUserDetailScreen({ onBack, initialUid , hideBack = 
     }
     setMaxxBusy(true);
     try {
-      const { code } = await grantPremiumDirectly(result.uid, days, maxxSemester);
+      const { code } = await grantPremiumDirectly(result.uid, days, maxxSemester, { name: result.displayName || result.username, email: result.email });
       setMaxxGrantedCode({ code, days, semester: maxxSemester });
     } catch (e) {
       setMaxxError(e.message || String(e));

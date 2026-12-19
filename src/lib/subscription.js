@@ -4,6 +4,7 @@ import {
   orderBy, limit, Timestamp,
 } from 'firebase/firestore';
 import { auth, db } from './firebase';
+import { logAdminAction } from './adminAudit';
 import { makeInvoiceNo } from './invoiceNumber';
 
 // ── Config (admin-editable UPI ID / price / instructions) ──────────
@@ -292,12 +293,14 @@ export function subscribeToRejectedPaymentRequests(callback) {
 // immediately, no refresh needed. This does NOT touch the original
 // paymentRequests doc (the payment record itself stays, for
 // bookkeeping) - only the activation is undone.
-export async function revokeActivationCode(code, reason) {
+export async function revokeActivationCode(code, reason, who = null) {
   const ref = doc(db, 'activationCodes', code);
   const snap = await getDoc(ref);
   const utr = snap.exists() ? snap.data().utr : null;
+  const targetUid = snap.exists() ? snap.data().uid : null;
 
   await deleteDoc(ref);
+  logAdminAction('code-revoked', { code, utr, targetUid, targetName: who?.name, targetEmail: who?.email, reason });
 
   // Without this, the student's Premium screen keeps showing the
   // original request as "Approved" with a Copy/Activate Now button for
@@ -474,15 +477,30 @@ export async function approvePaymentRequest(
     reviewedAt: serverTimestamp(),
   });
 
+  const who = await paymentWho(utr);
+  logAdminAction('payment-approved', { utr, code, targetUid: uid, targetName: who.name, targetEmail: who.email, durationDays, yearSemester, method: autoActivate ? 'auto' : 'code' });
+
   return { code, autoActivate };
 }
 
+// Student name/email for the audit log, taken from the payment request itself.
+async function paymentWho(utr) {
+  try {
+    const d = (await getDoc(doc(db, 'paymentRequests', utr))).data() || {};
+    return { name: d.displayName || '', email: d.email || '' };
+  } catch {
+    return { name: '', email: '' };
+  }
+}
+
 export async function rejectPaymentRequest(utr, reason) {
+  const who = await paymentWho(utr);
   await updateDoc(doc(db, 'paymentRequests', utr), {
     status: 'rejected',
     rejectionReason: reason || '',
     reviewedAt: serverTimestamp(),
   });
+  logAdminAction('payment-rejected', { utr, targetName: who.name, targetEmail: who.email, reason });
 }
 
 export async function redeemActivationCode(uid, rawCode) {
@@ -632,7 +650,7 @@ export function premiumCoversSemester(status, semester) {
 // yearSemester (optional, e.g. 'y2s1'): scope the grant to that one
 // semester, exactly like a paid per-semester code. Omitted/null keeps
 // the original behavior - unrestricted, covers every semester.
-export async function grantPremiumDirectly(uid, durationDays, yearSemester = null) {
+export async function grantPremiumDirectly(uid, durationDays, yearSemester = null, who = null) {
   let code;
 
   for (let attempt = 0; attempt < 3; attempt++) {
@@ -667,6 +685,8 @@ export async function grantPremiumDirectly(uid, durationDays, yearSemester = nul
     invoiceNo: makeInvoiceNo(`ADM${Date.now()}`, new Date()),
     ...(yearSemester ? { yearSemester } : {}),
   });
+
+  logAdminAction('maxx-granted', { code, targetUid: uid, targetName: who?.name, targetEmail: who?.email, durationDays, yearSemester });
 
   return { code };
 }
@@ -786,6 +806,7 @@ export async function createRedeemCodes({ quantity = 1, durationDays, yearSemest
     });
     created.push(code);
   }
+  logAdminAction('redeem-codes-created', { codes: created, quantity: created.length, durationDays: days, yearSemester, maxUses: uses, note: String(note || '').trim().slice(0, 120) });
   return created;
 }
 
@@ -800,6 +821,7 @@ export function subscribeToRedeemCodes(callback) {
 // Students who already redeemed keep their access; this only stops further use.
 export async function deleteRedeemCode(code) {
   await deleteDoc(doc(db, 'redeemCodes', code));
+  logAdminAction('redeem-code-deleted', { code });
 }
 
 // Student side: redeem an admin-generated code. Resolves with { durationDays, yearSemester }.

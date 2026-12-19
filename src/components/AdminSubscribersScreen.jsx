@@ -11,6 +11,7 @@ const GRANT_PRESETS = [
   { days: 365, label: '1 year' },
 ];
 import { playTapSound } from '../lib/sounds';
+import { useAdminAudit, auditFor, AUDIT_LABELS, adminShortName } from '../lib/adminAudit';
 import './AdminTheme.css';
 
 // Split out of AdminPaymentsScreen's "Issued Codes" list into its own
@@ -19,6 +20,7 @@ import './AdminTheme.css';
 // subscribed right now, separate from the payment-review workflow.
 export default function AdminSubscribersScreen({ onBack, hideBack = false }) {
   const [codes, setCodes] = useState(null);
+  const { byKey: auditByKey } = useAdminAudit(); // admin portal only
   const [loading, setLoading] = useState(true);
   const [revokingCode, setRevokingCode] = useState(null); // code with the reason box open
   const [revokeReason, setRevokeReason] = useState('');
@@ -54,7 +56,8 @@ export default function AdminSubscribersScreen({ onBack, hideBack = false }) {
     setRevokeError(null);
     setBusyCode(code);
     try {
-      await revokeActivationCode(code, revokeReason);
+      const row = (codes || []).find((x) => x.code === code);
+      await revokeActivationCode(code, revokeReason, { name: row?.studentName, email: row?.studentEmail });
       setRevokingCode(null);
       setRevokeReason('');
       // no manual reload needed - the live subscription above picks up
@@ -86,7 +89,7 @@ export default function AdminSubscribersScreen({ onBack, hideBack = false }) {
     setGrantBusy(true);
     setGrantMsg(null);
     try {
-      await grantPremiumDirectly(c.uid, days, grantSem);
+      await grantPremiumDirectly(c.uid, days, grantSem, { name: c.studentName, email: c.studentEmail });
       setGrantMsg({ ok: true, text: `Granted ${SEMESTER_LABELS[grantSem]} to ${c.studentName} for ${days} days.` });
       setGrantingCode(null);
     } catch (e) {
@@ -176,6 +179,12 @@ export default function AdminSubscribersScreen({ onBack, hideBack = false }) {
                 {c.invoiceNo && <div><dt>Invoice</dt><dd className="mono">{c.invoiceNo}</dd></div>}
                 <div><dt>Semester</dt><dd>{SEMESTER_LABELS[c.yearSemester] || 'All semesters'}</dd></div>
                 <div><dt>Code</dt><dd className="mono">{c.code}</dd></div>
+                {(() => {
+                  const a = auditFor(auditByKey, c.code, ['payment-approved', 'maxx-granted']);
+                  return a ? (
+                    <div><dt>{AUDIT_LABELS[a.action].verb}</dt><dd title={a.adminEmail}>{adminShortName(a.adminEmail)}</dd></div>
+                  ) : null;
+                })()}
                 <div><dt>Duration</dt><dd>{c.durationDays} days</dd></div>
                 <div><dt>Issued</dt><dd>{fmtDate(c.createdAt)}</dd></div>
                 <div><dt>Activated</dt><dd>{fmtDate(c.usedAt)}</dd></div>

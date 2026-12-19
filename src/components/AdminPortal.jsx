@@ -23,6 +23,7 @@ import AdminPdfLibraryScreen from './AdminPdfLibraryScreen';
 import AdminSecurityScreen from './AdminSecurityScreen';
 import AdminSignInPageScreen from './AdminSignInPageScreen';
 import AdminRedeemCodesScreen from './AdminRedeemCodesScreen';
+import AdminActivityScreen from './AdminActivityScreen';
 import AdminBackupScreen from './AdminBackupScreen';
 import AdminMaintenanceScreen from './AdminMaintenanceScreen';
 import { enrolledTotpFactors } from '../lib/mfa';
@@ -44,6 +45,7 @@ const NAV_GROUPS = [
     { id: 'payments', icon: '💳', label: 'Payments', desc: 'Payments and the free-access switch' },
     { id: 'subscribers', icon: '✅', label: 'Subscribers', desc: 'Who has premium access' },
     { id: 'redeem-codes', icon: '🎟️', label: 'Maxx Codes', desc: 'Make codes that turn on Maxx' },
+    { id: 'activity', icon: '📜', label: 'Admin Activity', desc: 'Which admin approved, granted or made codes' },
     { id: 'invoices', icon: '🧾', label: 'Invoices', desc: 'Find any invoice by its number' },
     { id: 'backup', icon: '💾', label: 'Backups', desc: 'Keep a safe copy of your data' },
   ] },
@@ -102,6 +104,7 @@ function AdminScreenFor({ tab, semesters, semesterMainSubjects, home }) {
     case 'security': return <AdminSecurityScreen />;
     case 'signin-page': return <AdminSignInPageScreen />;
     case 'redeem-codes': return <AdminRedeemCodesScreen />;
+    case 'activity': return <AdminActivityScreen />;
     default: return null;
   }
 }

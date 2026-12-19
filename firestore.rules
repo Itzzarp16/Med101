@@ -241,6 +241,19 @@ service cloud.firestore {
       allow read, write: if isAdmin();
     }
 
+    // ── adminAudit/{id} ─────────────────────────────────────────
+    // Which admin approved/rejected a payment, granted or revoked Maxx, or
+    // generated/deleted Maxx codes. Admin-only (students never see it), and
+    // write-once: an entry must carry the writer's own uid + email, and can
+    // never be edited or deleted afterwards.
+    match /adminAudit/{id} {
+      allow read: if isAdmin();
+      allow create: if isAdmin()
+                    && request.resource.data.adminUid == request.auth.uid
+                    && request.resource.data.adminEmail == request.auth.token.email;
+      allow update, delete: if false;
+    }
+
     // ── rooms/{code} ────────────────────────────────────────────
     // Challenge Rooms: any signed-in student can create a room (the
     // host's uid must match their own auth uid), and any signed-in
