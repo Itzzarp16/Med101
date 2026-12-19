@@ -902,7 +902,7 @@ export default function QuizScreen({ guest = false, onSignIn, mainSubject, topic
                   setSharing(false);
                 }}
               >
-                {sharing ? 'Making your card…' : '📤 Share Score Card'}
+                {sharing ? 'Making your card…' : '📣 Share Score Card'}
               </button>
               {shareNote && <div className="results-hero-sub" style={{ textAlign: 'center', marginBottom: 8 }}>{shareNote}</div>}
               <div className="results-action-row">

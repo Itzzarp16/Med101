@@ -286,7 +286,7 @@ function QuizResultDetail({ entry, onBack, onRetry, userName }) {
           setSharing(false);
         }}
       >
-        {sharing ? 'Making your card…' : '📤 Share Score Card'}
+        {sharing ? 'Making your card…' : '📣 Share Score Card'}
       </button>
       {shareNote && <div className="hd-opt-note" style={{ textAlign: 'center' }}>{shareNote}</div>}
 
@@ -544,7 +544,7 @@ export default function HistoryScreen({ onRetry, onBack }) {
                             aria-label="Share score card"
                             onClick={() => { playTapSound(); shareEntryCard(entry, user?.displayName || '').catch(() => {}); }}
                           >
-                            📤
+                            📣
                           </button>
                         </div>
 
