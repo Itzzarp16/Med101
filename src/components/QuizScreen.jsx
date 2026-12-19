@@ -4,6 +4,7 @@ import { useAuth } from '../lib/AuthContext';
 import { addQuizHistoryEntry, updateTopicStats } from '../lib/quizHistory';
 import { updateStreakOnActivity } from '../lib/streak';
 import { markQuestionsSeen, recordQuestionResults } from '../lib/seenQuestions';
+import { trackQuizFinish } from '../lib/featureTracking';
 import { submitLeaderboardResult } from '../lib/leaderboard';
 import { submitRoomResult } from '../lib/rooms';
 import { recordWrongQuestion, toggleFlaggedQuestion } from '../lib/reviewQueue';
@@ -643,6 +644,7 @@ export default function QuizScreen({ guest = false, onSignIn, mainSubject, topic
     updateStreakOnActivity(user.uid, answeredCount);
     markQuestionsSeen(user.uid, mainSubject, quizQuestions);
     recordQuestionResults(user.uid, mainSubject, quizQuestions, answers);
+    trackQuizFinish({ subject: mainSubject, answered: answeredCount });
     clearQuizProgress();
     if (!roomCode) deleteCloudSnapshot(user.uid);
   }, [finished, user, mainSubject, topic, semesterId, total, answeredCount, correctCount, pct, roomCode]);

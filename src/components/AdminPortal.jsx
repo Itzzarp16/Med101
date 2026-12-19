@@ -92,7 +92,7 @@ function AdminScreenFor({ tab, semesters, semesterMainSubjects, home }) {
     case 'answer-keys': return <AdminAnswerKeysScreen semesters={semesters} semesterMainSubjects={semesterMainSubjects} />;
     case 'pdf-library': return <AdminPdfLibraryScreen />;
     case 'users': return <AdminUserDetailScreen onBack={noop} initialUid={null} hideBack />;
-    case 'insights': return <AdminInsightsScreen onBack={noop} hideBack />;
+    case 'insights': return <AdminInsightsScreen onBack={noop} hideBack semesterMainSubjects={semesterMainSubjects} />;
     case 'analytics': return <AdminAnalyticsScreen onBack={noop} hideBack semesterMainSubjects={semesterMainSubjects} />;
     case 'payments': return <AdminPaymentsScreen onBack={noop} hideBack />;
     case 'subscribers': return <AdminSubscribersScreen onBack={noop} hideBack />;

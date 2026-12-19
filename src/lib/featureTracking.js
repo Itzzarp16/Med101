@@ -13,7 +13,13 @@ import { todayStr } from './streak';
 // failed write never affects the student.
 const SHARDS = 5;
 const FLUSH_MS = 45000;
-const ALLOWED = /^[a-z0-9-]{1,40}$/;
+const ALLOWED = /^[a-z0-9-]{1,60}$/;
+const GROUPS = ['views', 'users', 'modes', 'modeUsers', 'opts', 'subjQuizzes', 'subjAnswered', 'subjUsers'];
+
+// Subject names become short stable keys (the admin screen maps them back).
+export function subjectSlug(name) {
+  return String(name || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 56);
+}
 
 let uid = null;
 let enabled = false;
@@ -22,7 +28,7 @@ let hooked = false;
 let pending = fresh(todayStr());
 
 function fresh(date) {
-  return { date, active: 0, views: {}, users: {}, modes: {}, modeUsers: {}, opts: {} };
+  return { date, active: 0, views: {}, users: {}, modes: {}, modeUsers: {}, opts: {}, subjQuizzes: {}, subjAnswered: {}, subjUsers: {} };
 }
 
 function seenKey(date) { return `med101-ft-${date}`; }
@@ -109,16 +115,28 @@ export function trackQuizStart({ mode, unseenOnly, autoAdvance, timer: timerOn }
   schedule();
 }
 
+// Called when a quiz is finished: which subject, how many questions were answered.
+export function trackQuizFinish({ subject, answered } = {}) {
+  if (!enabled || !answered) return;
+  const slug = subjectSlug(subject);
+  if (!slug || !ALLOWED.test(slug)) return;
+  touch();
+  bump('subjQuizzes', slug);
+  bump('subjAnswered', slug, answered);
+  if (firstToday(`s:${slug}`)) bump('subjUsers', slug);
+  schedule();
+}
+
 export async function flush() {
   if (timer) { clearTimeout(timer); timer = null; }
   const p = pending;
-  const empty = !p.active && !['views', 'users', 'modes', 'modeUsers', 'opts'].some((g) => Object.keys(p[g]).length);
+  const empty = !p.active && !GROUPS.some((g) => Object.keys(p[g]).length);
   if (!enabled || empty) return;
   pending = fresh(p.date);
 
   const payload = { date: p.date };
   if (p.active) payload.active = increment(p.active);
-  for (const g of ['views', 'users', 'modes', 'modeUsers', 'opts']) {
+  for (const g of GROUPS) {
     const keys = Object.keys(p[g]);
     if (!keys.length) continue;
     payload[g] = {};
@@ -131,7 +149,7 @@ export async function flush() {
     // Put the counts back once so a brief offline blip doesn't lose them.
     if (pending.date === p.date) {
       pending.active += p.active;
-      for (const g of ['views', 'users', 'modes', 'modeUsers', 'opts']) {
+      for (const g of GROUPS) {
         for (const [k, v] of Object.entries(p[g])) bump(g, k, v);
       }
     }
