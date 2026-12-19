@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { collection, getDocs, query, where } from 'firebase/firestore';
 import { db } from '../lib/firebase';
-import { todayStr } from '../lib/streak';
+import { todayStr, dateDaysAgo } from '../lib/streak';
 import { subjectSlug } from '../lib/featureTracking';
 import { playTapSound } from '../lib/sounds';
 import './AdminAnalytics.css';
@@ -50,11 +50,8 @@ const RANGES = [
   { id: '30', label: 'Last 30 days', days: 30 },
 ];
 
-function dateMinus(n) {
-  const d = new Date();
-  d.setUTCDate(d.getUTCDate() - n);
-  return d.toISOString().slice(0, 10);
-}
+// Days roll over at midnight UTC+6 (see streak.js).
+const dateMinus = dateDaysAgo;
 
 function addTo(target, group) {
   if (!group) return;
@@ -378,7 +375,7 @@ export default function AdminInsightsScreen({ onBack, hideBack = false, semester
             {multiDay
               ? '“Student-days” counts a student once for each day they used a feature, so 3 students over 2 days can show up to 6.'
               : 'A student is counted once per feature per day (per device). “Opens” counts every time the screen was opened.'}
-            {' '}Admin accounts are never counted.
+            {' '}Days run midnight to midnight, UTC+6. Admin accounts are never counted.
           </p>
         </>
       )}
