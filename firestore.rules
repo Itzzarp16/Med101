@@ -167,6 +167,17 @@ service cloud.firestore {
                             && docId.matches('[0-9]{4}-[0-9]{2}-[0-9]{2}_[0-4]');
     }
 
+    // ── questionStats/{subjectSlug}_{shard} ─────────────────────
+    // Anonymous batch-wide per-question answered/wrong counters that power
+    // the "Tricky / Commonly Missed" badge. Any signed-in student may read
+    // them and add to a shard document (one batched write per quiz finish).
+    match /questionStats/{docId} {
+      allow read: if request.auth != null;
+      allow create, update: if request.auth != null
+                            && docId.matches('[a-z0-9-]{1,56}_[0-3]')
+                            && request.resource.data.keys().hasOnly(['q']);
+    }
+
     match /leaderboard/{uid} {
       allow read: if request.auth != null;
       allow write: if request.auth != null && request.auth.uid == uid;

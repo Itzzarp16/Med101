@@ -5,6 +5,7 @@ import { addQuizHistoryEntry, updateTopicStats } from '../lib/quizHistory';
 import { updateStreakOnActivity } from '../lib/streak';
 import { markQuestionsSeen, recordQuestionResults } from '../lib/seenQuestions';
 import { trackQuizFinish } from '../lib/featureTracking';
+import { recordBatchStats, loadBatchStats, trickyInfo } from '../lib/questionStats';
 import { submitLeaderboardResult } from '../lib/leaderboard';
 import { submitRoomResult } from '../lib/rooms';
 import { recordWrongQuestion, toggleFlaggedQuestion } from '../lib/reviewQueue';
@@ -153,6 +154,13 @@ export default function QuizScreen({ guest = false, onSignIn, mainSubject, topic
   const [showReview, setShowReview] = useState(false);
   const [markedIdx, setMarkedIdx] = useState(() => new Set()); // mock: questions marked for review
   const [confirmSubmit, setConfirmSubmit] = useState(false); // mock: "submit exam?" sheet
+  const [batchStats, setBatchStats] = useState(null); // batch-wide miss rates for the Tricky badge
+  useEffect(() => {
+    if (!user) return;
+    let alive = true;
+    loadBatchStats(mainSubject).then((st) => { if (alive) setBatchStats(st); });
+    return () => { alive = false; };
+  }, [mainSubject, user]);
   const [cheer, setCheer] = useState(null); // mascot pop-up after a correct answer
   const cheerTimerRef = useRef(null);
   useEffect(() => () => clearTimeout(cheerTimerRef.current), []);
@@ -644,6 +652,7 @@ export default function QuizScreen({ guest = false, onSignIn, mainSubject, topic
     updateStreakOnActivity(user.uid, answeredCount);
     markQuestionsSeen(user.uid, mainSubject, quizQuestions);
     recordQuestionResults(user.uid, mainSubject, quizQuestions, answers);
+    recordBatchStats(user.uid, mainSubject, quizQuestions, answers);
     trackQuizFinish({ subject: mainSubject, answered: answeredCount });
     clearQuizProgress();
     if (!roomCode) deleteCloudSnapshot(user.uid);
@@ -1129,7 +1138,14 @@ export default function QuizScreen({ guest = false, onSignIn, mainSubject, topic
         {/* Question card */}
         <div className={`q-card q-enter q-enter-${qDirRef.current}`} key={`q-${cur}`}>
           <div className="q-card-top">
-            <span className="q-card-id"><span className="q-num">Q{q.n ?? cur + 1}</span><span className="badge badge-cyan">{q.s}</span></span>
+            <span className="q-card-id"><span className="q-num">Q{q.n ?? cur + 1}</span><span className="badge badge-cyan">{q.s}</span>{(() => {
+              const ti = trickyInfo(batchStats, mainSubject, q);
+              return ti?.tricky ? (
+                <span className="badge badge-tricky" title={`${ti.missPct}% of students got this wrong`}>
+                  🔥 Tricky{!mock && answers[cur] !== -1 ? ` · ${ti.missPct}% missed` : ''}
+                </span>
+              ) : null;
+            })()}</span>
             <span className="q-card-actions">
             <button
               onClick={toggleFlag}

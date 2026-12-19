@@ -309,6 +309,13 @@ h1, h2, .display {
   border: 1px solid rgba(var(--cyan-rgb), 0.25);
 }
 
+.badge-tricky {
+  background: rgba(255, 170, 40, 0.14);
+  color: var(--amber, #ffb02e);
+  border: 1px solid rgba(255, 170, 40, 0.32);
+  text-transform: none;
+}
+
 .stat-card {
   background: rgba(255, 255, 255, 0.11);
   border: 1px solid rgba(255, 255, 255, 0.26);
