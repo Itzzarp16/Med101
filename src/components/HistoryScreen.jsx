@@ -40,7 +40,7 @@ function formatDuration(ms) {
 }
 
 // Same score card as the end-of-quiz screen, rebuilt from a saved attempt.
-async function shareEntryCard(entry, name) {
+async function shareEntryCard(entry, name, username) {
   const total = entry.total || 0;
   const ms = entry.timeMs || 0;
   const sec = Math.floor(ms / 1000);
@@ -55,6 +55,7 @@ async function shareEntryCard(entry, name) {
     letter: gradeFor(entry.pct || 0).letter,
     timeText: ms > 0 ? `${String(Math.floor(sec / 60)).padStart(2, '0')}:${String(sec % 60).padStart(2, '0')}` : '--:--',
     name: name || '',
+    username: username || '',
   });
 }
 
@@ -165,7 +166,7 @@ function ReviewItem({ qq, i, ua }) {
 // Full breakdown for one past attempt, rebuilt from what's saved in the
 // history entry (not live quiz state). Per-question timing isn't stored per
 // attempt, only the total, so the time card shows Total / Avg / Pace.
-function QuizResultDetail({ entry, onBack, onRetry, userName }) {
+function QuizResultDetail({ entry, onBack, onRetry, userName, userHandle }) {
   const [tab, setTab] = useState('all');
   const [sharing, setSharing] = useState(false);
   const [shareNote, setShareNote] = useState('');
@@ -278,7 +279,7 @@ function QuizResultDetail({ entry, onBack, onRetry, userName }) {
           setSharing(true);
           setShareNote('');
           try {
-            const res = await shareEntryCard(entry, userName);
+            const res = await shareEntryCard(entry, userName, userHandle);
             if (res === 'downloaded') setShareNote('Score card saved to your downloads.');
           } catch {
             setShareNote('Could not make the score card. Try again.');
@@ -372,7 +373,7 @@ function ScoreRing({ pct }) {
 }
 
 export default function HistoryScreen({ onRetry, onBack }) {
-  const { user } = useAuth();
+  const { user, profile } = useAuth();
   const [history, setHistory] = useState([]);
   const [loading, setLoading] = useState(true);
   const [expandedIds, setExpandedIds] = useState(() => new Set());
@@ -425,6 +426,7 @@ export default function HistoryScreen({ onRetry, onBack }) {
         onBack={() => { playTapSound(); setDetailEntry(null); }}
         onRetry={handleRetry}
         userName={user?.displayName || ''}
+        userHandle={profile?.username || ''}
       />
     );
   }
@@ -542,7 +544,7 @@ export default function HistoryScreen({ onRetry, onBack }) {
                           <button
                             className="btn-ghost hist-act"
                             aria-label="Share score card"
-                            onClick={() => { playTapSound(); shareEntryCard(entry, user?.displayName || '').catch(() => {}); }}
+                            onClick={() => { playTapSound(); shareEntryCard(entry, user?.displayName || '', profile?.username || '').catch(() => {}); }}
                           >
                             🔗
                           </button>

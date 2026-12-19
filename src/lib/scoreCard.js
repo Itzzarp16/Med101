@@ -42,7 +42,7 @@ function spacedText(ctx, text, cx, y, spacing) {
   ctx.textAlign = 'center';
 }
 
-export async function drawScoreCard({ subject, topic, label, correct, total, answered, pct, letter, timeText, name }) {
+export async function drawScoreCard({ subject, topic, label, correct, total, answered, pct, letter, timeText, name, username }) {
   try {
     await Promise.all([
       document.fonts.load('800 80px Syne'),
@@ -154,16 +154,27 @@ export async function drawScoreCard({ subject, topic, label, correct, total, ans
   });
 
   // Footer
-  if (name) {
-    ctx.fillStyle = 'rgba(232,238,248,0.85)';
-    ctx.font = '600 34px "Space Grotesk", sans-serif';
-    ctx.fillText(fitText(ctx, name, W - 160), W / 2, 1220);
+  // Who to challenge: the @username when the student has one, else their name.
+  const who = username ? `@${username}` : name;
+  if (who) {
+    ctx.fillStyle = username ? '#a9c8f0' : 'rgba(232,238,248,0.85)';
+    ctx.font = '700 40px "Space Grotesk", sans-serif';
+    ctx.fillText(fitText(ctx, who, W - 160), W / 2, 1214);
   }
   ctx.fillStyle = 'rgba(200,215,235,0.6)';
-  ctx.font = '600 30px "Space Grotesk", sans-serif';
-  ctx.fillText('Think you can beat this? · med101.space', W / 2, 1290);
+  ctx.font = '600 28px "Space Grotesk", sans-serif';
+  ctx.fillText(username ? 'Add me on med101.space and challenge me!' : 'Think you can beat this? · med101.space', W / 2, 1272);
 
   return new Promise((resolve) => canvas.toBlob((b) => resolve(b), 'image/png'));
+}
+
+// Caption sent with the picture. With a username it carries a link that opens
+// Med101 on the Friends screen with that name already filled in, so anyone can
+// add the student (and then challenge them) in one tap.
+export function shareCaption({ pct, subject, username }) {
+  const base = `I scored ${pct}% on ${subject} on Med101`;
+  if (!username) return base;
+  return `${base}. Think you can beat me? Add @${username} and challenge me: https://med101.space/?friend=${encodeURIComponent(username)}`;
 }
 
 // Opens the phone's share sheet with the picture when the browser can share
@@ -174,7 +185,7 @@ export async function shareScoreCard(data) {
   const file = new File([blob], 'med101-score.png', { type: 'image/png' });
   if (navigator.canShare?.({ files: [file] })) {
     try {
-      await navigator.share({ files: [file], text: `I scored ${data.pct}% on ${data.subject} on Med101` });
+      await navigator.share({ files: [file], text: shareCaption(data) });
       return 'shared';
     } catch (e) {
       if (e?.name === 'AbortError') return 'cancelled';

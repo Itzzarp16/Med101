@@ -58,6 +58,18 @@ export default function FriendsScreen({ onBack, onChallenge, onLeaderboard, onPr
   const [requests, setRequests] = useState([]); // incoming friend requests awaiting my answer
   const [answering, setAnswering] = useState(null); // request id being accepted/declined
 
+  // Arrived from a shared score card (/?friend=name): pre-fill the username box.
+  useEffect(() => {
+    try {
+      const pre = sessionStorage.getItem('med101_prefill_friend');
+      if (pre) {
+        sessionStorage.removeItem('med101_prefill_friend');
+        if (pre.toLowerCase() !== myUsername.toLowerCase()) setUsername(pre);
+      }
+    } catch { /* private mode */ }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
   useEffect(() => {
     const unsub = subscribeToFriends(user.uid, setFriends);
     return unsub;

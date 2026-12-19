@@ -894,6 +894,7 @@ export default function QuizScreen({ guest = false, onSignIn, mainSubject, topic
                       letter: grade.letter,
                       timeText: formatElapsed(timeTakenMs),
                       name: guest ? '' : (user?.displayName || ''),
+                      username: guest ? '' : (profile?.username || ''),
                     });
                     if (res === 'downloaded') setShareNote('Score card saved to your downloads.');
                   } catch {

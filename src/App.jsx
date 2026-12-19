@@ -436,6 +436,16 @@ export default function App() {
     ];
     const params = new URLSearchParams(window.location.search);
     const target = params.get('open');
+    // A shared score card links to /?friend=<username>: open Friends with that
+    // name pre-filled (the student still confirms before a request is sent).
+    const friendParam = params.get('friend');
+    if (friendParam) {
+      params.delete('friend');
+      try { sessionStorage.setItem('med101_prefill_friend', friendParam); } catch { /* private mode */ }
+      const qs0 = params.toString();
+      window.history.replaceState(window.history.state, '', window.location.pathname + (qs0 ? `?${qs0}` : '') + window.location.hash);
+      goTo('friends');
+    }
     if (target) {
       params.delete('open');
       const qs = params.toString();
