@@ -24,11 +24,25 @@ function roundRect(ctx, x, y, w, h, r) {
   ctx.closePath();
 }
 
+// Centred text with manual letter-spacing (ctx.letterSpacing isn't in every browser).
+function spacedText(ctx, text, cx, y, spacing) {
+  const widths = [...text].map((ch) => ctx.measureText(ch).width);
+  const total = widths.reduce((a, b) => a + b, 0) + spacing * (widths.length - 1);
+  let x = cx - total / 2;
+  ctx.textAlign = 'left';
+  [...text].forEach((ch, i) => {
+    ctx.fillText(ch, x, y);
+    x += widths[i] + spacing;
+  });
+  ctx.textAlign = 'center';
+}
+
 export async function drawScoreCard({ subject, topic, label, correct, total, answered, pct, letter, timeText, name }) {
   try {
     await Promise.all([
       document.fonts.load('800 80px Syne'),
       document.fonts.load('700 40px "Space Grotesk"'),
+      document.fonts.load('600 40px Inter'),
     ]);
   } catch { /* fall back to system fonts */ }
 
@@ -59,10 +73,16 @@ export async function drawScoreCard({ subject, topic, label, correct, total, ans
   logo.addColorStop(1, '#6f93bd');
   ctx.fillStyle = logo;
   ctx.font = '800 92px Syne, "Space Grotesk", sans-serif';
-  ctx.fillText('Med101', W / 2, 150);
-  ctx.fillStyle = 'rgba(200,215,235,0.6)';
-  ctx.font = '600 28px "Space Grotesk", sans-serif';
-  ctx.fillText('Learn. Practice. Improve.', W / 2, 198);
+  // Same soft blue glow and tight tracking as the app's top-bar wordmark.
+  ctx.shadowColor = 'rgba(106,168,255,0.3)';
+  ctx.shadowBlur = 40;
+  spacedText(ctx, 'Med101', W / 2, 150, -0.01 * 92);
+  ctx.shadowBlur = 0;
+  // Tagline exactly like the top bar: uppercase, 8:19 of the wordmark size,
+  // 0.06em tracking, the app's muted blue (--text3).
+  ctx.fillStyle = '#8aaed0';
+  ctx.font = '600 39px Inter, "Space Grotesk", sans-serif';
+  spacedText(ctx, 'LEARN. PRACTICE. IMPROVE.', W / 2, 200, 0.06 * 39);
 
   // Subject + mode
   ctx.fillStyle = '#e8eef8';
