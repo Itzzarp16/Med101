@@ -30,7 +30,7 @@
       "desc": "Content coming soon",
       "accent": "var(--violet)"
     },
-    "Topographical Anatomy and Operative Surgery": {
+    "Operative Surgery and Topographical Anatomy": {
       "emoji": "🦴",
       "desc": "Content coming soon",
       "accent": "#f59e0b"
@@ -459,6 +459,71 @@
       "desc": "",
       "accent": "var(--cyan)",
       "addedAt": "2026-12-15T14:32:27Z"
+    },
+    "Upper Limb": {
+      "emoji": "💪",
+      "desc": "",
+      "accent": "#f59e0b"
+    },
+    "General Operative Surgery": {
+      "emoji": "🔪",
+      "desc": "",
+      "accent": "#f59e0b"
+    },
+    "Head & Face": {
+      "emoji": "🧠",
+      "desc": "",
+      "accent": "#f59e0b"
+    },
+    "Neck": {
+      "emoji": "🧣",
+      "desc": "",
+      "accent": "#f59e0b"
+    },
+    "Chest & Mammary Gland": {
+      "emoji": "🫁",
+      "desc": "",
+      "accent": "#f59e0b"
+    },
+    "Abdominal Wall & Hernias": {
+      "emoji": "🧱",
+      "desc": "",
+      "accent": "#f59e0b"
+    },
+    "Peritoneal Spaces & Stomach": {
+      "emoji": "🍽️",
+      "desc": "",
+      "accent": "#f59e0b"
+    },
+    "Intestines & Mesenteric Sinuses": {
+      "emoji": "🌀",
+      "desc": "",
+      "accent": "#f59e0b"
+    },
+    "Liver, Biliary Tract, Pancreas & Spleen": {
+      "emoji": "🫀",
+      "desc": "",
+      "accent": "#f59e0b"
+    },
+    "Retroperitoneum, Kidney & Ureter": {
+      "emoji": "💧",
+      "desc": "",
+      "accent": "#f59e0b"
+    },
+    "Small Pelvis & Rectum": {
+      "emoji": "🦴",
+      "desc": "",
+      "accent": "#f59e0b"
+    },
+    "Spinal Cord & Nerve Plexuses": {
+      "emoji": "🧬",
+      "desc": "",
+      "accent": "#f59e0b"
+    },
+    "Mixed Revision": {
+      "emoji": "📚",
+      "desc": "",
+      "accent": "#f59e0b"
     }
   },
   "subjectGroup": {
@@ -541,7 +606,20 @@
     "Physiology: Aviation, Space & Diving": "Physiology (new 1000 questions)",
     "Physiology: Digestion": "Physiology (new 1000 questions)",
     "Physiology: Metabolism & Thermoregulation": "Physiology (new 1000 questions)",
-    "Physiology: Excretion": "Physiology (new 1000 questions)"
+    "Physiology: Excretion": "Physiology (new 1000 questions)",
+    "Upper Limb": "Operative Surgery and Topographical Anatomy",
+    "General Operative Surgery": "Operative Surgery and Topographical Anatomy",
+    "Head & Face": "Operative Surgery and Topographical Anatomy",
+    "Neck": "Operative Surgery and Topographical Anatomy",
+    "Chest & Mammary Gland": "Operative Surgery and Topographical Anatomy",
+    "Abdominal Wall & Hernias": "Operative Surgery and Topographical Anatomy",
+    "Peritoneal Spaces & Stomach": "Operative Surgery and Topographical Anatomy",
+    "Intestines & Mesenteric Sinuses": "Operative Surgery and Topographical Anatomy",
+    "Liver, Biliary Tract, Pancreas & Spleen": "Operative Surgery and Topographical Anatomy",
+    "Retroperitoneum, Kidney & Ureter": "Operative Surgery and Topographical Anatomy",
+    "Small Pelvis & Rectum": "Operative Surgery and Topographical Anatomy",
+    "Spinal Cord & Nerve Plexuses": "Operative Surgery and Topographical Anatomy",
+    "Mixed Revision": "Operative Surgery and Topographical Anatomy"
   },
   "questions": [
     {
@@ -41689,6 +41767,4078 @@
       ],
       "c": 1,
       "n": 1000
+    },
+    {
+      "s": "Upper Limb",
+      "q": "State anterior wall of the axilla.",
+      "o": [
+        "great and small pectoral muscles",
+        "subscapularis, teres major and latissimus dorsi",
+        "serratus anterior muscle",
+        "humerus, coracobrachialis and short head of the biceps"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Upper Limb",
+      "q": "State posterior wall of the axilla.",
+      "o": [
+        "great and small pectoral muscles",
+        "subscapularis, teres major and latissimus dorsi",
+        "serratus anterior muscle",
+        "humerus, coracobrachialis and short head of the biceps"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Upper Limb",
+      "q": "Name interrelation of axillary vein and axillary artery in clavipectoral triangle of the axilla.",
+      "o": [
+        "vein lies higher and laterally",
+        "vein lies higher and",
+        "vein lies lower and medially",
+        "vein lies lower and laterally"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Upper Limb",
+      "q": "Name interrelation of brachial plexus and axillary artery in clavipectoral triangle of the axilla.",
+      "o": [
+        "plexus lies higher and laterally",
+        "plexus lies higher and",
+        "plexus lies lower and medially",
+        "plexus lies lower and laterally"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Upper Limb",
+      "q": "Name the branches of posterior fascicle of brachial plexus.",
+      "o": [
+        "median nerve",
+        "radial nerve",
+        "musculocutaneous nerve",
+        "ulnar nerve",
+        "medial cutaneous nerve of arm"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Upper Limb",
+      "q": "State the contents of triangular foramen.",
+      "o": [
+        "axillary artery",
+        "axillary nerve",
+        "circumflex scapular artery",
+        "anterior circumflex humeral vessels",
+        "posterior circumflex humeral vessels"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Upper Limb",
+      "q": "What are the elements of neurovascular fascicle of the anterior surface of the arm?",
+      "o": [
+        "axillary artery, nerve and vein",
+        "profunda brachii artery, vein and radial nerve",
+        "radial recurrent artery, vein and radial nerve",
+        "ulnar artery, vein and nerve",
+        "brachial artery, vein and median nerve"
+      ],
+      "c": 4
+    },
+    {
+      "s": "Upper Limb",
+      "q": "What are the elements of neurovascular fascicle of the arm posterior surface?",
+      "o": [
+        "axillary artery, nerve and vein",
+        "profunda brachii artery, vein and radial nerve",
+        "radial recurrent artery, vein and radial nerve",
+        "ulnar artery, vein and nerve",
+        "brachial artery, vein and median nerve"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Upper Limb",
+      "q": "What is the relation between median nerve and brachial artery in the upper third of the arm?",
+      "o": [
+        "nerve is located laterally to the artery",
+        "nerve is located medially to the artery",
+        "nerve is located in front of the artery",
+        "nerve is located behind the artery"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Upper Limb",
+      "q": "What is the relation between median nerve and brachial artery in the lower third of the arm?",
+      "o": [
+        "nerve is located laterally to the artery",
+        "nerve is located medially to the artery",
+        "nerve is located in front of the artery",
+        "nerve is located behind the artery"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Upper Limb",
+      "q": "Between what muscles is musculocutaneos nerve on the arm located?",
+      "o": [
+        "biceps and triceps muscles",
+        "triceps and coracobrachialis muscles",
+        "coracobrachialis and brachialis muscles",
+        "biceps and brachialis muscles"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Upper Limb",
+      "q": "Into' what branches is radial nerve in cubital fossa divided?",
+      "o": [
+        "anterior and posterior",
+        "medial and lateral",
+        "superficial and deep",
+        "superior and inferior"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Upper Limb",
+      "q": "How many muscular compartments are formed by deep fascia on the forearm?",
+      "o": [
+        "one",
+        "two",
+        "three",
+        "four",
+        "five"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Upper Limb",
+      "q": "How many layers of muscles are located on anterior surface of the forearm?",
+      "o": [
+        "one",
+        "two",
+        "three",
+        "four",
+        "five"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Upper Limb",
+      "q": "Between what layers of muscles is Pirogov-Paron fat space situated?",
+      "o": [
+        "first and second",
+        "second and third",
+        "third and fourth",
+        "fourth and fifth"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Upper Limb",
+      "q": "State neurovascular fascicles of posterior compartment of the forearm.",
+      "o": [
+        "ulnar artery, vein and nerve",
+        "median artery, vein and nerve",
+        "radial artery, vein and superficial branch of the radial nerve",
+        "posterior interosseus artery, vein and deep branch of the radial nerve",
+        "anterior interosseus artery, vein and nerve"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Upper Limb",
+      "q": "How many layers of muscles are located on anterior surface of the forearm?",
+      "o": [
+        "one",
+        "two",
+        "three",
+        "four",
+        "five"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Upper Limb",
+      "q": "What structures pass through radial carpal canal?",
+      "o": [
+        "median nerve",
+        "ulnar vessels and nerve",
+        "tendons of flexor digitorum superficialis and profundus",
+        "radial vessels and nerve:",
+        "tendon of flexor carpi radialis"
+      ],
+      "c": 4
+    },
+    {
+      "s": "Upper Limb",
+      "q": "What structures pass through ulnar carpal canal?",
+      "o": [
+        "median nerve",
+        "ulnar vessels and nerve",
+        "tendons of flexor digitorum superficialis and profundus",
+        "radial vessels and nerve:",
+        "tendon of flexor pollicis longus"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Upper Limb",
+      "q": "How many fascial compartments are located on the palmar surface of the",
+      "o": [
+        "one",
+        "two",
+        "three",
+        "four",
+        "five"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Upper Limb",
+      "q": "How many osteofascial compartments are formed on the back of the wrist?",
+      "o": [
+        "one",
+        "two",
+        "three",
+        "five",
+        "six"
+      ],
+      "c": 4
+    },
+    {
+      "s": "Upper Limb",
+      "q": "By what muscles is the deep layer of the arm anterior surface presented?",
+      "o": [
+        "biceps muscle",
+        "triceps muscle",
+        "coracobrachialis",
+        "brachialis"
+      ],
+      "c": 3
+    },
+    {
+      "s": "General Operative Surgery",
+      "q": "What time in summer is allowed to hold tourniquet?",
+      "o": [
+        "not more than 2 hours",
+        "not more than 1 hour",
+        "not more than 3 hour",
+        "not more than 5 hour",
+        "not more than 4 hour"
+      ],
+      "c": 0
+    },
+    {
+      "s": "General Operative Surgery",
+      "q": "What time in winter is allowed to hold tourniquet?",
+      "o": [
+        "not more than 2 hours",
+        "not more than 1 hour",
+        "not more than 3 hour",
+        "not more than 5 hour",
+        "not more than 4 hour"
+      ],
+      "c": 1
+    },
+    {
+      "s": "General Operative Surgery",
+      "q": "Name the typical site of compressing of the brachial artery.",
+      "o": [
+        "to the 1st rib",
+        "to the biceps",
+        "to the medial side of the humeral bone",
+        "to the lateral side of the humeral bone",
+        "to the clavicle"
+      ],
+      "c": 2
+    },
+    {
+      "s": "General Operative Surgery",
+      "q": "Name the typical site of compressing of the subclavian artery.",
+      "o": [
+        "to the 1st rib",
+        "to the biceps",
+        "to the medial side of the humeral bone",
+        "to the lateral side of the humeral bone",
+        "to the clavicle"
+      ],
+      "c": 0
+    },
+    {
+      "s": "General Operative Surgery",
+      "q": "How many ligatures are applied on proximal end of the artery for the vessel ligation in wounds?",
+      "o": [
+        "one",
+        "two",
+        "three",
+        "four",
+        "five"
+      ],
+      "c": 1
+    },
+    {
+      "s": "General Operative Surgery",
+      "q": "Where is the best level of ligation of the axillary artery located?",
+      "o": [
+        "distally to superior thoracic artery",
+        "proximally up to superior thoracic artery",
+        "distally to subscapular artery",
+        "proximally up to subscapular artery",
+        "distally to the deep brachial artery"
+      ],
+      "c": 3
+    },
+    {
+      "s": "General Operative Surgery",
+      "q": "Who was the first surgeon applying vessel’s suture?",
+      "o": [
+        "Morozova",
+        "Sapozhnikov",
+        "Solovyov",
+        "Schmieden",
+        "Carrel"
+      ],
+      "c": 4
+    },
+    {
+      "s": "General Operative Surgery",
+      "q": "Name the operation for removal of varix dilatatated great saphenous vein on the hip by means of special director.",
+      "o": [
+        "by Madelung",
+        "by Troyanov-Trendelenburg",
+        "by Babckock",
+        "by Kockett",
+        "by Narate"
+      ],
+      "c": 2
+    },
+    {
+      "s": "General Operative Surgery",
+      "q": "Name the operation for subfascial ligation of communicants in case of varix dilatation of veins of the lower limbs.",
+      "o": [
+        "by Madelung",
+        "by Troyanov-Trendelenburg",
+        "by Babckock",
+        "by Kockett",
+        "by Linthon"
+      ],
+      "c": 4
+    },
+    {
+      "s": "General Operative Surgery",
+      "q": "After what type of regeneration will not be the function of nerve restored?",
+      "o": [
+        "true",
+        "heterotopic",
+        "hypertrophic",
+        "heterogeneous"
+      ],
+      "c": 1
+    },
+    {
+      "s": "General Operative Surgery",
+      "q": "What diastasis should remain between the ends of a nerve while suturing?",
+      "o": [
+        "1 cm",
+        "1 mm",
+        "5 cm",
+        "5 mm",
+        "should not be diastasis"
+      ],
+      "c": 4
+    },
+    {
+      "s": "General Operative Surgery",
+      "q": "Name the operation directed on the opening of joint cavity.",
+      "o": [
+        "arthrotomy",
+        "arthrolysis",
+        "arthrorisis",
+        "arthrodesis",
+        "arthroplasty"
+      ],
+      "c": 0
+    },
+    {
+      "s": "General Operative Surgery",
+      "q": "Name the operation directed to mobilize an immobile joint.",
+      "o": [
+        "arthrotomy",
+        "arthrolysis",
+        "arthrorisis",
+        "arthrodesis",
+        "arthroplasty"
+      ],
+      "c": 1
+    },
+    {
+      "s": "General Operative Surgery",
+      "q": "Name the operation directed to restriction of the amplitude of movement or mobility in the joint.",
+      "o": [
+        "arthrotomy",
+        "arthrolysis",
+        "arthrorisis",
+        "arthrodesis",
+        "arthroplasty"
+      ],
+      "c": 2
+    },
+    {
+      "s": "General Operative Surgery",
+      "q": "What is the level of amputation?",
+      "o": [
+        "site of bone section",
+        "site of soft tissue section",
+        "site of muscle section",
+        "site of nerves and vessels section"
+      ],
+      "c": 0
+    },
+    {
+      "s": "General Operative Surgery",
+      "q": "How many ligatures are applied on large arteries at amputations?",
+      "o": [
+        "one",
+        "two",
+        "three",
+        "four",
+        "five"
+      ],
+      "c": 1
+    },
+    {
+      "s": "General Operative Surgery",
+      "q": "At what distance above the level of amputation should the nerve be cut?",
+      "o": [
+        "0-1 cm",
+        "0-1 mm",
+        "2-3 cm",
+        "4-5 cm",
+        "4-5 mm"
+      ],
+      "c": 2
+    },
+    {
+      "s": "General Operative Surgery",
+      "q": "What types of osteotomy by purpose are distinguished?",
+      "o": [
+        "correcting",
+        "closed",
+        "open",
+        "oblique"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Head & Face",
+      "q": "How does the boundary between the brain and facial parts of the head pass?",
+      "o": [
+        "through mental protuberance, lower jaw, external acoustic meatus, mastoid process, the upper nuchal line, external occipital tuber",
+        "through nose bridge, upper edge of eyepit, zygomatic arch, external acoustic meatus",
+        "through angle of mouth, zygomatic arch, external acoustic meatus",
+        "through nose bridge, wing of nose, upper edge of eye-pit, zygomatic arch, external acoustic meatus"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Head & Face",
+      "q": "Where does the lateral border of the frontoparietooccipital region pass?",
+      "o": [
+        "along the inferior temporal line",
+        "along the upper nuchal line",
+        "along the lower nuchal line",
+        "along the superior temporal line"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Head & Face",
+      "q": "Enumerate the layers of the frontoparietooccipital region in succession.",
+      "o": [
+        "skin, subcutaneous fat, periosteum, subperiosteal fat, galea aponeurotica, bone",
+        "skin, subcutaneous fat, galea aponeurotica, periosteum, subperiosteal fat, bone",
+        "skin, subcutaneous fat, galea aponeurotica, subaponeurotic fat, periosteum, subperiosteal fat, bone",
+        "skin, subcutaneous fat, galea aponeurotica, subperiosteal fat, periosteum, subaponeurotic fat, bone"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Head & Face",
+      "q": "What tissues are included in the scalp structure?",
+      "o": [
+        "skin and subcutaneous fat",
+        "skin, subcutaneous fat and epicranial aponeurosis (galea aponeurotica)",
+        "all soft tissues and periosteum",
+        "all soft tissues of the frontoparietooccipital region and fragments of bones of the skull fornix"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Head & Face",
+      "q": "What is the characteristic feature of hematoma of subcutaneous fat in the frontoparietooccipital region?",
+      "o": [
+        "it has the form of a bump",
+        "it is distributed within the limits of one bone",
+        "it has diffuse character and freely moves in limits of the frontoparietooccipital region",
+        "it is freely distributed into subcutaneous fat of the temporal region and region of the face"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Head & Face",
+      "q": "What is the characteristic feature of subperiosteal hematoma in the frontoparietooccipital region?",
+      "o": [
+        "it has the form of a bump",
+        "it is distributed within the limits of one bone",
+        "it has diffuse character and freely moves in limits of the frontoparietooccipital region",
+        "it is freely distributed into subcutaneous fat of the temporal region and region of the face"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Head & Face",
+      "q": "What is the characteristic feature of subaponeurotic hematoma in the frontoparietooccipital region?",
+      "o": [
+        "it has the form of a bump",
+        "it is distributed within the limits of one bone",
+        "it has diffuse character and freely moves in limits of the frontoparietooccipital region",
+        "it is freely distributed into subcutaneous fat of the temporal region and region of the face"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Head & Face",
+      "q": "The bone of the skull fornix consists of:",
+      "o": [
+        "one layer",
+        "two layers",
+        "three layers",
+        "four layer"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Head & Face",
+      "q": "How can you explain massive hemorrhage in the lesion of the vessels of the frontoparietooccipital region?",
+      "o": [
+        "fixation of vessels to fascial intersections",
+        "radial direction of vessels",
+        "big lumen of vessels",
+        "none of these features"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Head & Face",
+      "q": "What structures does the diploe contain?",
+      "o": [
+        "arteries",
+        "veins",
+        "lymph vessels",
+        "arteries and veins"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Head & Face",
+      "q": "What is connected by diploic veins?",
+      "o": [
+        "venous sinuses and brain veins",
+        "superficial and brain veins",
+        "superficial veins and venous sinuses"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Head & Face",
+      "q": "Enumerate the layers of the temporal regions in succession.",
+      "o": [
+        "skin, subcutaneous fat, galea aponeurotica, subaponeurotic fat, periosteum, subperiosteal fat, bone",
+        "skin, subcutaneous fat, superficial fascia, galea aponeurotica, subaponeurotic fat, temporal muscle, periosteum, subperiosteal fat, bone",
+        "skin, subcutaneous fat, superficial fascia, temporal fascia, interaponeurotic fat, subaponeurotic fat, temporal muscle, osteomuscular space, periosteum, bone"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Head & Face",
+      "q": "How many fat spaces in the the temporal region do you know?",
+      "o": [
+        "one",
+        "two",
+        "three",
+        "four"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Head & Face",
+      "q": "Where is the interaponeurotic fat space of the temporal region located?",
+      "o": [
+        "between the superficial and deep sheets of the temporal fascia",
+        "between the superficial and temporal fascia",
+        "between the temporal fascia and temporal muscle",
+        "between the temporal muscle and periosteum"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Head & Face",
+      "q": "Where is the subaponeurotic fat space of the temporal region located?",
+      "o": [
+        "between the superficial and deep sheets of the temporal fascia",
+        "between the superficial and temporal fascia",
+        "between the temporal fascia and temporal muscle",
+        "between the temporal muscle and periosteum"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Head & Face",
+      "q": "What vessel passes in subcutaneous tissue of the temporal region?",
+      "o": [
+        "superficial temporal artery",
+        "medial temporal artery",
+        "deep temporal artery",
+        "occipital artery"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Head & Face",
+      "q": "How is the anterior vertical line of Kronlein scheme drawn?",
+      "o": [
+        "through the upper edge of the eye-pit",
+        "through the lower edge of the eye-pit, zygomatic arch, upper edge of external acoustic meatus",
+        "through the middle of zygomatic arch",
+        "through the middle of the head of mandible",
+        "through the posterior edge of the base of mastoid process"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Head & Face",
+      "q": "How is the inferior horizontal line of Kronlein scheme drawn?",
+      "o": [
+        "through the upper edge of the eye-pit",
+        "through the lower edge of the eye-pit, zygomatic arch, upper edge of external acoustic meatus",
+        "through the middle of zygomatic arch",
+        "through the middle of the head of mandible",
+        "through the posterior edge of the base of mastoid process"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Head & Face",
+      "q": "Where is the trunk of the middle meningeal artery determined on the scheme of Kronlein?",
+      "o": [
+        "on crossing of anterior vertical and superior horizontal lines",
+        "on crossing of anterior vertical and inferior horizontal lines",
+        "on crossing of posterior vertical and superior horizontal lines",
+        "on crossing of median vertical and superior horizontal lines",
+        "on crossing of median vertical and inferior horizontal lines"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Head & Face",
+      "q": "Where is the anterior branch of the middle meningeal artery determined on the scheme of Kronlein?",
+      "o": [
+        "on crossing of anterior vertical and superior horizontal lines",
+        "on crossing of anterior vertical and inferior horizontal lines",
+        "on crossing of posterior vertical and superior horizontal lines",
+        "on crossing of median vertical and superior horizontal lines",
+        "on crossing of median vertical and inferior horizontal lines"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Head & Face",
+      "q": "Where is the posterior branch of the middle meningeal artery determined on the scheme of Kronlein?",
+      "o": [
+        "on crossing of anterior vertical and superior horizontal lines",
+        "on crossing of anterior vertical and inferior horizontal lines",
+        "on crossing of posterior vertical and superior horizontal lines",
+        "on crossing of median vertical and superior horizontal lines",
+        "on crossing of median vertical and inferior horizontal lines"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Head & Face",
+      "q": "What passes through spinous foramen?",
+      "o": [
+        "facial nerve",
+        "mandibular nerve",
+        "internal jugular vein",
+        "maxillar nerve",
+        "middle meningeal artery"
+      ],
+      "c": 4
+    },
+    {
+      "s": "Head & Face",
+      "q": "What does the foramen rotundum transmit?",
+      "o": [
+        "facial nerve",
+        "mandibular nerve",
+        "internal jugular vein",
+        "maxillar nerve",
+        "middle meningeal artery"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Head & Face",
+      "q": "What does the foramen ovale transmit?",
+      "o": [
+        "facial nerve",
+        "mandibular nerve",
+        "internal jugular vein",
+        "maxillar nerve",
+        "middle meningeal artery"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Head & Face",
+      "q": "What does subarachnoid space contain?",
+      "o": [
+        "venous blood",
+        "arterial blood",
+        "lymph",
+        "liquor"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Head & Face",
+      "q": "What does venous sinuses contain?",
+      "o": [
+        "venous blood",
+        "arterial blood",
+        "lymph",
+        "liquor"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Head & Face",
+      "q": "Where is the middle meningeal artery located?",
+      "o": [
+        "in epidural space",
+        "in subdural space",
+        "in epiarachnoid space",
+        "in subaponeurotic space"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Head & Face",
+      "q": "How does the border between head and neck pass?",
+      "o": [
+        "through mental protuberance, lower jaw, external acoustic meatus, mastoid process, the upper nuchal line, external occipital tuber",
+        "through nose bridge, upper edge of eye-pit, zygomatic arch, external acoustic meatus",
+        "through angle of mouth, zygomatic arch, external acoustic meatus",
+        "through nose bridge, wing of nose, upper edge of eye-pit, zygomatic arch, external acoustic meatus"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Head & Face",
+      "q": "Where are the superficial mimic muscles of the face located?",
+      "o": [
+        "in skin",
+        "in subcutaneous fat",
+        "under superficial fascia",
+        "under deep fascia"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Head & Face",
+      "q": "The mimic muscles attached to:",
+      "o": [
+        "the skin",
+        "the superficial fascia",
+        "the deep fascia"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Head & Face",
+      "q": "By what nerve are all the mimic muscles of the face supplied?",
+      "o": [
+        "vagus nerve",
+        "facial nerve",
+        "trigeminal nerve",
+        "greater occipital nerve",
+        "great auricular nerve"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Head & Face",
+      "q": "By what means is the capsule of the parotid gland formed?",
+      "o": [
+        "superficial fascia",
+        "buccopharyngeal fascia",
+        "parotidomasseteric fascia",
+        "second fascia of the neck"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Head & Face",
+      "q": "Where is projection of excretory duct of the paritid gland located?",
+      "o": [
+        "on the middle of a body of the bottom jaw",
+        "from the base of ear hircus up to a corner of the mouth",
+        "from external acoustic meatus up to middle of distance between a wing of nose and corner of the mouth",
+        "from the base of ear hircus up to a wing of nose",
+        "from a corner of the jaw to a corner of the mouth"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Head & Face",
+      "q": "Into what vein does blood from facial department of the face outflow?",
+      "o": [
+        "external jugular vein",
+        "internal jugular vein",
+        "anterior jugular vein",
+        "inferior cava vein"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Head & Face",
+      "q": "The retropharyngeal space is located between:",
+      "o": [
+        "the pharynx and prevertebral fascia",
+        "the larynx and prevertebral fascia",
+        "the pharynx and endocervical fascia",
+        "the larynx and endocervical fascia"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Head & Face",
+      "q": "In what direction is it necessary to make a section of soft tissues at initial surgical d-bridement of wounds of the fronto-parieto-occipital region?",
+      "o": [
+        "in the longitudinal",
+        "in the cross",
+        "in the radial concerning the top point of the head",
+        "the wound is dissected crosswisely",
+        "choice of a direction has no importance"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Head & Face",
+      "q": "What form is it necessary to give to a wound at initial surgical d- bridement of the soft tissues of the fronto-parieto-occipital region?",
+      "o": [
+        "round",
+        "fusiform",
+        "Z-shaped",
+        "horseshoe",
+        "the form has no importance"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Head & Face",
+      "q": "What actions should be taken at the initial surgical d-bridement of the frontoparietooccipital region, if the wound large bony fragment is connected to bones of the skull fornix by periosteum?",
+      "o": [
+        "such fragment should be removed",
+        "such fragment should be saved",
+        "fragment is saved at penetrating wound of the head",
+        "fragment is saved at not penetrating wound of the head",
+        "tactics depends on experience of the surgeon"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Head & Face",
+      "q": "What ways are used for arrest of bleeding from diploic veins of the frontoparietooccipital region?",
+      "o": [
+        "digital pressing of soft tissues to the bone",
+        "putting on hemostatic forceps",
+        "use of pins",
+        "rubbing-in wax paste"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Head & Face",
+      "q": "What wounds of the head are called penetrating?",
+      "o": [
+        "connected with the damage of bones of the skull fornix",
+        "connected with the damage of the brain substance",
+        "connected with the damage of dura mater",
+        "connected with the damage of pia mater",
+        "are determined by gaping of a wound"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Head & Face",
+      "q": "What bones layers of the skull fornix are more inclined to the damage in skull traumas?",
+      "o": [
+        "all layers",
+        "external plate",
+        "internal plate",
+        "diploe",
+        "the rule is absent"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Head & Face",
+      "q": "How trepanation with preserving of the fragment of the bone is called?",
+      "o": [
+        "osteoplastic",
+        "decompressive",
+        "laminectomy",
+        "single-stage",
+        "double-stag"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Head & Face",
+      "q": "In what direction should sections be done at purulent parotiditis?",
+      "o": [
+        "in any direction through the point of greatest fluctuation",
+        "radialy from ear hircus taking into account the course of branches of the facial nerve",
+        "vertically, 1 cm anteriorly from the ear hircus",
+        "arcuate incision"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Head & Face",
+      "q": "Where is the point of digital pressing of the facial artery located?",
+      "o": [
+        "1 cm lower than the ear hircus",
+        "0,5-1 cm inferiorly to the middle of the lower edge of the eye-pit",
+        "behind the corner of the lower jaw",
+        "on the middle of the body of the lower jaw at superior edge of masseter muscle",
+        "1 cm lower than the middle of zygomatic arch"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Head & Face",
+      "q": "What is anthrotomy?",
+      "o": [
+        "opening of the joint",
+        "resection of the joint",
+        "puncture of the joint",
+        "trepanation of the mastoid process"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Head & Face",
+      "q": "Where is the trepanation of the mastoid process made?",
+      "o": [
+        "in temporal region",
+        "in the base of the mastoid process",
+        "in the apex of the mastoid process",
+        "in the middle of the mastoid process",
+        "in the projection of the triangle Shipo"
+      ],
+      "c": 4
+    },
+    {
+      "s": "Head & Face",
+      "q": "In what way skin, subcutaneous fat and glands capsule are dissected performing operation at purulent parotiditis?",
+      "o": [
+        "by the scalpel",
+        "by forceps",
+        "by the finger",
+        "by the medical saw"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Head & Face",
+      "q": "How does the boundary between the neck and head pass?",
+      "o": [
+        "through the edge and angle of the lower jaw, mastoid process, the upper nuchal line, external occipital tuber",
+        "through the jugular incisure, upper edge of the clavicle, acromion, spinous process of С7 vertebra",
+        "through the nose bridge, upper edge of eye-pit, zygomatic arch, external acoustic meatus",
+        "through the angle of mouth, zygomatic arch, external acoustic meatus"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Head & Face",
+      "q": "How does the boundary between the neck and chest pass?",
+      "o": [
+        "through the edge and angle of the lower jaw, mastoid process, the upper nuchal line, external occipital tuber",
+        "through the jugular incisure, upper edge of the clavicle, acromion, spinous process of С7 vertebra",
+        "through the nose bridge, upper edge of eye-pit, zygomatic arch, external acoustic meatus",
+        "through the angle of mouth, zygomatic arch, external acoustic meatus"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Neck",
+      "q": "How many fasciae are there on the neck according to Shevkunenko?",
+      "o": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "c": 4
+    },
+    {
+      "s": "Neck",
+      "q": "What does the superficial fascia contain anteriorly?",
+      "o": [
+        "arcus venosus juguli",
+        "sternocleidomastoid muscle",
+        "trapezius muscle",
+        "platysma muscle",
+        "sternohyoid muscle"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Neck",
+      "q": "Where is the projection of the cervical plexus located?",
+      "o": [
+        "in the middle of the clavicle",
+        "Between the middle and lower 1/3 of the posterior edge of the sternocleidomastoid muscle",
+        "in the middle of the posterior edge of the sternocleidomastoid muscle",
+        "by the upper edge of the thyroid cartilage 1 cm outside",
+        "from the point in the middle of distance between the angle of lower jaw and mastoid process to sternoclavicular joint"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Neck",
+      "q": "Where is the projection of the brachial plexus located?",
+      "o": [
+        "in the middle of the clavicle",
+        "Between the middle and lower 1/3 of the posterior edge of the sternocleidomastoid muscle",
+        "in the middle of the posterior edge of the sternocleidomastoid muscle",
+        "by the upper edge of the thyroid cartilage 1 cm outside",
+        "from the point in the middle of distance between the angle of lower jaw and mastoid process to sternoclavicular joint"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Neck",
+      "q": "Where is the projection of the carotid sinus located?",
+      "o": [
+        "in the middle of the clavicle",
+        "Between the middle and lower 1/3 of the posterior edge of the sternocleidomastoid muscle",
+        "in the middle of the posterior edge of the sternocleidomastoid muscle",
+        "by the upper edge of the thyroid cartilage 1 cm outside",
+        "from the point in the middle of distance between the angle of lower jaw and mastoid process to sternoclavicular joint"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Neck",
+      "q": "Where is the projection of the basic neurovascular fascicle located?",
+      "o": [
+        "in the middle of the clavicle",
+        "Between the middle and lower 1/3 of the posterior edge of the sternocleidomastoid muscle",
+        "in the middle of the posterior edge of the sternocleidomastoid muscle",
+        "by the upper edge of the thyroid cartilage 1 cm outside",
+        "from the point in the middle of distance between the angle of lower jaw and mastoid process to sternoclavicular joint"
+      ],
+      "c": 4
+    },
+    {
+      "s": "Neck",
+      "q": "The previsceral fat space is communicated with:",
+      "o": [
+        "anterior mediastinum",
+        "posterior mediastinum",
+        "scapular region",
+        "axillary region"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Neck",
+      "q": "The retrovisceral space is communicated with:",
+      "o": [
+        "anterior mediastinum",
+        "posterior mediastinum",
+        "scapular region",
+        "axillary region"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Neck",
+      "q": "What does pretracheal fat space contain?",
+      "o": [
+        "jugular venous arch",
+        "superficial neck veins",
+        "vessels of the thyroid gland",
+        "anterior jugular vein",
+        "sympathetic trunk"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Neck",
+      "q": "What does the submental triangle contain?",
+      "o": [
+        "submandibular gland",
+        "parotid gland",
+        "lingual artery",
+        "lymph nodes"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Neck",
+      "q": "Where is the larynx located (skeletotopy)?",
+      "o": [
+        "from the lower edge of C6 to the upper edge of Th5 vertebra",
+        "from skull base to the lower edge of C6 vertebra",
+        "from C4 to the lower edge of C6 vertebra",
+        "from the lower edge of C6 to Th11 vertebra"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Neck",
+      "q": "What is the skeletotopy of the esophagus?",
+      "o": [
+        "from the lower edge of C6 to the upper edge of Th5 vertebra",
+        "from skull base to the lower edge of C6 vertebra",
+        "from C4 to the lower edge of C6 vertebra",
+        "from the lower edge of C6 to Th11 vertebra"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Neck",
+      "q": "What is the skeletotopy of the pharynx?",
+      "o": [
+        "from the lower edge of C6 to the upper edge of Th5 vertebra",
+        "from skull base to the lower edge of C6 vertebra",
+        "from C4 to the lower edge of C6 vertebra",
+        "from the lower edge of C6 to Th11 vertebra"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Neck",
+      "q": "State the skeletotopy of the trachea.",
+      "o": [
+        "from the lower edge of C6 to the upper edge of Th5 vertebra",
+        "from skull base to the lower edge of C6 vertebra",
+        "from C4 to the lower edge of C6 vertebra",
+        "from the lower edge of C6 to Th11 vertebra"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Neck",
+      "q": "By what is the trachea supplied in the neck?",
+      "o": [
+        "superior thyroid arteries",
+        "inferior thyroid arteries",
+        "ascending pharyngeal arteries",
+        "facial artery"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Neck",
+      "q": "Name the position of the patient in vagosympathetic blockade of the cervical plexus?",
+      "o": [
+        "lateral recumbent position",
+        "prone position with head rotation into opposite side from place of injection",
+        "supine position with head rotation into opposite side from place of injection",
+        "sitting position with head rotation into side of injection"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Neck",
+      "q": "In what place is the needle inserted in vagosympathetic blockade of the cervical plexus?",
+      "o": [
+        "on crossing of anterior edge of sternocleidomastoid muscle with external jugular vein",
+        "on crossing of anterior edge of sternocleidomastoid muscle with internal jugular vein",
+        "on crossing of posterior edge of sternocleidomastoid muscle with external jugular vein",
+        "on crossing of posterior edge of sternocleidomastoid muscle with internal jugular vein"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Neck",
+      "q": "What is the upper tracheostomy?",
+      "o": [
+        "section of trachea over the thyroid cartilage",
+        "section of trachea over the isthmus of thyroid gland",
+        "section of trachea over the cricoid cartilage",
+        "section of trachea over the hyoid bone"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Neck",
+      "q": "What vessels are ligated in upper tracheostomy?",
+      "o": [
+        "median vein of the neck",
+        "brachiocephalic trunk",
+        "arcus venosus juguli",
+        "impar venous plexus of thyroid gland",
+        "ima thyroid artery"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Neck",
+      "q": "Name the approach for ligation of carotid arteries.",
+      "o": [
+        "along the posterior edge of sternoclaidomastoid muscle",
+        "on midline of the neck",
+        "2 cm up to jugular incisure of sternum",
+        "along the anterior edge of sternoclaidomastoid muscle"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Neck",
+      "q": "Where the place of ligation of external carotid artery located?",
+      "o": [
+        "proximally from the origin of superior thyroid artery",
+        "distally from the origin of superior thyroid artery",
+        "1-1.5 cm. indent from carotid bifurcation",
+        "nearby carotid bifurcation"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Neck",
+      "q": "What triangles are located in the lateral triangle of the neck?",
+      "o": [
+        "omotrapezoid",
+        "submandible",
+        "submental",
+        "carotid",
+        "omotracheal"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Chest & Mammary Gland",
+      "q": "By what fascia is capsule of mammary gland formed?",
+      "o": [
+        "endothoracic fascia",
+        "clavipectoral fascia",
+        "axillary fascia",
+        "pectoral fascia",
+        "superficial fascia"
+      ],
+      "c": 4
+    },
+    {
+      "s": "Chest & Mammary Gland",
+      "q": "The main way of lymphatic drainage passes from mammary gland into:",
+      "o": [
+        "axillary lymph nodes",
+        "lymph nodes along the internal thoracic artery and nodes of the anterior mediastinum",
+        "supraclavicular lymph nodes",
+        "infraclavicular lymph nodes",
+        "lymph nodes of abdominal cavity"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Chest & Mammary Gland",
+      "q": "Name the syntopy of structures of intercostal neurovascular fascicle (top- down)?",
+      "o": [
+        "artery, vein, nerve",
+        "vein, artery, nerve",
+        "nerve, vein, artery",
+        "vein, nerve, artery",
+        "artery; nerve; vein"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Chest & Mammary Gland",
+      "q": "Enumerate the parts of the lungs root in horizontal plane or from forward backward in succession.",
+      "o": [
+        "vein, artery, bronchus",
+        "artery, bronchus, vein",
+        "bronchus, artery, vein",
+        "vein, bronchus, artery"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Chest & Mammary Gland",
+      "q": "Enumerate the parts of the right lung root in vertical plane in succession.",
+      "o": [
+        "vein, artery, bronchus",
+        "artery, bronchus, vein",
+        "bronchus, artery, vein",
+        "vein, bronchus, artery"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Chest & Mammary Gland",
+      "q": "How many segments does the right lung include?",
+      "o": [
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Chest & Mammary Gland",
+      "q": "What incision is used for treatment of intramammary breast abscesses?",
+      "o": [
+        "arched incision along the underbreast fold",
+        "radial incision",
+        "paraareolar incision",
+        "transverse incision"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Chest & Mammary Gland",
+      "q": "What incision is used for treatment of retromammary breast abscesses?",
+      "o": [
+        "arched incision along the underbreast fold",
+        "radial incision",
+        "paraareolar incision",
+        "transverse incision"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Chest & Mammary Gland",
+      "q": "State the place of pleural puncture for removing of fluid.",
+      "o": [
+        "in V-VI intercostal spaces between scapular and posterior axillary lines",
+        "in II intercostal space along medial clavicular line",
+        "in VII-VIII intercostal spaces between medial clavicular and anterior axillary lines",
+        "in VII-VIII intercostal spaces between scapular and posterior axillary lines"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Chest & Mammary Gland",
+      "q": "State the place of pleural puncture for removing of air.",
+      "o": [
+        "in V-VI intercostal spaces between scapular and posterior axillary lines",
+        "in II intercostal space along medial clavicular line",
+        "in VII-VIII intercostal spaces between medial clavicular and anterior axillary lines",
+        "in VII-VIII intercostal spaces between scapular and posterior axillary lines"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Chest & Mammary Gland",
+      "q": "What does the prophylaxis of pneumothorax in pleural puncture include?",
+      "o": [
+        "puncture with “closed” needle",
+        "puncture with «unclosed» needle",
+        "evacuation of fluid by portions of 10-20 ml and no more than 1 liter at once",
+        "rapid evacuation of fluid"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Chest & Mammary Gland",
+      "q": "Enumerate in succession the parts of the root processing (ligation of structures) at pulmonectomy in case of tuberculosis.",
+      "o": [
+        "vein, artery, bronchus",
+        "artery, bronchus, vein",
+        "bronchus, artery, vein",
+        "vein, bronchus, artery",
+        "artery, vein, bronchus"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Chest & Mammary Gland",
+      "q": "Enumerate in succession the parts of the root processing (ligation of structures) at pulmonectomy in case of cancer.",
+      "o": [
+        "vein, artery, bronchus",
+        "artery, bronchus, vein",
+        "bronchus, artery, vein",
+        "vein, bronchus, artery",
+        "artery, vein, bronchus"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Chest & Mammary Gland",
+      "q": "What incision is used for treatment of premammary breast abscesses?",
+      "o": [
+        "arched incision along the underbreast fold",
+        "radial incision",
+        "paraareolar incision",
+        "transverse incision"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Chest & Mammary Gland",
+      "q": "What structures are removed in simple mastectomy?",
+      "o": [
+        "mammary gland",
+        "axillary lymph nodes",
+        "parasternal lymph nodes",
+        "sector of mammary gland",
+        "pectoral muscles"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "What is named “Tomson’s fascia” (plate)?",
+      "o": [
+        "superficial layer of superficial fascia",
+        "deep layer of superficial fascia",
+        "proper (deep) fascia",
+        "endoabdominal fascia"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "The linea alba is formed by:",
+      "o": [
+        "interlacing of aponeuroses of three pairs of abdominal muscles",
+        "aponeuroses of external oblique muscles",
+        "aponeuroses of internal oblique muscles",
+        "aponeuroses of transverse muscles"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "The posterior layer of the rectus sheath is formed beneath the umbilicus by:",
+      "o": [
+        "aponeurosis of external oblique muscle",
+        "aponeurosis of internal oblique muscle",
+        "aponeurosis of transverse muscle",
+        "transverse fascia"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "How many folds does parietal peritoneum form on the inferior part of the anterior abdominal wall?",
+      "o": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "Name the folds of the peritoneum between which supravesical fossa is located?",
+      "o": [
+        "between median and medial umbilical folds",
+        "between medial and lateral umbilical folds",
+        "laterally to lateral umbilical fold",
+        "between median and lateral umbilical folds"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "The lateral umbilical fold of peritoneum is formed by:",
+      "o": [
+        "urachus",
+        "inferior epigastric vessels",
+        "umbilical vein",
+        "umbilical arteries"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "The medial umbilical fold of peritoneum is formed by:",
+      "o": [
+        "urachus",
+        "inferior epigastric vessels",
+        "umbilical vein",
+        "umbilical arteries"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "What is located laterally to lateral umbilical folds?",
+      "o": [
+        "supravesical fossa",
+        "femoral fossa",
+        "lateral inguinal fossa",
+        "medial inguinal fossa"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "The inferior wall of the inguinal canal is formed by:",
+      "o": [
+        "external oblique muscle aponeurosis",
+        "transverse fascia",
+        "lower edges of internal oblique and transverse muscles",
+        "inguinal ligament"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "The anterior wall of the inguinal canal is formed by:",
+      "o": [
+        "external oblique muscle aponeurosis",
+        "transverse fascia",
+        "lower edges of internal oblique and transverse muscles",
+        "inguinal ligament"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "The superior wall of the inguinal canal is formed by:",
+      "o": [
+        "external oblique muscle aponeurosis",
+        "transverse fascia",
+        "lower edges of internal oblique and transverse muscles",
+        "inguinal ligament"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "On what does the superficial ring of the inguinal canal project on the internal surface of abdominal wall?",
+      "o": [
+        "supravesical fossa",
+        "femoral fossa",
+        "lateral inguinal fossa",
+        "medial inguinal fossa"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "The superficial ring of the inguinal canal is formed by:",
+      "o": [
+        "by divarication of internal oblique muscle aponeurosis onto lateral and medial limbs",
+        "by divarication of external oblique muscle aponeurosis onto lateral and medial limbs",
+        "by saphenous opening",
+        "by hole in endoabdominal fascia"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "On what does the deep ring of the inguinal canal project on the internal surface of abdominal wall?",
+      "o": [
+        "supravesical fossa",
+        "femoral fossa",
+        "lateral inguinal fossa",
+        "medial inguinal fossa"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "What kind of hernia protrudes through the medial inguinal fossa?",
+      "o": [
+        "direct inguinal hernia",
+        "oblique inguinal hernia",
+        "femoral hernia",
+        "umbilical hernia"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "What kind of hernia protrudes through the lateral inguinal fossa?",
+      "o": [
+        "direct inguinal hernia",
+        "oblique inguinal hernia",
+        "femoral hernia",
+        "umbilical hernia"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "On what does the femoral ring project on the posterior surface of the abdominal wall?",
+      "o": [
+        "supravesical fossa",
+        "femoral fossa",
+        "lateral inguinal fossa",
+        "medial inguinal fossa"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "The superficial ring of the femoral canal is formed by:",
+      "o": [
+        "divarication of internal oblique muscle aponeurosis onto lateral and medial limbs",
+        "divarication of external oblique muscle aponeurosis onto lateral and medial limbs",
+        "saphenous opening",
+        "hole in endoabdominal fascia"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "What is the average length of femoral canal in women?",
+      "o": [
+        "0.5-1 cm",
+        "1-3 cm",
+        "3-5 cm",
+        "5-10 cm"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "What is hernial gates?",
+      "o": [
+        "defect in abdominal wall, through which organs go out from abdominal cavity",
+        "parietal peritoneum",
+        "organ of abdominal cavity",
+        "part of hernial sack"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "Give the definition of sliding hernia.",
+      "o": [
+        "hernia which slides from abdominal cavity into hernial sack",
+        "in such hernias mesoperitoneal organ is a part of hernial sack",
+        "in such hernias intraperitoneal organ is a part of hernial sack",
+        "in such hernias extraperitoneal organ is a part of hernial sack"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "What is an urgent indication for herniotomy?",
+      "o": [
+        "reducible hernia",
+        "irreducible hernia",
+        "strangulated hernia",
+        "congenital hernia"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "What must you do with hernial contents after opening the nernial sac?",
+      "o": [
+        "make resection of hernial contents",
+        "put hernial contents into abdominal cavity",
+        "make excision of hernial sack",
+        "make revision of hernial sack’s contents"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "What wall of the inguinal canal is strengthened in oblique inguinal hernia?",
+      "o": [
+        "anterior",
+        "superior",
+        "posterior",
+        "inferior"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "What anatomical structures are stitched to the inguinal ligament in repair on Girard method by second row of sutures?",
+      "o": [
+        "lower edge of internal oblique muscle",
+        "lower flap of external oblique muscle aponeurosis",
+        "lower edge of transverse muscle",
+        "upper flap of external oblique muscle aponeurosis"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "What anatomical structures are stitched in repair of the inguinal canal according to Girard-Spasokukotsky method by first row of sutures?",
+      "o": [
+        "lower edges of internal oblique and transverse muscles with inguinal ligament",
+        "upper flap of external oblique muscle aponeurosis with inguinal ligament",
+        "lower edges of internal oblique and transverse muscles and upper flap of external oblique muscle aponeurosis with inguinal ligament",
+        "lower flap with upper flap forming double-flap of external oblique muscle aponeurosis"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "What anatomical structures are stitched in repair of the inguinal canal according to Girard-Spasokukotsky method by second row of sutures?",
+      "o": [
+        "lower edges of internal oblique and transverse muscles with inguinal ligament",
+        "upper flap of external oblique muscle aponeurosis with inguinal ligament",
+        "lower edges of internal oblique and transverse muscles and upper flap of external oblique muscle aponeurosis with inguinal ligament",
+        "lower flap with upper flap forming double-flap of external oblique muscle aponeurosis"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "For what is Martinov’s method used?",
+      "o": [
+        "for strengthening of anterior wall of inguinal canal",
+        "for strengthening of superior wall of inguinal canal",
+        "for strengthening of posterior wall of inguinal canal",
+        "for strengthening of inferior wall of inguinal canal"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "What anatomical structures are stitched in repair of the inguinal canal according to Martinov’s method by first row of sutures?",
+      "o": [
+        "lower edges of internal oblique and transverse muscles with inguinal ligament",
+        "upper flap of external oblique muscle aponeurosis with inguinal ligament",
+        "lower edges of internal oblique and transverse muscles and upper flap of external oblique muscle aponeurosis with inguinal ligament",
+        "lower flap with upper flap forming double-flap of external oblique muscle aponeurosis"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "What anatomical structures are stitched in repair of the inguinal canal according to Martinov’s method by second row of sutures?",
+      "o": [
+        "lower edges of internal oblique and transverse muscles with inguinal ligament",
+        "upper flap of external oblique muscle aponeurosis with inguinal ligament",
+        "lower edges of internal oblique and transverse muscles and upper flap of external oblique muscle aponeurosis with inguinal ligament",
+        "lower flap with upper flap forming double-flap of external oblique muscle aponeurosis"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "What wall of the inguinal canal is strengthened in the direct inguinal hernia?",
+      "o": [
+        "anterior",
+        "superior",
+        "posterior",
+        "inferior"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "What anatomical structures are stitched anterior to spermatic cord in repair of the inguinal canal according to Bassini method?",
+      "o": [
+        "lower edges of internal oblique and transverse muscles with inguinal ligament",
+        "upper flap of external oblique muscle aponeurosis with inguinal ligament",
+        "lower edges of internal oblique and transverse muscles and upper flap of external oblique muscle aponeurosis with inguinal ligament",
+        "lower flap with upper flap forming double-flap of external oblique muscle aponeurosis",
+        "lower flap with upper flap of external oblique muscle aponeurosis"
+      ],
+      "c": 4
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "What kind of inguinal hernia does congenital hernia correspond to?",
+      "o": [
+        "direct",
+        "oblique",
+        "may be direct or oblique",
+        "all answers are not correct"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "What wall of the inguinal canal is strengthened in congenital inguinal hernia?",
+      "o": [
+        "anterior",
+        "superior",
+        "posterior",
+        "inferior"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "What anatomical structures are stitched for closure of the femoral canal according to Bassini?",
+      "o": [
+        "lower edges of internal oblique and transverse muscles with pectineal ligament",
+        "lower edges of internal oblique and transverse muscles with inguinal ligament",
+        "inguinal ligament with pectineal ligament through femoral approach",
+        "inguinal ligament with pectineal ligament through inguinal approach"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "What anatomical structures are stitched for closure of the femoral canal according to Rudjy?",
+      "o": [
+        "lower edges of internal oblique and transverse muscles with pectineal ligament",
+        "lower edges of internal oblique and transverse muscles with inguinal ligament",
+        "inguinal ligament with pectineal ligament through femoral approach",
+        "inguinal ligament with pectineal ligament through inguinal approach"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "What anatomical structures are stitched in closure of the deep femoral ring according to Rudjy-Parlovecho method by first row of sutures?",
+      "o": [
+        "lower edges of internal oblique and transverse muscles with pectineal ligament",
+        "lower edges of internal oblique and transverse muscles with inguinal ligament",
+        "inguinal ligament with pectineal ligament through femoral approach",
+        "inguinal ligament with pectineal ligament through inguinal approach"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "What anatomical structures are stitched in closure of the deep femoral ring according to Rudjy-Parlovecho method by second row of sutures?",
+      "o": [
+        "lower edges of internal oblique and transverse muscles with pectineal ligament",
+        "lower edges of internal oblique and transverse muscles with inguinal ligament",
+        "inguinal ligament with pectineal ligament through femoral approach",
+        "inguinal ligament with pectineal ligament through inguinal approach"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "Name kind of sutures which are used in herniotomy according to Lekser in first row of sutures.",
+      "o": [
+        "П-shaped sutures",
+        "Z-shaped sutures",
+        "purse-string suture",
+        "interrupted sutures"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "In which hernia is Mayo’s operation used?",
+      "o": [
+        "inguinal",
+        "femoral",
+        "umbilical",
+        "perineal"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "The strengthening of the abdominal wall on Mayo’s operation is reached by:",
+      "o": [
+        "double-flap formation with inferior and superior flaps of aponeurosis",
+        "double-flap formation with right and left flaps of aponeurosis",
+        "synthetic grafts",
+        "autodermal flaps"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "What kind of suture is used for first row of sutures in repair of abdominal wall according to Mayo’s operation?",
+      "o": [
+        "П-shaped sutures",
+        "Z-shaped sutures",
+        "purse-string suture",
+        "interrupted sutures"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "How is the strengthening of the anterior abdominal wall reached according to Sapeshko?",
+      "o": [
+        "by double-flap formation with inferior and superior flaps of aponeurosis",
+        "by double-flap formation with right and left flaps of aponeurosis",
+        "by synthetic grafts",
+        "by autodermal flaps"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "Name the most important stage of herniotomy in strangulated hernias.",
+      "o": [
+        "opening of hernial sack",
+        "fixing of hernial contents",
+        "revision of hernial contents and estimation its viability",
+        "section of incarcerating ring"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "In what direction is section of incarcerating ring made in direct inguinal hernia?",
+      "o": [
+        "in lateral direction",
+        "in medial direction",
+        "downwards",
+        "upwards"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "In what direction is section of incarcerating ring made in oblique inguinal hernia?",
+      "o": [
+        "downwards",
+        "in medial direction",
+        "laterally and upwards",
+        "laterally and downwards"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Abdominal Wall & Hernias",
+      "q": "In what direction is section of incarcerating ring made in femoral hernia?",
+      "o": [
+        "in lateral direction",
+        "in medial direction",
+        "downwards",
+        "upwards"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "The abdominal cavity is divided into upper and lower compartments (floors) by:",
+      "o": [
+        "small intestine and its mesentery",
+        "transverse colon and transverse mesocolon",
+        "terminal line",
+        "duodenum"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "By what is the right hepatic bursa limited on the left?",
+      "o": [
+        "by coronary ligament",
+        "by hepatoduodenal ligament",
+        "falciform ligament of liver",
+        "triangular ligament of liver"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "By what is the left hepatic bursa limited posteriorly?",
+      "o": [
+        "by coronary ligament",
+        "by diaphragm",
+        "falciform ligament of liver",
+        "triangular ligament of liver"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "Name the anterior wall of the pregastric bursa.",
+      "o": [
+        "transverse mesocolon",
+        "front abdominal wall",
+        "lesser omentum",
+        "posterior wall of stomach",
+        "gastrocolic ligament"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "By what is the epiploic foramen limited anteriorly?",
+      "o": [
+        "caudate process of liver",
+        "hepatorenal ligament",
+        "duodenorenal ligament",
+        "hepatoduodenal ligament"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "By what is the left subphrenic space separated from left lateral canal?",
+      "o": [
+        "gastrophrenic ligament",
+        "gastrolienal ligament",
+        "phrenicocolic ligament",
+        "hepatoduodenal ligament"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "Name the syntopy of structures of the hepatoduodenal ligament from right to left.",
+      "o": [
+        "common bile duct, hepatic artery, portal vein",
+        "common bile duct, portal vein, hepatic artery",
+        "hepatic artery, common bile duct, portal vein",
+        "portal vein, hepatic artery, common bile duct"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "State peritoneal coverage of stomach.",
+      "o": [
+        "mesoperitoneal",
+        "intraperitoneal",
+        "extraperitoneal",
+        "retroperitoneal"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "Name the skeletotopy of the ascending part of the duodenum.",
+      "o": [
+        "L1",
+        "L1 - L3",
+        "L3",
+        "L3 - L2"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "By systems of what arteries is the part of duodenum located in upper floor of abdominal cavity supplied?",
+      "o": [
+        "gastroduodenal artery",
+        "superior mesenteric artery",
+        "inferior mesenteric artery",
+        "splenic artery"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "By systems of what arteries is the part of duodenum located in lower floor of abdominal cavity supplied?",
+      "o": [
+        "gastroduodenal artery",
+        "superior mesenteric artery",
+        "inferior mesenteric artery",
+        "splenic artery"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "By what layer of the hollow organ is the canal of tubular stoma formed?",
+      "o": [
+        "serous",
+        "muscular",
+        "mucous",
+        "submucous"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "By what layer of the hollow organ is the canal of lip-shaped stoma formed?",
+      "o": [
+        "serous",
+        "muscular",
+        "mucous",
+        "submucous"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "What kind of intestinal stomas are characterized by self closure after evacuation of the tube?",
+      "o": [
+        "circular",
+        "longitudinal",
+        "transverse",
+        "lip-shaped",
+        "tubular"
+      ],
+      "c": 4
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "What kind of stomas is formed in case of gastrostomy by Vitsel?",
+      "o": [
+        "circular",
+        "tubular",
+        "longitudinal",
+        "lip-shaped",
+        "transverse"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "What kind of stomas is(are) formed in case of gastrostomy by Cader?",
+      "o": [
+        "circular",
+        "tubular",
+        "longitudinal",
+        "lip-shaped",
+        "transverse"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "What kind of stomas is(are)formed in case of gastrostomy by Toprover?",
+      "o": [
+        "circular",
+        "tubular",
+        "longitudinal",
+        "lip-shaped",
+        "transverse"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "In what direction should perforated ulcer be sutured?",
+      "o": [
+        "line of sutures should be in longitudinal direction to the line of stomach",
+        "sutures should be in longitudinal direction to the line of stomach",
+        "line of sutures should be in cross direction to the line of stomach",
+        "sutures should be in cross direction to the line of stomach"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "Name the groups of indications for making of gastroenteroanastomoses?",
+      "o": [
+        "inoperable tumours of antral part of the stomach",
+        "perforated ulcer of the stomach",
+        "perforated ulcer of the duodenum",
+        "cancer of cardiac part of the stomach"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "What artery can be damaged while performing the posterior behind transverse colon gastroenteroanastomosis?",
+      "o": [
+        "middle colic artery",
+        "splenic artery",
+        "propriate hepatic artery",
+        "superior mesenteric artery"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "Through what structure is the intestinal loop moved while performing the posterior behind transverse colon gastroenteroanastomosis?",
+      "o": [
+        "lesser omentum",
+        "greater omentum",
+        "gastrocolic ligament",
+        "transverse mesocolon"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "Of what size must be intestinal loop while performing the posterior behind transverse colon gastroenteroanastomosis?",
+      "o": [
+        "5-10 cm",
+        "15-20 cm",
+        "25-30 cm",
+        "30-40 cm"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "What should be done for prevention of vicious circle while performing the anterior in front of transverse colon gastroenteroanastomosis?",
+      "o": [
+        "intestinal loop must be sutured isoperistaltic",
+        "pyloroplasty should be done",
+        "intestinal Brown’s anastomosis should be performed",
+        "vagotomy should be done"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "Name the groups of indications for vagotomy.",
+      "o": [
+        "stomach ulcers",
+        "duodenal ulcers",
+        "chemical burn of stomach",
+        "chemical burn of duodenum"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "What is the definition of truncal vagotomy?",
+      "o": [
+        "section of both vagus nerve trunks above the origin of hepatic and celiac branches",
+        "section of both vagus nerve trunks below the origin of hepatic and celiac branches",
+        "section of front and back gastric branches of both vagus, except Latargee nerve",
+        "section of front and back gastric branches of both vagus, with Latargee nerve"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "What is the definition of selective vagotomy?",
+      "o": [
+        "section of both vagus nerve trunks above the origin of hepatic and celiac branches",
+        "section of both vagus nerve trunks below the origin of hepatic and celiac branches",
+        "section of front and back gastric branches of both vagus, except Latargee nerve",
+        "section of front and back gastric branches of both vagus, with Latargee nerve"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "What is the definition of selective proximal vagotomy?",
+      "o": [
+        "section of both vagus nerve trunks above the origin of hepatic and celiac branches",
+        "section of both vagus nerve trunks below the origin of hepatic and celiac branches",
+        "section of front and back gastric branches of both vagus, except Latargee nerve",
+        "section of front and back gastric branches of both vagus, with Latargee nerve"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "Into what compartments is the abdominal cavity divided?",
+      "o": [
+        "upper",
+        "lateral",
+        "anterior",
+        "posterior"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "What kinds of gastroenteroanastomoses are performed more often?",
+      "o": [
+        "anterior in front of transverse colon",
+        "posterior in front of transverse colon",
+        "anterior behind transverse colon",
+        "posterior behind transverse colon"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "What kinds of gastrojejunoanastomoses do you know?",
+      "o": [
+        "by Heineke-Mikulicz",
+        "by Finney",
+        "by Jabuley",
+        "anterior in front of transverse colon"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Intestines & Mesenteric Sinuses",
+      "q": "The lower compartment of the abdominal cavity include:",
+      "o": [
+        "liver",
+        "gall bladder",
+        "spleen",
+        "small and large intestine",
+        "stomach"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Intestines & Mesenteric Sinuses",
+      "q": "The right mesenterial sinus is superiorly limited by:",
+      "o": [
+        "descending colon",
+        "ascending colon",
+        "mesentery",
+        "transverse mesocolon"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Intestines & Mesenteric Sinuses",
+      "q": "The right mesenterial sinus is bounded from the left mesenterial sinus by:",
+      "o": [
+        "descending colon",
+        "ascending colon",
+        "mesentery",
+        "transverse mesocolon"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Intestines & Mesenteric Sinuses",
+      "q": "The left mesenterial sinus is limited on the left by:",
+      "o": [
+        "descending colon",
+        "ascending colon",
+        "mesentery",
+        "transverse mesocolon"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Intestines & Mesenteric Sinuses",
+      "q": "The right lateral canal is laterally limited by:",
+      "o": [
+        "descending colon",
+        "ascending colon",
+        "anterolateral abdominal wall",
+        "transverse mesocolon"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Intestines & Mesenteric Sinuses",
+      "q": "The left lateral canal is medially limited by:",
+      "o": [
+        "ascending colon",
+        "descending colon",
+        "anterolateral abdominal wall",
+        "transverse mesocolon"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Intestines & Mesenteric Sinuses",
+      "q": "Into what does the right lateral canal pass superiorly?",
+      "o": [
+        "small pelvis",
+        "right mesenterial sinus",
+        "omental bursa",
+        "subhepatic bursa"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Intestines & Mesenteric Sinuses",
+      "q": "State peritoneal coverage of jejunum and ileum.",
+      "o": [
+        "mesoperitoneal",
+        "intraperitoneal",
+        "extraperitoneal",
+        "retroperitoneal"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Intestines & Mesenteric Sinuses",
+      "q": "State skeletotopy of root of mesentery.",
+      "o": [
+        "from L2 to right sacroiliac joint",
+        "from L2 to left sacroiliac joint",
+        "from L3 to right sacroiliac joint",
+        "from L3 to left sacroiliac joint"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Intestines & Mesenteric Sinuses",
+      "q": "State innervation of jejunum and ileum.",
+      "o": [
+        "celiac plexus",
+        "inferior mesenteric plexus",
+        "superior mesenteric plexus",
+        "aortal plexus"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Intestines & Mesenteric Sinuses",
+      "q": "Where is the cecum more often located?",
+      "o": [
+        "right iliac fossa",
+        "left iliac fossa",
+        "right hypochondrium",
+        "left hypochondrium"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Intestines & Mesenteric Sinuses",
+      "q": "State normal position of the apex of appendix.",
+      "o": [
+        "lateral descending",
+        "medial descending",
+        "lateral ascending",
+        "medial ascending"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Intestines & Mesenteric Sinuses",
+      "q": "State peritoneal coverage of the ascending and descending colon.",
+      "o": [
+        "mesoperitoneal",
+        "intraperitoneal",
+        "extraperitoneal",
+        "retroperitoneal"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Intestines & Mesenteric Sinuses",
+      "q": "Where is the left colic flexure located?",
+      "o": [
+        "epigastric region",
+        "right hypochondrium",
+        "left hypochondrium",
+        "right lateral region",
+        "left lateral region"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Intestines & Mesenteric Sinuses",
+      "q": "Where is the right colic flexure located?",
+      "o": [
+        "epigastric region",
+        "right hypochondrium",
+        "left hypochondrium",
+        "right lateral region",
+        "left lateral region"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Intestines & Mesenteric Sinuses",
+      "q": "State peritoneal coverage the transverse and sigmoid colon.",
+      "o": [
+        "mesoperitoneal",
+        "intraperitoneal",
+        "extraperitoneal",
+        "retroperitoneal"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Intestines & Mesenteric Sinuses",
+      "q": "At what level does the sigmoid colon begin?",
+      "o": [
+        "from the level of the iliac crest",
+        "from the level of the pubic symphysis",
+        "from the level of the first sacral vertebra",
+        "from the level of the third sacral vertebra"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Intestines & Mesenteric Sinuses",
+      "q": "At what level does the sigmoid colon become continuous with the rectum?",
+      "o": [
+        "from the level of the iliac crest",
+        "from the level of the pubic symphysis",
+        "from the level of the first sacral vertebra",
+        "from the level of the third sacral vertebra"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Intestines & Mesenteric Sinuses",
+      "q": "By what is the blood supply of ileocolic junction provided?",
+      "o": [
+        "iliac artery",
+        "iliocolic artery",
+        "right colic artery",
+        "medial colic artery"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Intestines & Mesenteric Sinuses",
+      "q": "What kind of suture is better for closure of the intestinal stab-wounds?",
+      "o": [
+        "purse-string suture",
+        "double-layer suture",
+        "three- layer suture",
+        "resection is indicated"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Intestines & Mesenteric Sinuses",
+      "q": "What kind of suture is better for closure of the intestinal wounds less then 1/3 of diameter?",
+      "o": [
+        "purse-string suture",
+        "double-layer suture",
+        "three- layer suture",
+        "resection is indicated"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Intestines & Mesenteric Sinuses",
+      "q": "What kind of suture is better for closure of the intestinal wounds more then 1/3 of diameter?",
+      "o": [
+        "purse-string suture",
+        "double-layer suture",
+        "three- layer suture",
+        "resection is indicated"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Intestines & Mesenteric Sinuses",
+      "q": "In what direction should the surgeon put intestinal forceps to perform a resection with end-to-end anastomosis?",
+      "o": [
+        "180°",
+        "30°",
+        "45°",
+        "90°"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Intestines & Mesenteric Sinuses",
+      "q": "With what purpose should the surgeon put intestinal forceps in oblique direction to perform a resection with end-to-end anastomosis?",
+      "o": [
+        "to decrease hemorrhage",
+        "to increase cross section of anastomosis",
+        "to preserve intestinal peristalsis",
+        "to improve blood circulation in anastomosis"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Intestines & Mesenteric Sinuses",
+      "q": "With what purpose should the surgeon close a defect of mesentery at bowel resection?",
+      "o": [
+        "for peritonization",
+        "to prevent peritoneal commissures",
+        "to prevent incarceration of the loop of intestine",
+        "to prevent bleeding"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Intestines & Mesenteric Sinuses",
+      "q": "Name the approaches for appendix.",
+      "o": [
+        "by Fyodorov",
+        "by Cocker",
+        "by McBurney-Volkovich-Dyakonov",
+        "by Pirogov"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Intestines & Mesenteric Sinuses",
+      "q": "Name the structures through which the incision at appendectomy passes.",
+      "o": [
+        "through the skin, subcutaneous fat, transverse and internal oblique muscles, preperitoneal fat, peritoneum",
+        "through the skin, subcutaneous fat, external and internal oblique muscles, transverse muscle, preperitoneal fat, peritoneum",
+        "through the skin, subcutaneous fat, apopneurosis of external oblique muscle, internal oblique and transverse muscles, preperitoneal fat, peritoneum",
+        "through the skin, subcutaneous fat, transverse muscle, preperitoneal fat, peritoneum"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Intestines & Mesenteric Sinuses",
+      "q": "In what distance from the base of appendix is purse-string suture put on the caecum at appendectomy?",
+      "o": [
+        "near the base of appendix",
+        "1-1.5 cm",
+        "3-4 cm",
+        "5-6 cm"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Intestines & Mesenteric Sinuses",
+      "q": "What is Meckel's diverticulum?",
+      "o": [
+        "residual umbilical duct",
+        "residual urinary duct",
+        "residual spermatic duct",
+        "residual duodenal duct"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Intestines & Mesenteric Sinuses",
+      "q": "The left mesenterial sinus is freely communicated with:",
+      "o": [
+        "right mesenterial sinus",
+        "small pelvis",
+        "upper floor of abdominal cavity",
+        "pregastric bursa"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Intestines & Mesenteric Sinuses",
+      "q": "State peritoneal coverage of the cecum.",
+      "o": [
+        "mesoperitoneal",
+        "intraperitoneal",
+        "extraperitoneal",
+        "retroperitoneal"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Liver, Biliary Tract, Pancreas & Spleen",
+      "q": "Name the superior boundary of the liver along the right midclavicular line?",
+      "o": [
+        "IV intercostals space",
+        "V intercostals space",
+        "VI intercostals space",
+        "X intercostals space"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Liver, Biliary Tract, Pancreas & Spleen",
+      "q": "What structure is necessary to squeeze for temporal arrest of hepatic bleeding?",
+      "o": [
+        "hepatophrenic ligament",
+        "hepatogastric ligament",
+        "hepatorenal ligament",
+        "hepatoduodenal ligament"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Liver, Biliary Tract, Pancreas & Spleen",
+      "q": "State peritoneal coverage of liver.",
+      "o": [
+        "mesoperitoneal",
+        "intraperitoneal",
+        "extraperitoneal",
+        "retroperitoneal"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Liver, Biliary Tract, Pancreas & Spleen",
+      "q": "Beetwen what lobes is the gallbladder situated on visceral surface of the liver?",
+      "o": [
+        "II and III",
+        "III and IV",
+        "IV and V",
+        "V and VI"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Liver, Biliary Tract, Pancreas & Spleen",
+      "q": "Where is the point of projection of the fundus of the gallbladder on the anterior abdominal wall determined?",
+      "o": [
+        "angle formed by costal margin and external edge of left rectus muscle",
+        "angle formed by costal margin and external edge of right rectus muscle",
+        "angle formed by costal margin and white [Hunter's] line",
+        "angle formed by erector spine muscle and external edge of right rectus muscle"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Liver, Biliary Tract, Pancreas & Spleen",
+      "q": "Name the skeletotopy of the tail of pancreas.",
+      "o": [
+        "L1",
+        "L1 - L2",
+        "Th12",
+        "L3 - L2"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Liver, Biliary Tract, Pancreas & Spleen",
+      "q": "Name the line of the projection of the pancreas on anterior abdominal wall.",
+      "o": [
+        "vertical line line via middle point between xiphoid process and umbilicus",
+        "horizontal line via middle point between costal margin and iliac crest",
+        "vertical line via middle point between costal margin and iliac crest",
+        "horizontal line via middle point between xiphoid process and umbilicus"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Liver, Biliary Tract, Pancreas & Spleen",
+      "q": "To what part of the duodenum is the pancreas fixed?",
+      "o": [
+        "bulb of duodenum",
+        "descending part",
+        "horizontal part",
+        "ascending part"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Liver, Biliary Tract, Pancreas & Spleen",
+      "q": "By what arteries are the body and tail of pancreas supplied?",
+      "o": [
+        "anterior superior pancreaticoduodenal artery",
+        "posterior superior pancreaticoduodenal artery",
+        "pancreatic branches of splenic artery",
+        "anterior inferior pancreaticoduodenal artery",
+        "posterior inferior pancreaticoduodenal artery"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Liver, Biliary Tract, Pancreas & Spleen",
+      "q": "Name the skeletotopy of the spleen.",
+      "o": [
+        "between IX and XI ribs from paravertebral to middle axillary line",
+        "between X and XII ribs from paravertebral to middle axillary line",
+        "between IX and XI ribs from scapular to posterior axillary line",
+        "between X and XII ribs from scapular to posterior axillary line"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Liver, Biliary Tract, Pancreas & Spleen",
+      "q": "State peritoneal coverage of spleen.",
+      "o": [
+        "mesoperitoneal",
+        "intraperitoneal",
+        "extraperitoneal",
+        "retroperitoneal"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Liver, Biliary Tract, Pancreas & Spleen",
+      "q": "In what area is spleen located?",
+      "o": [
+        "right hypochondrium",
+        "left hypochondrium",
+        "umbilical region",
+        "proper epigastric region"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Liver, Biliary Tract, Pancreas & Spleen",
+      "q": "Name the most common complication during cholecystectomy from bottom.",
+      "o": [
+        "necrosis of right lobe of liver",
+        "necrosis of left lobe of liver",
+        "penetration of gallstone into common bile duct",
+        "constriction of common bile duct"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Retroperitoneum, Kidney & Ureter",
+      "q": "How much layers of muscles are located in lumbar region?",
+      "o": [
+        "one",
+        "two",
+        "three",
+        "four",
+        "five"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Retroperitoneum, Kidney & Ureter",
+      "q": "Into what does the first layer of the retroperitoneal fat freely pass inferiorly?",
+      "o": [
+        "retrorectal fat space",
+        "lateral fat space",
+        "paraureteral fat space",
+        "cavity of small pelvis"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Retroperitoneum, Kidney & Ureter",
+      "q": "Name the syntopy of structures of the renal pedicle from posteriorly to anteriorly.",
+      "o": [
+        "vein, artery, ureter",
+        "artery, vein, ureter",
+        "ureter, artery, vein",
+        "vein, ureter, artery",
+        "artery, ureter, vein"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Retroperitoneum, Kidney & Ureter",
+      "q": "How many constrictions in ureter are(is) possible?",
+      "o": [
+        "one",
+        "two",
+        "three",
+        "four",
+        "five"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Retroperitoneum, Kidney & Ureter",
+      "q": "State structure which is located medially from right ureter.",
+      "o": [
+        "inferior vena cava",
+        "aorta",
+        "descending colon",
+        "ascending colon",
+        "testicular vessels"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Retroperitoneum, Kidney & Ureter",
+      "q": "State structure which is located medially from left ureter.",
+      "o": [
+        "inferior vena cava",
+        "aorta",
+        "descending colon",
+        "ascending colon",
+        "testicular vessels"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Retroperitoneum, Kidney & Ureter",
+      "q": "What does the left ureter cross at level linea terminalis?",
+      "o": [
+        "inferior vena cava",
+        "aorta",
+        "common iliac vein",
+        "common iliac artery",
+        "external iliac artery"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Retroperitoneum, Kidney & Ureter",
+      "q": "Name the sequence of kidney elimination from adipose capsula at nephrectomy.",
+      "o": [
+        "back surface, bottom pole, forward surface, top pole",
+        "bottom pole, forward surface, top pole, back surface",
+        "forward surface, top pole, back surface, bottom pole",
+        "top pole, back surface, bottom pole, forward surface"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Retroperitoneum, Kidney & Ureter",
+      "q": "What is the sequence of renal pedicle processing by extraperitoneal approach at nephrectomy?",
+      "o": [
+        "renal artery, ureter, renal vein",
+        "ureter, renal artery, renal vein",
+        "renal artery, renal vein, ureter",
+        "ureter, renal vein, renal artery",
+        "renal vein, renal artery, ureter"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Retroperitoneum, Kidney & Ureter",
+      "q": "What is the sequence of renal pedicle processing at nephrectomy in case of tumors?",
+      "o": [
+        "renal artery, ureter, renal vein",
+        "ureter, renal artery, renal vein",
+        "renal artery, renal vein, ureter",
+        "ureter, renal vein, renal artery",
+        "renal vein, renal artery, ureter"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Retroperitoneum, Kidney & Ureter",
+      "q": "What layer of renal pelvis is not sutured after pyelotomy?",
+      "o": [
+        "serous",
+        "muscular",
+        "submucous",
+        "mucous"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Retroperitoneum, Kidney & Ureter",
+      "q": "What kind of operation is performed for preservation kidney function at impossibility of ureter anastomosis formation?",
+      "o": [
+        "ureterostomy",
+        "ureterotomy",
+        "nephrotomy",
+        "nephropexy",
+        "ureterolithotomy"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Retroperitoneum, Kidney & Ureter",
+      "q": "Where is the point of injection for paranephral block located?",
+      "o": [
+        "In the corner between costal margin and erector muscle of spine",
+        "In the corner between 12 rib and erector muscle of spine",
+        "In the corner between costal margin and rectus muscle of abdomen",
+        "In the corner between iliac crest and erector muscle of spine"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Small Pelvis & Rectum",
+      "q": "State the upper border of small pelvis.",
+      "o": [
+        "terminal line",
+        "spigelian line",
+        "anocutaneous line",
+        "posterior gluteal line",
+        "anorectal line"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Small Pelvis & Rectum",
+      "q": "What structure closes an output from small pelvis?",
+      "o": [
+        "superficial transverse muscle of perineum",
+        "deep transverse muscle of perineum",
+        "pelvic diaphragm",
+        "urogenital diaphragm",
+        "soft tissues of perineum"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Small Pelvis & Rectum",
+      "q": "What structures take part in formation of urogenital diaphragm?",
+      "o": [
+        "deep transverse muscle of perineum, superior and inferior fascia of urogenital diaphragm",
+        "superficial transverse muscle of perineum, superior and inferior fascia of urogenital diaphragm",
+        "deep transverse muscle of perineum",
+        "superficial transverse muscle of perineum"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Small Pelvis & Rectum",
+      "q": "What structures take part in formation of pelvic diaphragm?",
+      "o": [
+        "elevator muscle of anus, superior and inferior fascia of pelvic diaphragm",
+        "elevator muscle of anus and coccygeal muscle, superior and inferior fascia of pelvic diaphragm",
+        "elevator muscle of anus",
+        "elevator muscle of anus and coccygeal muscle"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Small Pelvis & Rectum",
+      "q": "What groups of fat spaces in subperitoneal compartment of small pelvis are distinguished?",
+      "o": [
+        "superficial and deep",
+        "parietal and visceral",
+        "lateral and medial",
+        "anterior and posterior"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Small Pelvis & Rectum",
+      "q": "State the borders of peritoneal compartment of small pelvis.",
+      "o": [
+        "peritoneum and pelvic fascia",
+        "peritoneum and skin",
+        "peritoneum and terminal line of pelvis",
+        "pelvic fascia and skin"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Small Pelvis & Rectum",
+      "q": "State the borders of subperitoneal compartment of small pelvis.",
+      "o": [
+        "peritoneum and pelvic fascia",
+        "peritoneum and skin",
+        "peritoneum and terminal line of pelvis",
+        "pelvic fascia and skin"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Small Pelvis & Rectum",
+      "q": "State location of sacral plexus.",
+      "o": [
+        "internally to anterior sacral foramina",
+        "in front of anterior sacral foramina",
+        "externally to anterior sacral foramina",
+        "on the wings of ilium"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Small Pelvis & Rectum",
+      "q": "How many arteries supply rectum?",
+      "o": [
+        "one",
+        "two",
+        "three",
+        "four",
+        "five"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Small Pelvis & Rectum",
+      "q": "How many sphincters are located in rectum?",
+      "o": [
+        "one",
+        "two",
+        "three",
+        "four",
+        "five"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Small Pelvis & Rectum",
+      "q": "Where the place of injection for pudendal block is located?",
+      "o": [
+        "on middle of line, drawn from back wall of vagina to ischial tuberosity",
+        "on the border between right external and middle parts of spinoumbilical line",
+        "on the border between right external and middle parts of bispinal line",
+        "superolateral surface of gluteal region"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Small Pelvis & Rectum",
+      "q": "What kind of manipulation is usually applied for diagnostics of abdominal cavity pathology in women?",
+      "o": [
+        "perineotomy",
+        "perineostomy",
+        "puncture of abdominal cavity through posterior vaginal fornix",
+        "puncture of abdominal cavity through rectum"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Small Pelvis & Rectum",
+      "q": "What space is needled at puncture of abdominal cavity through posterior vaginal fornix?",
+      "o": [
+        "vesicouterine pouch",
+        "rectouterine pouch",
+        "vesicorectal pouch",
+        "vesicovaginal pouch"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Small Pelvis & Rectum",
+      "q": "Name the indications for paracentesis of urinary bladder.",
+      "o": [
+        "acute retention of urine at impossibility to apply catheterization",
+        "cystic calculus",
+        "phlegmonous cystitis",
+        "ulcerative cystitis",
+        "traumatic urethritis"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Small Pelvis & Rectum",
+      "q": "What kinds of hemorrhoid do you know?",
+      "o": [
+        "anterior and posterior",
+        "external and internal",
+        "oblique and straight",
+        "lateral and medial",
+        "superior and inferior"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Small Pelvis & Rectum",
+      "q": "Name the incision which is usually done at Milligan-Morgan operation.",
+      "o": [
+        "ellipsoid with central section of mucous tunic",
+        "oval",
+        "half-round",
+        "circular",
+        "crucial"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Spinal Cord & Nerve Plexuses",
+      "q": "Plexus of the spinal nerves are formed:",
+      "o": [
+        "Posterior branches of spinal nerves",
+        "Front and back roots",
+        "Anterior branches of spinal nerves",
+        "Anterior and posterior branches of the spinal nerves"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Spinal Cord & Nerve Plexuses",
+      "q": "The place of exit from the spinal cord of the anterior (motor) root is:",
+      "o": [
+        "Intervertebral foramen of spine bones",
+        "Anterior lateral groove located on either side of the median fissure",
+        "Lateral surfaces of the spinal column",
+        "Right lateral side of spinal cord"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Spinal Cord & Nerve Plexuses",
+      "q": "Brachial plexus is formed:",
+      "o": [
+        "Anterior branches of the 8 cervical nerves",
+        "Anterior branches of the 4 lower cervical nerves",
+        "Front branches of the 4 upper cervical nerves",
+        "Anterior branches of the 4 lower cervical and part of the anterior branch 1 of the thoracic nerve"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Spinal Cord & Nerve Plexuses",
+      "q": "How are the motor cells of the anterior horns of the spinal cord called?",
+      "o": [
+        "Sensory",
+        "Pear-shaped",
+        "Pyramidal",
+        "Motor"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Spinal Cord & Nerve Plexuses",
+      "q": "The spinal cord is divided into:",
+      "o": [
+        "Upper and lower parts",
+        "External and internal departments",
+        "Departments consisting of gray and white matter",
+        "Cervical, thoracic, lumbar and sacral divisions"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Spinal Cord & Nerve Plexuses",
+      "q": "State the sources of formation of sacral plexus.",
+      "o": [
+        "4-5 lumbar and 1-3 sacral roots of spinal nerves",
+        "3-5 lumbar and 1-2 sacral roots of spinal nerves",
+        "1-2 sacral roots of spinal nerves",
+        "5 lumbar and 1-2 sacral roots of spinal nerves",
+        "3-5 lumbar roots of spinal nerves"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "What is a radical operation?",
+      "o": [
+        "an operation performed at one time",
+        "an operation that completely removes the pathological focus",
+        "operation eliminating pain syndrome",
+        "technically simple operation",
+        "operation that can be performed by any surgeon"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "What is palliative surgery?",
+      "o": [
+        "an operation that eliminates the life-threatening underlying symptom of a disease",
+        "removing the lesion",
+        "the easiest operation to perform",
+        "any operation performed for concomitant disease",
+        "incorrectly selected operation"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Specify to which vein is the outflow of blood from the stomach?",
+      "o": [
+        "vena cava superior",
+        "vena cava inferior",
+        "vena mesenterica superior",
+        "vena portae",
+        "vena umbilicalis"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Explain the dangers of an acute circulatory disturbance in the celiac trunk?",
+      "o": [
+        "acute renal failure",
+        "necrosis of upper abdominal organs",
+        "acute intestinal obstruction",
+        "acute ischemia of pelvic organs",
+        "acute adrenal insufficiency"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Specify for which study is the bladder duct used for cholecystectomy?",
+      "o": [
+        "for gastroscopy",
+        "for pancreatography",
+        "for intraoperative cholangiography",
+        "for duodenoscopy",
+        "for portohepatography"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "How many elements can be distinguished in the inguinal canal?",
+      "o": [
+        "3 walls and 3 holes",
+        "4 walls and 4 holes",
+        "4 walls and 2 holes",
+        "2 walls and 4 holes",
+        "4 walls and 3 holes"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Which of the following anatomical entities pass through the hepatic duodenal ligament?",
+      "o": [
+        "portal vein",
+        "inferior vena cava",
+        "pancreatic duct",
+        "hepatic veins"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Which ligament is part of the greater omentum?",
+      "o": [
+        "hepatic-gastric ligament",
+        "gastro-colic ligament",
+        "hepatic-duodenal ligament",
+        "phrenic-colic ligament."
+      ],
+      "c": 1
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Which ligaments are part of the small omentum?",
+      "o": [
+        "gastro-colic",
+        "gastro-splenic",
+        "hepato-duodenal ligament",
+        "left gastro-phrenic"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Where is the tricuspid valve located?",
+      "o": [
+        "between the left atrium and left ventricle",
+        "between the right atrium and right ventricle",
+        "in the superior vena cava",
+        "in the aorta",
+        "in the pulmonary trunk"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Where is the mitral valve located?",
+      "o": [
+        "between the left atrium and left ventricle",
+        "between the right atrium and the right ventricle",
+        "in the aorta",
+        "in the pulmonary artery"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Which nerve can be damaged during a resection thyroid gland?",
+      "o": [
+        "truncus simpaticus",
+        "nervus vagus",
+        "nervus frenicus",
+        "nervus hipoglossus",
+        "nervus laringeus recurens"
+      ],
+      "c": 4
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Specify the location where the \"frenicus symptom\" is determined?",
+      "o": [
+        "between the legs of the sternocleidomastoid muscle",
+        "in area of jugular notch of sternum",
+        "3 cm above the middle of the clavicle",
+        "at the midpoint of the posterior margin of the sternocleidomastoid muscle"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "In the region of the mastoid process, the sigmoid sinus projects to:",
+      "o": [
+        "the posterior side of the Schipo's trepanation triangle",
+        "on the anteroinferior border of the Schipo's triangle",
+        "on the anterior-lower border of the Schipo's triangle",
+        "over the upper side of the Schipo's triangle"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Through the cavernous sinus pass:",
+      "o": [
+        "the internal carotid artery",
+        "branches of the external carotid artery and the abducens nerve",
+        "branches of the external carotid artery, abducens, oculomotor and orbital nerves",
+        "internal carotid artery, oculomotor nerve, abducens nerve"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Name the sinus of the dura mater, which can be damaged during mastoid process trepanation?",
+      "o": [
+        "sagittal",
+        "cavernous",
+        "sigmoid",
+        "greater fossa"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Explain why bleeding from the sinuses of the dura mater does not tend to stop spontaneously?",
+      "o": [
+        "because of decreased blood clotting",
+        "the sinus walls do not collapse",
+        "due to elevated cerebrospinal fluid pressure",
+        "because of high venous pressure"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Name the sinus of the dura mater, that is most commonly injured in trauma to the cerebral vault of the head?",
+      "o": [
+        "superior sagittal",
+        "inferior sagittal",
+        "straight",
+        "transverse"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Where is the McBurney point located?",
+      "o": [
+        "Between the middle and outer third of the lin. bispinalis (spinarum)",
+        "Between the external and medial third lin. spino-umbilicalis",
+        "in the middle of the lin. spinoumbilicalis",
+        "at the middle of lin. bispinalis (spinarum)"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Where is the Lantz's point located?",
+      "o": [
+        "In the middle of lin. bispinalis",
+        "In the middle of lin. spinoumbiliсalis",
+        "on the border of the middle and outer third of lin. bispinalis (right)",
+        "at the border of the medial and middle third of lin. spinoumbiliсalis"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Which muscle forms the bottom of the lumbar triangle ( Petit.)?",
+      "o": [
+        "The broadest muscle of the back",
+        "the external oblique abdominal muscle",
+        "internal oblique abdominal muscle",
+        "transverse abdominal muscle"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "What is the bottom of the Lesgaft-Grunfeld lumbar spacing?",
+      "o": [
+        "the broadest muscle of the back",
+        "external oblique abdominal muscle",
+        "internal oblique abdominal muscle",
+        "aponeurosis of the transverse abdominal muscle"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "The retroperitoneal space is located:",
+      "o": [
+        "anterior to the posterior leaflet of the parietal peritoneum",
+        "in the abdominal cavity",
+        "Not related to the abdominal cavity",
+        "In the peritoneal cavity"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "The retroperitoneal space is bounded in front by:",
+      "o": [
+        "the lumbar spine, the lumbar muscles covered by the intra-abdominal fascia",
+        "posterior sheet of parietal peritoneum",
+        "has no pronounced borders",
+        "visceral sheet of the peritoneum"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "The retroperitoneal space is bounded from behind by:",
+      "o": [
+        "the lumbar spine, the lumbar muscles covered by the intra-abdominal fascia",
+        "the posterior leaflet of the parietal peritoneum",
+        "has no pronounced border",
+        "visceral sheet of peritoneum"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "What passes through the thickness of the prostate gland?",
+      "o": [
+        "ureter",
+        "internal iliac vein",
+        "internal iliac artery",
+        "femoral pubic nerve",
+        "urethra"
+      ],
+      "c": 4
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "What is meant by the retroperitoneal space?",
+      "o": [
+        "The space between the parietal peritoneum and the intra-abdominal fascia",
+        "The space bounded by the intra-abdominal fascia",
+        "space bounded by the parietal sheet of the peritoneum",
+        "The space located between the parietal and visceral sheets of the peritoneum"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Name the upper and lower boundaries of the lumbar region?",
+      "o": [
+        "superiorly - VII rib, inferiorly - Lesgaft's line",
+        "superiorly - spinous processes, inferiorly - iliac crest",
+        "superiorly - XII rib, inferiorly - iliac crest",
+        "superiorly - Lesgaft line and iliac crest on the inferiorly"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "What is the skeletotopy of the celiac (solar) plexus?",
+      "o": [
+        "7 thoracic",
+        "6 thoracic",
+        "12 thoracic",
+        "2 lumbar vertebra"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "State the skeletotopy of the trachea.",
+      "o": [
+        "from the lower edge of C6 to the upper edge of Th5 vertebra",
+        "from skull base to the lower edge of C6 vertebra",
+        "from C4 to the lower edge of C6 vertebra",
+        "from the lower edge of C6 to Th11 vertebra"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Name the approach for ligation of carotid arteries.",
+      "o": [
+        "along the posterior edge of sternoclaidomastoid muscle",
+        "on midline of the neck",
+        "2 cm up to jugular incisure of sternum",
+        "along the anterior edge of sternoclaidomastoid muscle"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "What is the sequence of renal pedicle processing by extraperitoneal approach at nephrectomy?",
+      "o": [
+        "renal artery, ureter, renal vein",
+        "ureter, renal artery, renal vein",
+        "renal artery, renal vein, ureter",
+        "ureter, renal vein, renal artery",
+        "renal vein, renal artery, ureter"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "What is the sequence of renal pedicle processing at nephrectomy in case of tumors?",
+      "o": [
+        "renal artery, ureter, renal vein",
+        "ureter, renal artery, renal vein",
+        "renal artery, renal vein, ureter",
+        "ureter, renal vein, renal artery",
+        "renal vein, renal artery, ureter"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "What layer of renal pelvis is not sutured after pyelotomy?",
+      "o": [
+        "serous",
+        "muscular",
+        "submucous",
+        "mucous"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "What kind of operation is performed for preservation kidney function at impossibility of ureter anastomosis formation?",
+      "o": [
+        "ureterostomy",
+        "ureterotomy",
+        "nephrotomy",
+        "nephropexy",
+        "ureterolithotomy"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Where is the point of injection for paranephral block located?",
+      "o": [
+        "In the corner between costal margin and erector muscle of spine",
+        "In the corner between 12 rib and erector muscle of spine",
+        "In the corner between costal margin and rectus muscle of abdomen",
+        "In the corner between iliac crest and erector muscle of spine"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "State the upper border of small pelvis.",
+      "o": [
+        "terminal line",
+        "spigelian line",
+        "anocutaneous line",
+        "posterior gluteal line",
+        "anorectal line"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "What structure closes an output from small pelvis?",
+      "o": [
+        "superficial transverse muscle of perineum",
+        "deep transverse muscle of perineum",
+        "pelvic diaphragm",
+        "urogenital diaphragm",
+        "soft tissues of perineum"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "What structures take part in formation of urogenital diaphragm?",
+      "o": [
+        "deep transverse muscle of perineum, superior and inferior fascia of urogenital diaphragm",
+        "superficial transverse muscle of perineum, superior and inferior fascia of urogenital diaphragm",
+        "deep transverse muscle of perineum",
+        "superficial transverse muscle of perineum"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "What groups of fat spaces in subperitoneal compartment of small pelvis are distinguished?",
+      "o": [
+        "superficial and deep",
+        "parietal and visceral",
+        "lateral and medial",
+        "anterior and posterior"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "State the borders of peritoneal compartment of small pelvis.",
+      "o": [
+        "peritoneum and pelvic fascia",
+        "peritoneum and skin",
+        "peritoneum and terminal line of pelvis",
+        "pelvic fascia and skin"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "State location of sacral plexus.",
+      "o": [
+        "internally to anterior sacral foramina",
+        "in front of anterior sacral foramina",
+        "externally to anterior sacral foramina",
+        "on the wings of ilium"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "How many arteries supply rectum?",
+      "o": [
+        "one",
+        "two",
+        "three",
+        "four",
+        "five"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "How many sphincters are located in rectum?",
+      "o": [
+        "one",
+        "two",
+        "three",
+        "four",
+        "five"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Where the place of injection for pudendal block is located?",
+      "o": [
+        "on middle of line, drawn from back wall of vagina to ischial tuberosity",
+        "on the border between right external and middle parts of spinoumbilical line",
+        "on the border between right external and middle parts of bispinal line",
+        "superolateral surface of gluteal region"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "What kind of manipulation is usually applied for diagnostics of abdominal cavity pathology in women?",
+      "o": [
+        "perineotomy",
+        "perineostomy",
+        "puncture of abdominal cavity through posterior vaginal fornix",
+        "puncture of abdominal cavity through rectum"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "What space is needled at puncture of abdominal cavity through posterior vaginal fornix?",
+      "o": [
+        "vesicouterine pouch",
+        "rectouterine pouch",
+        "vesicorectal pouch",
+        "vesicovaginal pouch"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Name the indications for paracentesis of urinary bladder.",
+      "o": [
+        "acute retention of urine at impossibility to apply catheterization",
+        "cystic calculus",
+        "phlegmonous cystitis",
+        "ulcerative cystitis",
+        "traumatic urethritis"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "What kinds of hemorrhoid do you know?",
+      "o": [
+        "anterior and posterior",
+        "external and internal",
+        "oblique and straight",
+        "lateral and medial",
+        "superior and inferior"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Name the incision which is usually done at Milligan-Morgan operation.",
+      "o": [
+        "ellipsoid with central section of mucous tunic",
+        "oval",
+        "half-round",
+        "circular",
+        "crucial"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Plexus of the spinal nerves are formed:",
+      "o": [
+        "Posterior branches of spinal nerves",
+        "Front and back roots",
+        "Anterior branches of spinal nerves",
+        "Anterior and posterior branches of the spinal nerves"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "The place of exit from the spinal cord of the anterior (motor) root is:",
+      "o": [
+        "Intervertebral foramen of spine bones",
+        "Anterior lateral groove located on either side of the median fissure",
+        "Lateral surfaces of the spinal column",
+        "Right lateral side of spinal cord"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Brachial plexus is formed:",
+      "o": [
+        "Anterior branches of the 8 cervical nerves",
+        "Anterior branches of the 4 lower cervical nerves",
+        "Front branches of the 4 upper cervical nerves",
+        "Anterior branches of the 4 lower cervical and part of the anterior branch 1 of the thoracic nerve"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "How are the motor cells of the anterior horns of the spinal cord called?",
+      "o": [
+        "Sensory",
+        "Pear-shaped",
+        "Pyramidal",
+        "Motor"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "The spinal cord is divided into:",
+      "o": [
+        "Upper and lower parts",
+        "External and internal departments",
+        "Departments consisting of gray and white matter",
+        "Cervical, thoracic, lumbar and sacral divisions"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "State the sources of formation of sacral plexus.",
+      "o": [
+        "4-5 lumbar and 1-3 sacral roots of spinal nerves",
+        "3-5 lumbar and 1-2 sacral roots of spinal nerves",
+        "1-2 sacral roots of spinal nerves",
+        "5 lumbar and 1-2 sacral roots of spinal nerves",
+        "3-5 lumbar roots of spinal nerves"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "What is a radical operation?",
+      "o": [
+        "an operation performed at one time",
+        "an operation that completely removes the pathological focus",
+        "operation eliminating pain syndrome",
+        "technically simple operation",
+        "operation that can be performed by any surgeon"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "What is palliative surgery?",
+      "o": [
+        "an operation that eliminates the life-threatening underlying symptom of a disease",
+        "removing the lesion",
+        "the easiest operation to perform",
+        "any operation performed for concomitant disease",
+        "incorrectly selected operation"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Specify to which vein is the outflow of blood from the stomach?",
+      "o": [
+        "vena cava superior",
+        "vena cava inferior",
+        "vena mesenterica superior",
+        "vena portae",
+        "vena umbilicalis"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Explain the dangers of an acute circulatory disturbance in the celiac trunk?",
+      "o": [
+        "acute renal failure",
+        "necrosis of upper abdominal organs",
+        "acute intestinal obstruction",
+        "acute ischemia of pelvic organs",
+        "acute adrenal insufficiency"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Specify for which study is the bladder duct used for cholecystectomy?",
+      "o": [
+        "for gastroscopy",
+        "for pancreatography",
+        "for intraoperative cholangiography",
+        "for duodenoscopy",
+        "for portohepatography"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "How many elements can be distinguished in the inguinal canal?",
+      "o": [
+        "3 walls and 3 holes",
+        "4 walls and 4 holes",
+        "4 walls and 2 holes",
+        "2 walls and 4 holes",
+        "4 walls and 3 holes"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Which of the following anatomical entities pass through the hepatic duodenal ligament?",
+      "o": [
+        "portal vein",
+        "inferior vena cava",
+        "pancreatic duct",
+        "hepatic veins"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Which ligament is part of the greater omentum?",
+      "o": [
+        "hepatic-gastric ligament",
+        "gastro-colic ligament",
+        "hepatic-duodenal ligament",
+        "phrenic-colic ligament."
+      ],
+      "c": 1
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Which ligaments are part of the small omentum?",
+      "o": [
+        "gastro-colic",
+        "gastro-splenic",
+        "hepato-duodenal ligament",
+        "left gastro-phrenic"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Where is the tricuspid valve located?",
+      "o": [
+        "between the left atrium and left ventricle",
+        "between the right atrium and right ventricle",
+        "in the superior vena cava",
+        "in the aorta",
+        "in the pulmonary trunk"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Where is the mitral valve located?",
+      "o": [
+        "between the left atrium and left ventricle",
+        "between the right atrium and the right ventricle",
+        "in the aorta",
+        "in the pulmonary artery"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Which nerve can be damaged during a resection thyroid gland?",
+      "o": [
+        "truncus simpaticus",
+        "nervus vagus",
+        "nervus frenicus",
+        "nervus hipoglossus",
+        "nervus laringeus recurens"
+      ],
+      "c": 4
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Specify the location where the \"frenicus symptom\" is determined?",
+      "o": [
+        "between the legs of the sternocleidomastoid muscle",
+        "in area of jugular notch of sternum",
+        "3 cm above the middle of the clavicle",
+        "at the midpoint of the posterior margin of the sternocleidomastoid muscle"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "In the region of the mastoid process, the sigmoid sinus projects to:",
+      "o": [
+        "the posterior side of the Schipo's trepanation triangle",
+        "on the anteroinferior border of the Schipo's triangle",
+        "on the anterior-lower border of the Schipo's triangle",
+        "over the upper side of the Schipo's triangle"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Through the cavernous sinus pass:",
+      "o": [
+        "the internal carotid artery",
+        "branches of the external carotid artery and the abducens nerve",
+        "branches of the external carotid artery, abducens, oculomotor and orbital nerves",
+        "internal carotid artery, oculomotor nerve, abducens nerve"
+      ],
+      "c": 3
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Name the sinus of the dura mater, which can be damaged during mastoid process trepanation?",
+      "o": [
+        "sagittal",
+        "cavernous",
+        "sigmoid",
+        "greater fossa"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Explain why bleeding from the sinuses of the dura mater does not tend to stop spontaneously?",
+      "o": [
+        "because of decreased blood clotting",
+        "the sinus walls do not collapse",
+        "due to elevated cerebrospinal fluid pressure",
+        "because of high venous pressure"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Name the sinus of the dura mater, that is most commonly injured in trauma to the cerebral vault of the head?",
+      "o": [
+        "superior sagittal",
+        "inferior sagittal",
+        "straight",
+        "transverse"
+      ],
+      "c": 0
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Where is the McBurney point located?",
+      "o": [
+        "Between the middle and outer third of the lin. bispinalis (spinarum)",
+        "Between the external and medial third lin. spino-umbilicalis",
+        "in the middle of the lin. spinoumbilicalis",
+        "at the middle of lin. bispinalis (spinarum)"
+      ],
+      "c": 1
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Where is the Lantz's point located?",
+      "o": [
+        "In the middle of lin. bispinalis",
+        "In the middle of lin. spinoumbiliсalis",
+        "on the border of the middle and outer third of lin. bispinalis (right)",
+        "at the border of the medial and middle third of lin. spinoumbiliсalis"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Which muscle forms the bottom of the lumbar triangle ( Petit.)?",
+      "o": [
+        "The broadest muscle of the back",
+        "the external oblique abdominal muscle",
+        "internal oblique abdominal muscle",
+        "transverse abdominal muscle"
+      ],
+      "c": 2
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "What is the bottom of the Lesgaft-Grunfeld lumbar spacing?",
+      "o": [
+        "the broadest muscle of the back",
+        "external oblique abdominal muscle",
+        "internal oblique abdominal muscle",
+        "aponeurosis of the transverse abdominal muscle"
+      ],
+      "c": 3
     }
   ]
 }
