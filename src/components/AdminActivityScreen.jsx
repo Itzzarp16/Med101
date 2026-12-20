@@ -12,7 +12,7 @@ const FILTERS = [
   { id: 'all', label: 'All', actions: null },
   { id: 'pay', label: 'Payments', actions: ['payment-approved', 'payment-rejected'] },
   { id: 'grant', label: 'Grants', actions: ['maxx-granted', 'code-revoked'] },
-  { id: 'codes', label: 'Maxx codes', actions: ['redeem-codes-created', 'redeem-code-deleted'] },
+  { id: 'codes', label: 'Maxx codes', actions: ['redeem-codes-created', 'redeem-code-deleted', 'backup-auto-changed'] },
   { id: 'logins', label: 'Sign-ins (7 days)', actions: [] },
 ];
 
@@ -25,6 +25,7 @@ function describe(e) {
     case 'code-revoked': return `Code ${e.code}${e.reason ? ` · ${e.reason}` : ''}`;
     case 'redeem-codes-created': return `${e.quantity || (e.codes || []).length} code(s) · ${e.durationDays} days · ${sem} · ${e.maxUses || 1} use(s) each${e.note ? ` · ${e.note}` : ''}`;
     case 'redeem-code-deleted': return `Code ${e.code}`;
+    case 'backup-auto-changed': return e.enabled ? 'Automatic daily backup switched ON' : 'Automatic daily backup switched OFF';
     default: return '';
   }
 }

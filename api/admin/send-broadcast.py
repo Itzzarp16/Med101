@@ -415,6 +415,10 @@ def run_backup(db, trigger, dry=False):
     meta_ref = db.collection('adminMeta').document('backup')
     prev = meta_ref.get()
     prev_counts = ((prev.to_dict() or {}).get('counts') or {}) if prev.exists else {}
+    # Admin Backups tab switch: when the automatic daily backup is off the cron
+    # run does nothing ("Back up now" still works). Missing field = on.
+    if trigger == 'cron' and not dry and ((prev.to_dict() or {}) if prev.exists else {}).get('autoEnabled') is False:
+        return {'ok': True, 'skipped': True, 'reason': 'Automatic backup is switched off.'}
 
     status = {'trigger': trigger, 'ok': False, 'error': None, 'counts': None, 'to': BACKUP_TO, 'bytes': 0}
     try:
@@ -494,6 +498,7 @@ def backup_status(db):
         'to': d.get('to') or BACKUP_TO,
         'trigger': d.get('trigger'),
         'bytes': d.get('bytes'),
+        'autoEnabled': d.get('autoEnabled') is not False,
         'lastRunMs': at.timestamp() * 1000 if at else None,
     }
 
@@ -581,6 +586,14 @@ class handler(BaseHTTPRequestHandler):
             if action == 'history':
                 return self._history(db)
             if action == 'backup-status':
+                return self._send(200, backup_status(db))
+            if action == 'backup-set-auto':
+                on = bool(payload.get('enabled'))
+                db.collection('adminMeta').document('backup').set({
+                    'autoEnabled': on,
+                    'autoChangedBy': decoded.get('email'),
+                    'autoChangedAt': firestore.SERVER_TIMESTAMP,
+                }, merge=True)
                 return self._send(200, backup_status(db))
             if action == 'backup-now':
                 st = backup_status(db)
