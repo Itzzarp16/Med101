@@ -21353,6 +21353,846 @@
       "n": 41
     },
     {
+      "s": "Liver and gastric function tests",
+      "q": "Which of the following is NOT part of a routine liver function test (LFT) panel?",
+      "o": [
+        "Serum bilirubin",
+        "Alanine aminotransferase (ALT)",
+        "Serum creatinine",
+        "Alkaline phosphatase (ALP)"
+      ],
+      "c": 2,
+      "n": 1
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which enzyme is most specific for hepatocellular injury?",
+      "o": [
+        "ALT (Alanine aminotransferase)",
+        "AST (Aspartate aminotransferase)",
+        "ALP (Alkaline phosphatase)",
+        "LDH (Lactate dehydrogenase)"
+      ],
+      "c": 0,
+      "n": 2
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which test best reflects the liver’s synthetic function?",
+      "o": [
+        "Serum bilirubin",
+        "Prothrombin time (PT)",
+        "Serum ALP",
+        "Serum GGT"
+      ],
+      "c": 1,
+      "n": 3
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Conjugated (direct) hyperbilirubinemia usually indicates:",
+      "o": [
+        "Hemolysis",
+        "Hepatocellular dysfunction or cholestasis",
+        "Reduced bilirubin production",
+        "Increased bilirubin uptake"
+      ],
+      "c": 1,
+      "n": 4
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "An elevated alkaline phosphatase (ALP) with high gamma-glutamyl transferase (GGT) suggests:",
+      "o": [
+        "Bone disease",
+        "Cholestatic liver disease",
+        "Hemolysis",
+        "Viral hepatitis"
+      ],
+      "c": 1,
+      "n": 5
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which LFT parameter is decreased in advanced chronic liver disease?",
+      "o": [
+        "Serum ALT",
+        "Serum bilirubin",
+        "Serum albumin",
+        "Serum ALP"
+      ],
+      "c": 2,
+      "n": 6
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "The AST/ALT ratio >2 is most suggestive of:",
+      "o": [
+        "Acute viral hepatitis",
+        "Alcoholic liver disease",
+        "Non-alcoholic fatty liver disease (NAFLD)",
+        "Hemolytic anemia"
+      ],
+      "c": 1,
+      "n": 7
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which enzyme is the most sensitive indicator of alcohol-induced liver damage?",
+      "o": [
+        "ALT",
+        "AST",
+        "ALP",
+        "GGT"
+      ],
+      "c": 3,
+      "n": 8
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Unconjugated hyperbilirubinemia without liver enzyme elevation suggests:",
+      "o": [
+        "Viral hepatitis",
+        "Gallstone obstruction",
+        "Hemolytic anemia",
+        "Cirrhosis"
+      ],
+      "c": 2,
+      "n": 9
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which of the following is true about serum alkaline phosphatase (ALP)?",
+      "o": [
+        "ALP is exclusively produced by the liver",
+        "ALP is elevated in bone and liver diseases",
+        "ALP is specific for hepatocellular injury",
+        "ALP decreases in cholestasis"
+      ],
+      "c": 1,
+      "n": 10
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which form of bilirubin is water-soluble and excreted in urine?",
+      "o": [
+        "Unconjugated bilirubin",
+        "Conjugated bilirubin",
+        "Biliverdin",
+        "Delta bilirubin"
+      ],
+      "c": 1,
+      "n": 11
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which test is most reliable for assessing acute liver failure?",
+      "o": [
+        "Serum albumin",
+        "Prothrombin time (PT/INR)",
+        "Serum ALT",
+        "Serum bilirubin"
+      ],
+      "c": 1,
+      "n": 12
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which of the following is a feature of Gilbert’s syndrome?",
+      "o": [
+        "Conjugated hyperbilirubinemia",
+        "Unconjugated hyperbilirubinemia",
+        "Elevated ALT and AST",
+        "Increased ALP"
+      ],
+      "c": 1,
+      "n": 13
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which of the following indicates obstructive jaundice in LFTs?",
+      "o": [
+        "High unconjugated bilirubin with normal ALP",
+        "High conjugated bilirubin with elevated ALP and GGT",
+        "High ALT and AST with low albumin",
+        "Isolated unconjugated hyperbilirubinemia"
+      ],
+      "c": 1,
+      "n": 14
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which protein decreases earliest in liver disease due to its short half-life?",
+      "o": [
+        "Albumin",
+        "Prothrombin",
+        "Fibrinogen",
+        "Ceruloplasmin"
+      ],
+      "c": 1,
+      "n": 15
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "In hepatocellular jaundice, the predominant LFT pattern is:",
+      "o": [
+        "High ALP with normal ALT/AST",
+        "High conjugated bilirubin with high ALP",
+        "Markedly elevated ALT and AST",
+        "Isolated increase in unconjugated bilirubin"
+      ],
+      "c": 2,
+      "n": 16
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which LFT abnormality is most characteristic of primary biliary cholangitis (PBC)?",
+      "o": [
+        "Elevated ALT and AST",
+        "Elevated ALP and GGT",
+        "Low bilirubin",
+        "Low ALP"
+      ],
+      "c": 1,
+      "n": 17
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which LFT marker best indicates chronic alcohol consumption?",
+      "o": [
+        "Albumin",
+        "ALP",
+        "GGT",
+        "Bilirubin"
+      ],
+      "c": 2,
+      "n": 18
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which of the following is true about AST (Aspartate aminotransferase)?",
+      "o": [
+        "Found only in the liver",
+        "Elevated in myocardial infarction and muscle disease",
+        "More specific to liver than ALT",
+        "Decreases in hepatitis"
+      ],
+      "c": 1,
+      "n": 19
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which LFT abnormality is expected in advanced cirrhosis?",
+      "o": [
+        "Elevated albumin",
+        "Decreased albumin",
+        "Elevated ALT",
+        "Decreased bilirubin"
+      ],
+      "c": 1,
+      "n": 20
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which fraction of bilirubin increases in hemolytic jaundice?",
+      "o": [
+        "Conjugated bilirubin",
+        "Unconjugated bilirubin",
+        "Both conjugated and unconjugated",
+        "Delta bilirubin"
+      ],
+      "c": 1,
+      "n": 21
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which test differentiates hepatic jaundice from hemolytic jaundice?",
+      "o": [
+        "Serum albumin",
+        "AST/ALT ratio",
+        "Urinary bilirubin and urobilinogen",
+        "Serum ALP"
+      ],
+      "c": 2,
+      "n": 22
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "In which condition is alkaline phosphatase (ALP) normal but bilirubin high?",
+      "o": [
+        "Cholestasis",
+        "Viral hepatitis",
+        "Biliary obstruction",
+        "Primary biliary cholangitis"
+      ],
+      "c": 1,
+      "n": 23
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which liver enzyme is mitochondrial and often elevated in alcoholic hepatitis?",
+      "o": [
+        "ALT",
+        "AST",
+        "GGT",
+        "ALP"
+      ],
+      "c": 1,
+      "n": 24
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which parameter best monitors progression in chronic liver disease?",
+      "o": [
+        "ALT",
+        "Serum albumin",
+        "Bilirubin",
+        "GGT"
+      ],
+      "c": 1,
+      "n": 25
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which of the following conditions shows an isolated rise in unconjugated bilirubin with normal liver enzymes?",
+      "o": [
+        "Viral hepatitis",
+        "Gilbert’s syndrome",
+        "Cholestasis",
+        "Cirrhosis"
+      ],
+      "c": 1,
+      "n": 26
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which laboratory marker rises earliest in obstructive jaundice?",
+      "o": [
+        "ALT",
+        "ALP",
+        "Bilirubin",
+        "GGT"
+      ],
+      "c": 1,
+      "n": 27
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which LFT result is commonly altered in neonatal jaundice?",
+      "o": [
+        "Increased unconjugated bilirubin",
+        "Increased conjugated bilirubin",
+        "Elevated ALT and AST",
+        "Elevated ALP"
+      ],
+      "c": 0,
+      "n": 28
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which test best indicates hepatic fibrosis and cirrhosis chronically?",
+      "o": [
+        "ALT",
+        "Albumin",
+        "ALP",
+        "Conjugated bilirubin"
+      ],
+      "c": 1,
+      "n": 29
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which enzyme rises first after acute hepatocellular injury?",
+      "o": [
+        "ALT",
+        "AST",
+        "ALP",
+        "LDH"
+      ],
+      "c": 0,
+      "n": 30
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which test helps distinguish conjugated hyperbilirubinemia from unconjugated type?",
+      "o": [
+        "Urine bilirubin test",
+        "Albumin",
+        "ALP",
+        "Serum ammonia"
+      ],
+      "c": 0,
+      "n": 32
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which test best indicates cholestasis due to intrahepatic obstruction?",
+      "o": [
+        "ALT",
+        "GGT",
+        "LDH",
+        "Serum iron"
+      ],
+      "c": 1,
+      "n": 33
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which finding is typical of Crigler–Najjar syndrome type I?",
+      "o": [
+        "Conjugated hyperbilirubinemia",
+        "Unconjugated hyperbilirubinemia with absent UGT enzyme",
+        "Elevated ALP",
+        "Elevated GGT"
+      ],
+      "c": 1,
+      "n": 34
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which test best evaluates the liver’s ability to detoxify ammonia?",
+      "o": [
+        "PT/INR",
+        "Serum albumin",
+        "Serum ammonia",
+        "ALT"
+      ],
+      "c": 2,
+      "n": 35
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "In Gilbert’s syndrome, which LFT abnormality is seen?",
+      "o": [
+        "Mild unconjugated hyperbilirubinemia",
+        "Conjugated hyperbilirubinemia",
+        "Elevated ALP",
+        "Elevated GGT"
+      ],
+      "c": 0,
+      "n": 34
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which test is most useful to differentiate hepatocellular from cholestatic jaundice?",
+      "o": [
+        "Serum bilirubin",
+        "ALT/AST ratio",
+        "ALP and GGT levels",
+        "Albumin"
+      ],
+      "c": 2,
+      "n": 35
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which protein decreases in advanced cirrhosis leading to edema and ascites?",
+      "o": [
+        "Transferrin",
+        "Albumin",
+        "Ferritin",
+        "Ceruloplasmin"
+      ],
+      "c": 1,
+      "n": 36
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which inherited liver disorder presents with conjugated hyperbilirubinemia and dark urine?",
+      "o": [
+        "Gilbert’s syndrome",
+        "Crigler–Najjar syndrome",
+        "Dubin–Johnson syndrome",
+        "Hemolysis"
+      ],
+      "c": 2,
+      "n": 37
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which condition shows decreased serum ceruloplasmin with abnormal LFTs?",
+      "o": [
+        "Hemochromatosis",
+        "Wilson’s disease",
+        "Alcoholic hepatitis",
+        "Viral hepatitis"
+      ],
+      "c": 1,
+      "n": 38
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which serum enzyme is elevated in hepatocellular carcinoma?",
+      "o": [
+        "ALT",
+        "AST",
+        "AFP",
+        "ALP"
+      ],
+      "c": 2,
+      "n": 40
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which marker is more specific to hepatocellular injury than aspartate aminotransferase (AST)?",
+      "o": [
+        "Alkaline phosphatase (ALP)",
+        "Alanine aminotransferase (ALT)",
+        "Gamma-glutamyl transferase (GGT)",
+        "Direct bilirubin"
+      ],
+      "c": 1,
+      "n": 41
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which test best reflects the synthetic capacity of the liver rather than acute hepatocellular damage?",
+      "o": [
+        "Alanine aminotransferase (ALT)",
+        "Total bilirubin",
+        "Serum albumin",
+        "Alkaline phosphatase (ALP)"
+      ],
+      "c": 2,
+      "n": 43
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "A marked elevation in alkaline phosphatase (ALP) accompanied by an elevated gamma-glutamyl transferase (GGT) most strongly points toward:",
+      "o": [
+        "Hemolytic anemia",
+        "Cholestatic or biliary tract disease",
+        "Acute viral hepatitis",
+        "Skeletal muscle injury"
+      ],
+      "c": 1,
+      "n": 44
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "What is the primary function of the liver in the human body?",
+      "o": [
+        "Respiration",
+        "Filtration of blood and metabolism",
+        "Hormone secretion",
+        "Excretion of electrolytes"
+      ],
+      "c": 1,
+      "n": 45
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which of the following is not part of the liver function test panel?",
+      "o": [
+        "Alanine transaminase (ALT)",
+        "Amylase",
+        "Alkaline phosphatase (ALP)",
+        "Bilirubin"
+      ],
+      "c": 1,
+      "n": 46
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which enzyme is most specific to liver injury?",
+      "o": [
+        "ALT",
+        "AST",
+        "ALP",
+        "GGT"
+      ],
+      "c": 0,
+      "n": 47
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "What is the normal reference range for total bilirubin in adults?",
+      "o": [
+        "0.1-1.2 mg/dL",
+        "1.5-2.0 mg/dL",
+        "2.1-3.0 mg/dL",
+        "3.5-5.0 mg/dL"
+      ],
+      "c": 0,
+      "n": 48
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which enzyme is commonly elevated in obstructive jaundice?",
+      "o": [
+        "ALT",
+        "AST",
+        "ALP",
+        "GGT"
+      ],
+      "c": 2,
+      "n": 49
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which of the following is a marker of cholestasis?",
+      "o": [
+        "GGT",
+        "LDH",
+        "ALT",
+        "AST"
+      ],
+      "c": 0,
+      "n": 50
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "What is the primary source of alkaline phosphatase (ALP)?",
+      "o": [
+        "Liver and bones",
+        "Liver and kidneys",
+        "liver and pancreas",
+        "liver and heart"
+      ],
+      "c": 0,
+      "n": 51
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "What does an isolated increase in GGT suggest?",
+      "o": [
+        "Pancreatitis",
+        "Alcoholic liver disease",
+        "Biliary obstruction",
+        "Viral hepatitis"
+      ],
+      "c": 1,
+      "n": 52
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which protein is synthesized exclusively by the liver?",
+      "o": [
+        "Albumin",
+        "Fibrinogen",
+        "Immunoglobulins",
+        "Hemoglobin"
+      ],
+      "c": 0,
+      "n": 53
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "A decrease in serum albumin indicates:",
+      "o": [
+        "Acute liver disease",
+        "Chronic liver disease",
+        "Hemolysis",
+        "Renal failure"
+      ],
+      "c": 1,
+      "n": 54
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Prothrombin time (PT) is prolonged in:",
+      "o": [
+        "Hemolysis",
+        "Liver dysfunction",
+        "Obstructive jaundice",
+        "Viral hepatitis"
+      ],
+      "c": 1,
+      "n": 55
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which test is used to assess the excretory function of the liver?",
+      "o": [
+        "Bilirubin levels",
+        "GGT",
+        "ALT",
+        "LDH"
+      ],
+      "c": 0,
+      "n": 56
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "What does increased unconjugated bilirubin indicate?",
+      "o": [
+        "Hemolysis",
+        "Cirrhosis",
+        "Biliary obstruction",
+        "Hepatitis"
+      ],
+      "c": 0,
+      "n": 57
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "In cirrhosis, which ratio is typically altered?",
+      "o": [
+        "ALT/AST",
+        "ALT/GGT",
+        "AST/ALT",
+        "Total/Direct Bilirubin"
+      ],
+      "c": 2,
+      "n": 58
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which of the following is not a cause of hyperbilirubinemia?",
+      "o": [
+        "Hemolysis",
+        "Biliary obstruction",
+        "Gilbert's syndrome",
+        "Hypothyroidism"
+      ],
+      "c": 3,
+      "n": 59
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which test reflects the liver’s ability to detoxify ammonia?",
+      "o": [
+        "ALT",
+        "Blood ammonia levels",
+        "AST",
+        "Prothrombin time"
+      ],
+      "c": 1,
+      "n": 60
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "What condition is indicated by low levels of serum ceruloplasmin?",
+      "o": [
+        "Hemochromatosis",
+        "Gilbert's syndrome",
+        "Wilson's disease",
+        "Hepatitis B"
+      ],
+      "c": 2,
+      "n": 61
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which test is used to confirm Wilson's disease?",
+      "o": [
+        "Serum ceruloplasmin",
+        "Bilirubin levels",
+        "ALT/AST ratio",
+        "Alkaline phosphatase"
+      ],
+      "c": 0,
+      "n": 62
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "A sharp increase in ALT is a hallmark of:",
+      "o": [
+        "Alcoholic hepatitis",
+        "Viral hepatitis",
+        "Fatty liver disease",
+        "Cirrhosis"
+      ],
+      "c": 1,
+      "n": 63
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which enzyme is often elevated in liver metastasis?",
+      "o": [
+        "ALT",
+        "ALP",
+        "AST",
+        "LDH"
+      ],
+      "c": 1,
+      "n": 64
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "In acute viral hepatitis, the ALT level is typically:",
+      "o": [
+        "< 50 U/L",
+        "> 400 U/L",
+        "Normal",
+        "Slightly increased"
+      ],
+      "c": 1,
+      "n": 65
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which condition shows low albumin and high globulin levels?",
+      "o": [
+        "Cirrhosis",
+        "Hemolysis",
+        "Hepatitis A",
+        "Gallstones"
+      ],
+      "c": 0,
+      "n": 66
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "What is Gilbert's syndrome?",
+      "o": [
+        "Deficiency of glucuronyltransferase enzyme",
+        "Deficiency of albumin synthesis",
+        "Iron overload in liver",
+        "Accumulation of copper"
+      ],
+      "c": 0,
+      "n": 67
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which test is most sensitive for detecting liver fibrosis?",
+      "o": [
+        "Bilirubin",
+        "ALT",
+        "AST/ALT ratio",
+        "FibroScan"
+      ],
+      "c": 3,
+      "n": 68
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "Which substance accumulates in Reye's syndrome?",
+      "o": [
+        "Ammonia",
+        "Bilirubin",
+        "Albumin",
+        "Uric acid"
+      ],
+      "c": 0,
+      "n": 69
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "In obstructive jaundice, which bilirubin fraction is increased?",
+      "o": [
+        "Conjugated bilirubin",
+        "Delta bilirubin",
+        "Unconjugated bilirubin",
+        "Total bilirubin remains normal"
+      ],
+      "c": 0,
+      "n": 70
+    },
+    {
+      "s": "Liver and gastric function tests",
+      "q": "A deficiency in which clotting factor indicates liver dysfunction?",
+      "o": [
+        "Factor V",
+        "Factor IX",
+        "Factor VIII",
+        "Factor X"
+      ],
+      "c": 0,
+      "n": 71
+    },
+    {
       "s": "Biochemistry of kidney",
       "q": "The amino acid producing ammonia in kidney is",
       "o": [
