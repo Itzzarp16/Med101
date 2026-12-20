@@ -50,7 +50,11 @@ const RECAPTCHA_SITE_KEY = import.meta.env.VITE_RECAPTCHA_SITE_KEY || '';
 // VITE_RECAPTCHA_PROVIDER=enterprise in Vercel for those; leave it unset for
 // a classic v3 key. (Using the wrong one leaves the key "not protecting" your
 // site, which is what Google's "Almost there / finish setup" email is about.)
-const RECAPTCHA_ENTERPRISE = (import.meta.env.VITE_RECAPTCHA_PROVIDER || '').toLowerCase() === 'enterprise';
+// Default is Enterprise ("Fraud Defense"): Google's classic reCAPTCHA is
+// deprecated and new keys are created as Enterprise keys, which is also how the
+// web app is registered in Firebase. Set VITE_RECAPTCHA_PROVIDER=v3 only if you
+// ever use an old classic v3 key.
+const RECAPTCHA_ENTERPRISE = (import.meta.env.VITE_RECAPTCHA_PROVIDER || 'enterprise').toLowerCase() !== 'v3';
 
 function recaptchaReachable(siteKey, timeoutMs = 4000) {
   return new Promise((resolve) => {
