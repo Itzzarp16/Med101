@@ -59,7 +59,7 @@ ADMIN_EMAILS = {
     'admin3.med101@gmail.com',
 }
 
-ALLOWED_ORIGINS = {'https://med101.space', 'https://www.med101.space'}
+ALLOWED_ORIGINS = {'https://med101.space', 'https://www.med101.space', 'https://admin.med101.space'}  # admin.med101.space = the admin portal host
 
 FROM_EMAIL = os.environ.get('FROM_EMAIL', 'Med101 Admin <admin@med101.space>')
 REPLY_TO_EMAIL = os.environ.get('REPLY_TO_EMAIL', 'support@med101.space')

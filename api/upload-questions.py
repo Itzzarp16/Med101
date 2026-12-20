@@ -87,7 +87,7 @@ ADMIN_EMAILS = {
     'admin3.med101@gmail.com',
 }
 
-ALLOWED_ORIGINS = {'https://med101.space', 'https://www.med101.space'}
+ALLOWED_ORIGINS = {'https://med101.space', 'https://www.med101.space', 'https://admin.med101.space'}  # admin.med101.space = the admin portal host
 
 Q_PAT = re.compile(r'^(\d+)\.\s+(.*)$')
 OPT_PAT = re.compile(r'^([A-D])\.\s+(.*)$')

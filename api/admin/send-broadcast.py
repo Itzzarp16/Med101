@@ -84,7 +84,7 @@ ADMIN_EMAILS = {
     'admin2.med101@gmail.com',
     'admin3.med101@gmail.com',
 }
-ALLOWED_ORIGINS = {'https://med101.space', 'https://www.med101.space'}
+ALLOWED_ORIGINS = {'https://med101.space', 'https://www.med101.space', 'https://admin.med101.space'}  # admin.med101.space = the admin portal host
 BATCH = 500            # FCM send_each limit
 COOLDOWN_S = 30        # guards against double-taps / accidental repeats
 
