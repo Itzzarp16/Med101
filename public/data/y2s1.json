@@ -465,6 +465,11 @@
       "desc": "",
       "accent": "#f59e0b"
     },
+    "Lower Limb": {
+      "emoji": "🦵",
+      "desc": "",
+      "accent": "#f59e0b"
+    },
     "General Operative Surgery": {
       "emoji": "🔪",
       "desc": "",
@@ -608,6 +613,7 @@
     "Physiology: Metabolism & Thermoregulation": "Physiology (new 1000 questions)",
     "Physiology: Excretion": "Physiology (new 1000 questions)",
     "Upper Limb": "Operative Surgery and Topographical Anatomy",
+    "Lower Limb": "Operative Surgery and Topographical Anatomy",
     "General Operative Surgery": "Operative Surgery and Topographical Anatomy",
     "Head & Face": "Operative Surgery and Topographical Anatomy",
     "Neck": "Operative Surgery and Topographical Anatomy",
@@ -41844,6 +41850,19 @@
     },
     {
       "s": "Upper Limb",
+      "q": "What branches arise from the axillary artery in pectoral triangle?",
+      "o": [
+        "superior thoracic artery",
+        "thoracoacromial artery",
+        "lateral thoracic artery",
+        "subscapular artery",
+        "anterior circumflex humeral artery"
+      ],
+      "c": 1,
+      "n": 7
+    },
+    {
+      "s": "Upper Limb",
       "q": "What are the elements of neurovascular fascicle of the anterior surface of the arm?",
       "o": [
         "axillary artery, nerve and vein",
@@ -42034,6 +42053,110 @@
     },
     {
       "s": "Upper Limb",
+      "q": "What forms of deep whitlow do you know?",
+      "o": [
+        "cutaneous",
+        "subcutaneous",
+        "subungual",
+        "articular",
+        "tendovaginitis"
+      ],
+      "c": 4,
+      "n": 23
+    },
+    {
+      "s": "Lower Limb",
+      "q": "State muscles of the second layer of gluteal region.",
+      "o": [
+        "gluteus medius",
+        "gluteus minimus",
+        "piriformis",
+        "obturator externus",
+        "obturator internus"
+      ],
+      "c": 0,
+      "n": 24
+    },
+    {
+      "s": "Lower Limb",
+      "q": "State muscles of the third layer of gluteal region.",
+      "o": [
+        "gluteus medius",
+        "gluteus minimus",
+        "obturator externus",
+        "obturator internus",
+        "quadratus femoris"
+      ],
+      "c": 1,
+      "n": 25
+    },
+    {
+      "s": "Lower Limb",
+      "q": "By what structures is the muscular lacuna bounded?",
+      "o": [
+        "inguinal ligament",
+        "caxal bone",
+        "pectineal ligament",
+        "iliopectineal arch",
+        "femoral vein"
+      ],
+      "c": 3,
+      "n": 26
+    },
+    {
+      "s": "Lower Limb",
+      "q": "What structures pass through the vasorum lacuna?",
+      "o": [
+        "femoral artery",
+        "femoral nerve",
+        "femoral vein",
+        "lateral cutaneous nerve of the thigh",
+        "iliopsoas muscle"
+      ],
+      "c": 0,
+      "n": 27
+    },
+    {
+      "s": "Lower Limb",
+      "q": "By what structures is the femoral ring bounded?",
+      "o": [
+        "inguinal ligament",
+        "caxal bone",
+        "pectineal ligament",
+        "lacunar ligament",
+        "iliopectineal arch"
+      ],
+      "c": 3,
+      "n": 28
+    },
+    {
+      "s": "Lower Limb",
+      "q": "State the walls of obturator canal.",
+      "o": [
+        "obturator muscles",
+        "obturator groove of horizontal branch of pubic bone",
+        "adductor magnus",
+        "obturator membrane",
+        "vastoadductoria membrane"
+      ],
+      "c": 1,
+      "n": 29
+    },
+    {
+      "s": "Lower Limb",
+      "q": "State lateral ligaments of the ankle joint.",
+      "o": [
+        "deltoid ligament",
+        "anterior talofibular ligament",
+        "posterior talofibular ligament",
+        "calcaneofibular ligament",
+        "interosseus tibiofibular ligament"
+      ],
+      "c": 1,
+      "n": 30
+    },
+    {
+      "s": "Upper Limb",
       "q": "By what muscles is the deep layer of the arm anterior surface presented?",
       "o": [
         "biceps muscle",
@@ -42043,6 +42166,18 @@
       ],
       "c": 3,
       "n": 31
+    },
+    {
+      "s": "Upper Limb",
+      "q": "What muscles by function are situated in posterior compartment of the forearm?",
+      "o": [
+        "flexors",
+        "extensors",
+        "pronators",
+        "supinators"
+      ],
+      "c": 1,
+      "n": 32
     },
     {
       "s": "General Operative Surgery",
@@ -42262,6 +42397,31 @@
       ],
       "c": 2,
       "n": 56
+    },
+    {
+      "s": "General Operative Surgery",
+      "q": "Name the classification of vessels’ sutures according to their circumference.",
+      "o": [
+        "lateral",
+        "manual",
+        "medial",
+        "mechanical",
+        "circular"
+      ],
+      "c": 4,
+      "n": 57
+    },
+    {
+      "s": "General Operative Surgery",
+      "q": "Name the classification of vessels’ sutures according to the approach.",
+      "o": [
+        "lateral",
+        "medial",
+        "mechanical",
+        "circular"
+      ],
+      "c": 0,
+      "n": 58
     },
     {
       "s": "General Operative Surgery",
@@ -42692,6 +42852,18 @@
     },
     {
       "s": "Head & Face",
+      "q": "Facial vein has anastomoses with:",
+      "o": [
+        "superior orbital vein",
+        "inferior orbital vein",
+        "medial meningeal vein",
+        "pterygoid venous plexus"
+      ],
+      "c": 0,
+      "n": 96
+    },
+    {
+      "s": "Head & Face",
       "q": "The retropharyngeal space is located between:",
       "o": [
         "the pharynx and prevertebral fascia",
@@ -42853,6 +43025,18 @@
       ],
       "c": 0,
       "n": 109
+    },
+    {
+      "s": "Head & Face",
+      "q": "How are the trepanations of the skull classified?",
+      "o": [
+        "osteoplastic",
+        "laminectomy",
+        "single-stage",
+        "double-stag"
+      ],
+      "c": 0,
+      "n": 110
     },
     {
       "s": "Head & Face",
@@ -43067,6 +43251,19 @@
     },
     {
       "s": "Neck",
+      "q": "By what nerve is the trachea supplied?",
+      "o": [
+        "phrenic nerve",
+        "glossopharyngeal nerve",
+        "vagus nerve",
+        "recurrent laryngeal nerve",
+        "sympathetic trunk"
+      ],
+      "c": 2,
+      "n": 128
+    },
+    {
+      "s": "Neck",
       "q": "Name the position of the patient in vagosympathetic blockade of the cervical plexus?",
       "o": [
         "lateral recumbent position",
@@ -43176,6 +43373,18 @@
       ],
       "c": 0,
       "n": 137
+    },
+    {
+      "s": "Chest & Mammary Gland",
+      "q": "What structures pass between the medial and lateral crura of the lumbar part of the diaphragm?",
+      "o": [
+        "azygos vein",
+        "hemiazygos vein",
+        "sympathetic trunk",
+        "splanchnic nerves"
+      ],
+      "c": 3,
+      "n": 138
     },
     {
       "s": "Chest & Mammary Gland",
@@ -43326,6 +43535,19 @@
     },
     {
       "s": "Chest & Mammary Gland",
+      "q": "What structures are removed in an extended sectoral resection of the mammary gland?",
+      "o": [
+        "mammary gland",
+        "axillary lymph nodes",
+        "parasternal lymph nodes",
+        "sector of mammary gland",
+        "pectoral muscles"
+      ],
+      "c": 3,
+      "n": 151
+    },
+    {
+      "s": "Chest & Mammary Gland",
       "q": "What structures are removed in simple mastectomy?",
       "o": [
         "mammary gland",
@@ -43336,6 +43558,30 @@
       ],
       "c": 0,
       "n": 152
+    },
+    {
+      "s": "Chest & Mammary Gland",
+      "q": "Name the classification of the rib resection.",
+      "o": [
+        "aperiostal",
+        "supraperiostal",
+        "transperiostal",
+        "subperiostal"
+      ],
+      "c": 3,
+      "n": 153
+    },
+    {
+      "s": "Chest & Mammary Gland",
+      "q": "What is the firs medical assistance at treatment of the pneumothorax?",
+      "o": [
+        "treatment of the pleuropulmonary shock",
+        "active or passive drainage",
+        "pleurocentesis in cases of considerable air accumulating with risk of patients death",
+        "tight wound closure"
+      ],
+      "c": 1,
+      "n": 154
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -44233,6 +44479,19 @@
     },
     {
       "s": "Peritoneal Spaces & Stomach",
+      "q": "What kinds of gastroduodenoanastomoses do you know?",
+      "o": [
+        "by Heineke-Mikulicz",
+        "by Finney",
+        "by Jabuley",
+        "anterior in front of transverse colon",
+        "posterior behind transverse colon"
+      ],
+      "c": 1,
+      "n": 238
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
       "q": "Into what compartments is the abdominal cavity divided?",
       "o": [
         "upper",
@@ -44242,6 +44501,55 @@
       ],
       "c": 0,
       "n": 239
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "In what regions is the greater part of the stomach located?",
+      "o": [
+        "right hypochondrium",
+        "left hypochondrium",
+        "umbilical region",
+        "proper epigastric region"
+      ],
+      "c": 1,
+      "n": 240
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "What arteries are located on lesser stomach curvature?",
+      "o": [
+        "left gastric artery",
+        "left gastroepiploic artery",
+        "right gastroepiploic artery",
+        "right gastric artery"
+      ],
+      "c": 0,
+      "n": 241
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "What arteries are located on greater stomach curvature?",
+      "o": [
+        "left gastric artery",
+        "left gastroepiploic artery",
+        "right gastroepiploic artery",
+        "right gastric artery"
+      ],
+      "c": 1,
+      "n": 242
+    },
+    {
+      "s": "Peritoneal Spaces & Stomach",
+      "q": "What operations on the stomach are called radical?",
+      "o": [
+        "resection of the stomach",
+        "suture of perforated ulcer",
+        "gastrointestinal anastomoses",
+        "gastrectomy",
+        "gastrostomy"
+      ],
+      "c": 0,
+      "n": 243
     },
     {
       "s": "Peritoneal Spaces & Stomach",
@@ -44643,6 +44951,30 @@
       "n": 276
     },
     {
+      "s": "Intestines & Mesenteric Sinuses",
+      "q": "State the venous outflow from the large intestine.",
+      "o": [
+        "superior mesenteric vein",
+        "inferior mesenteric vein",
+        "splenic vein",
+        "inferior vena cava"
+      ],
+      "c": 0,
+      "n": 277
+    },
+    {
+      "s": "Intestines & Mesenteric Sinuses",
+      "q": "What kinds of appendectomy do you know?",
+      "o": [
+        "retroperitoneal",
+        "antegrade",
+        "retrograde",
+        "antecaecal"
+      ],
+      "c": 1,
+      "n": 278
+    },
+    {
       "s": "Liver, Biliary Tract, Pancreas & Spleen",
       "q": "Name the superior boundary of the liver along the right midclavicular line?",
       "o": [
@@ -44800,6 +45132,55 @@
       "n": 293
     },
     {
+      "s": "Liver, Biliary Tract, Pancreas & Spleen",
+      "q": "State main sources of liver blood supply.",
+      "o": [
+        "hepatic artery",
+        "hepatic vein",
+        "portal vein",
+        "superior mesenteric artery"
+      ],
+      "c": 2,
+      "n": 294
+    },
+    {
+      "s": "Liver, Biliary Tract, Pancreas & Spleen",
+      "q": "From fusion of what veins is the portal vein formed?",
+      "o": [
+        "superior mesenteric vein",
+        "inferior mesenteric vein",
+        "hepatic vein",
+        "splenic vein"
+      ],
+      "c": 0,
+      "n": 295
+    },
+    {
+      "s": "Liver, Biliary Tract, Pancreas & Spleen",
+      "q": "What kinds of cholecystectomy do you know?",
+      "o": [
+        "from body",
+        "from tail",
+        "from neck",
+        "from bottom"
+      ],
+      "c": 2,
+      "n": 296
+    },
+    {
+      "s": "Liver, Biliary Tract, Pancreas & Spleen",
+      "q": "What structures are removed in pancreatoduodenal resection?",
+      "o": [
+        "stomach",
+        "duodenum",
+        "jejunum",
+        "head of pancreas",
+        "tail of pancreas"
+      ],
+      "c": 3,
+      "n": 297
+    },
+    {
       "s": "Retroperitoneum, Kidney & Ureter",
       "q": "How much layers of muscles are located in lumbar region?",
       "o": [
@@ -44875,6 +45256,19 @@
       ],
       "c": 1,
       "n": 306
+    },
+    {
+      "s": "Retroperitoneum, Kidney & Ureter",
+      "q": "What does the right ureter cross at level linea terminalis?",
+      "o": [
+        "inferior vena cava",
+        "aorta",
+        "common iliac vein",
+        "common iliac artery",
+        "external iliac artery"
+      ],
+      "c": 4,
+      "n": 307
     },
     {
       "s": "Retroperitoneum, Kidney & Ureter",
@@ -45013,6 +45407,31 @@
       ],
       "c": 1,
       "n": 328
+    },
+    {
+      "s": "Small Pelvis & Rectum",
+      "q": "State the structures which pass through pelvic diaphragm at women.",
+      "o": [
+        "urethra",
+        "vagina",
+        "rectum",
+        "ureters"
+      ],
+      "c": 0,
+      "n": 329
+    },
+    {
+      "s": "Small Pelvis & Rectum",
+      "q": "Name superficial muscles of urogenital region.",
+      "o": [
+        "superficial transverse muscle of perineum",
+        "deep transverse muscle of perineum",
+        "ischiocavernous muscle",
+        "external sphincter muscle of anus",
+        "bulbospongious muscle"
+      ],
+      "c": 4,
+      "n": 330
     },
     {
       "s": "Small Pelvis & Rectum",
@@ -45349,6 +45768,18 @@
       ],
       "c": 2,
       "n": 362
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Where is the heart located?",
+      "o": [
+        "in the anterior mediastinum",
+        "in the posterior mediastinum",
+        "on the border of the anterior and posterior mediastinum",
+        "in the chest cavity, but does not belong in the mediastinum"
+      ],
+      "c": 0,
+      "n": 363
     },
     {
       "s": "Mixed Revision",
@@ -45720,6 +46151,42 @@
     },
     {
       "s": "Mixed Revision",
+      "q": "What structures take part in formation of pelvic diaphragm?",
+      "o": [
+        "elevator muscle of anus and coccygeal muscle, superior and inferior fascia of pelvic diaphragm",
+        "elevator muscle of anus",
+        "elevator muscle of anus and coccygeal muscle"
+      ],
+      "c": 0,
+      "n": 407
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "State the structures which pass through pelvic diaphragm at women.",
+      "o": [
+        "urethra",
+        "vagina",
+        "rectum",
+        "ureters"
+      ],
+      "c": 0,
+      "n": 408
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Name superficial muscles of urogenital region.",
+      "o": [
+        "superficial transverse muscle of perineum",
+        "deep transverse muscle of perineum",
+        "ischiocavernous muscle",
+        "external sphincter muscle of anus",
+        "bulbospongious muscle"
+      ],
+      "c": 4,
+      "n": 409
+    },
+    {
+      "s": "Mixed Revision",
       "q": "What groups of fat spaces in subperitoneal compartment of small pelvis are distinguished?",
       "o": [
         "superficial and deep",
@@ -46041,6 +46508,18 @@
       ],
       "c": 2,
       "n": 437
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "Where is the heart located?",
+      "o": [
+        "in the anterior mediastinum",
+        "in the posterior mediastinum",
+        "on the border of the anterior and posterior mediastinum",
+        "in the chest cavity, but does not belong in the mediastinum"
+      ],
+      "c": 0,
+      "n": 438
     },
     {
       "s": "Mixed Revision",
