@@ -14,8 +14,7 @@
   background: rgba(255, 255, 255, 0.12);
   border: 1px solid rgba(255, 255, 255, 0.22);
   cursor: pointer;
-  transition: background 0.22s, border-color 0.22s, box-shadow 0.22s;
-  backdrop-filter: blur(16px);
+  transition: background 0.16s, border-color 0.16s, box-shadow 0.16s;
   box-shadow: inset 0 1.5px 0 rgba(255, 255, 255, 0.20), inset 0 -1px 0 rgba(0, 0, 0, 0.15);
   -webkit-tap-highlight-color: transparent;
 }
@@ -36,12 +35,16 @@ button.lq:focus-visible { outline: 2px solid var(--cyan, #38bdf8); outline-offse
   border-radius: 50%;
   background: rgba(255, 255, 255, 0.80);
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.30);
-  transform: translateX(0);
-  transition: background 0.22s, box-shadow 0.22s;
-  will-change: transform, border-radius;
+  /* Position and squash use the separate `translate` / `scale` properties and
+     nothing else moves, so the browser runs the whole motion on the GPU: it
+     starts on the tap's own frame and can't stutter when the screen behind
+     is busy re-rendering. */
+  translate: 0 0;
+  transition: translate 0.24s cubic-bezier(0.3, 1.35, 0.5, 1), background 0.16s, box-shadow 0.16s;
+  will-change: translate, scale;
 }
 .lq.on .lq-knob {
-  transform: translateX(20px);
+  translate: 20px 0;
   background: var(--cyan);
   box-shadow: 0 0 12px rgba(var(--cyan-rgb), 0.60), 0 1px 4px rgba(0, 0, 0, 0.20);
 }
@@ -58,27 +61,18 @@ button.lq:focus-visible { outline: 2px solid var(--cyan, #38bdf8); outline-offse
 .lq.lq-set.on { background: var(--green, #22c55e); border-color: transparent; box-shadow: none; }
 .lq.lq-set.on .lq-knob { background: #fff; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35); }
 
-.lq.go-on .lq-knob { animation: lq-go-on 0.75s ease both; }
-.lq.go-off .lq-knob { animation: lq-go-off 0.75s ease both; }
+.lq.go-on .lq-knob,
+.lq.go-off .lq-knob { animation: lq-squash 0.3s ease-out; }
 
-@keyframes lq-go-on {
-  0%   { transform: translateX(0) scale(1, 1); border-radius: 50%; }
-  18%  { transform: translateX(2px) scale(1.12, 0.92); border-radius: 50%; }
-  40%  { transform: translateX(10px) scale(1.55, 0.78) rotate(-8deg); border-radius: 62% 38% 55% 45% / 55% 60% 40% 45%; }
-  62%  { transform: translateX(19px) scale(1.25, 0.9) rotate(6deg); border-radius: 45% 55% 40% 60% / 60% 45% 55% 40%; }
-  80%  { transform: translateX(21px) scale(0.88, 1.08); border-radius: 50%; }
-  100% { transform: translateX(20px) scale(1, 1); border-radius: 50%; }
-}
-@keyframes lq-go-off {
-  0%   { transform: translateX(20px) scale(1, 1); border-radius: 50%; }
-  18%  { transform: translateX(18px) scale(1.12, 0.92); border-radius: 50%; }
-  40%  { transform: translateX(10px) scale(1.55, 0.78) rotate(8deg); border-radius: 62% 38% 55% 45% / 55% 60% 40% 45%; }
-  62%  { transform: translateX(1px) scale(1.25, 0.9) rotate(-6deg); border-radius: 45% 55% 40% 60% / 60% 45% 55% 40%; }
-  80%  { transform: translateX(-1px) scale(0.88, 1.08); border-radius: 50%; }
-  100% { transform: translateX(0) scale(1, 1); border-radius: 50%; }
+/* The liquid stretch: the knob elongates while it travels, then settles. */
+@keyframes lq-squash {
+  0%   { scale: 1 1; }
+  35%  { scale: 1.45 0.82; }
+  70%  { scale: 0.94 1.06; }
+  100% { scale: 1 1; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .lq.go-on .lq-knob, .lq.go-off .lq-knob { animation: none; }
-  .lq-knob { transition: transform 0.15s, background 0.22s, box-shadow 0.22s; }
+  .lq-knob { transition: translate 0.12s, background 0.16s, box-shadow 0.16s; }
 }

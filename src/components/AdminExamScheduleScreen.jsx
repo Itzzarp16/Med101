@@ -26,12 +26,14 @@ export default function AdminExamScheduleScreen({ onBack, hideBack = false }) {
   async function toggleReveal() {
     playTapSound();
     const next = !reveal;
+    if (revealBusy) return;
     setRevealBusy(true); setMsg(null);
+    setReveal(next); // flip instantly; undone below if saving fails
     try {
       await setExamReveal(next);
-      setReveal(next);
       setMsg({ type: 'success', text: next ? 'Exam dates are now visible to students.' : 'Exam dates are hidden from students.' });
     } catch (e) {
+      setReveal(!next);
       setMsg({ type: 'error', text: e.message || String(e) });
     } finally { setRevealBusy(false); }
   }
@@ -105,7 +107,7 @@ export default function AdminExamScheduleScreen({ onBack, hideBack = false }) {
               {reveal ? 'On: students can see the countdown and exam dates.' : 'Off: students cannot see any exam dates.'}
             </div>
           </div>
-          <LiquidSwitch on={reveal} onClick={toggleReveal} disabled={revealBusy} label="Reveal exam dates" />
+          <LiquidSwitch on={reveal} onClick={toggleReveal} label="Reveal exam dates" />
         </div>
       </div>
 

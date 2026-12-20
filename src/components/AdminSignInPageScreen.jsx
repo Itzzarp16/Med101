@@ -21,15 +21,18 @@ export default function AdminSignInPageScreen() {
   ), []);
 
   async function toggle() {
+    if (busy || enabled === null) return;
     const next = !enabled;
     setBusy(true);
     setMsg(null);
+    setEnabled(next); // flip instantly; undone below if saving fails
     try {
       await setDoc(doc(db, 'config', 'authHandoff'), { enabled: next, updatedAt: serverTimestamp() }, { merge: true });
       setMsg({ type: 'success', text: next
         ? 'Turned on. Students now sign in on auth.med101.space (can take a few seconds to apply).'
         : 'Turned off. Students sign in on med101.space again.' });
     } catch (e) {
+      setEnabled(!next);
       setMsg({ type: 'error', text: `Couldn't save: ${e.message || e}` });
     } finally { setBusy(false); }
   }
@@ -49,7 +52,7 @@ export default function AdminSignInPageScreen() {
                 : 'OFF - Students sign in on med101.space (the normal screen).'}
             </div>
           </div>
-          <LiquidSwitch on={!!enabled} onClick={busy || enabled === null ? undefined : toggle} disabled={busy || enabled === null} label="Sign in on auth.med101.space" />
+          <LiquidSwitch on={!!enabled} onClick={enabled === null ? undefined : toggle} disabled={enabled === null} label="Sign in on auth.med101.space" />
         </label>
         {msg && <div className={`auth-msg ${msg.type}`} style={{ display: 'block', marginTop: 10 }}>{msg.text}</div>}
       </div>

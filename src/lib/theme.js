@@ -26,34 +26,13 @@ function apply(theme) {
   if (meta) meta.setAttribute('content', theme === 'light' ? '#e9edf3' : '#050505');
 }
 
-// Switching themes cross-fades instead of flipping: the new theme fades in
-// over the old one. Uses the View Transitions API where available; other
-// browsers get a short colour transition instead. People who ask for reduced
-// motion get the instant switch.
+// The switch itself flips first (React commits it right away); the theme is
+// applied on the very next frame so the knob never waits on a page-wide repaint.
+// No cross-fade: the old full-page fade (View Transitions) froze the screen,
+// switch included, until it finished, which felt like lag.
 export function setTheme(theme) {
   localStorage.setItem(KEY, theme === 'light' ? 'light' : 'dark');
-
-  const root = document.documentElement;
-  const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
-  if (reduced) { apply(theme); return; }
-
-  if (typeof document.startViewTransition === 'function') {
-    root.setAttribute('data-vt-theme', '');
-    try {
-      const t = document.startViewTransition(() => apply(theme));
-      t.ready.catch(() => {});
-      t.updateCallbackDone.catch(() => {});
-      t.finished.catch(() => {}).finally(() => root.removeAttribute('data-vt-theme'));
-    } catch {
-      root.removeAttribute('data-vt-theme');
-      apply(theme);
-    }
-    return;
-  }
-
-  root.classList.add('theme-fading');
-  apply(theme);
-  setTimeout(() => root.classList.remove('theme-fading'), 450);
+  requestAnimationFrame(() => apply(theme));
 }
 
 // Call once on app boot so a saved preference sticks across reloads

@@ -86,7 +86,7 @@ export default function AdminBackupScreen() {
             {!status ? 'Loading…' : status.autoEnabled ? 'ON: emailed every day at 09:30.' : 'OFF: nothing is emailed automatically. "Back up now" still works.'}
           </div>
         </div>
-        <LiquidSwitch on={!!status?.autoEnabled} onClick={handleToggleAuto} disabled={!status || toggling} label="Automatic daily backup" />
+        <LiquidSwitch on={!!status?.autoEnabled} onClick={handleToggleAuto} disabled={!status} label="Automatic daily backup" />
       </div>
 
       <div className="glass std-card">

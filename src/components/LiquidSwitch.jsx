@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import './LiquidSwitch.css';
 
 // The app's switch, in the app's own colours, with a liquid knob: it stretches
@@ -13,11 +13,12 @@ export default function LiquidSwitch({ on, onClick, disabled, label, variant, cl
   const prev = useRef(!!on);
   const [anim, setAnim] = useState('');
 
-  useEffect(() => {
+  // Layout effect: the squash starts in the same frame as the flip, not one later.
+  useLayoutEffect(() => {
     if (prev.current === !!on) return undefined;
     prev.current = !!on;
     setAnim(on ? 'go-on' : 'go-off');
-    const t = setTimeout(() => setAnim(''), 800);
+    const t = setTimeout(() => setAnim(''), 340);
     return () => clearTimeout(t);
   }, [on]);
 
