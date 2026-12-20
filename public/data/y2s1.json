@@ -41777,7 +41777,8 @@
         "serratus anterior muscle",
         "humerus, coracobrachialis and short head of the biceps"
       ],
-      "c": 0
+      "c": 0,
+      "n": 1
     },
     {
       "s": "Upper Limb",
@@ -41788,7 +41789,8 @@
         "serratus anterior muscle",
         "humerus, coracobrachialis and short head of the biceps"
       ],
-      "c": 1
+      "c": 1,
+      "n": 2
     },
     {
       "s": "Upper Limb",
@@ -41799,7 +41801,8 @@
         "vein lies lower and medially",
         "vein lies lower and laterally"
       ],
-      "c": 2
+      "c": 2,
+      "n": 3
     },
     {
       "s": "Upper Limb",
@@ -41810,7 +41813,8 @@
         "plexus lies lower and medially",
         "plexus lies lower and laterally"
       ],
-      "c": 0
+      "c": 0,
+      "n": 4
     },
     {
       "s": "Upper Limb",
@@ -41822,7 +41826,8 @@
         "ulnar nerve",
         "medial cutaneous nerve of arm"
       ],
-      "c": 1
+      "c": 1,
+      "n": 5
     },
     {
       "s": "Upper Limb",
@@ -41834,7 +41839,8 @@
         "anterior circumflex humeral vessels",
         "posterior circumflex humeral vessels"
       ],
-      "c": 2
+      "c": 2,
+      "n": 6
     },
     {
       "s": "Upper Limb",
@@ -41846,7 +41852,8 @@
         "ulnar artery, vein and nerve",
         "brachial artery, vein and median nerve"
       ],
-      "c": 4
+      "c": 4,
+      "n": 8
     },
     {
       "s": "Upper Limb",
@@ -41858,7 +41865,8 @@
         "ulnar artery, vein and nerve",
         "brachial artery, vein and median nerve"
       ],
-      "c": 1
+      "c": 1,
+      "n": 9
     },
     {
       "s": "Upper Limb",
@@ -41869,7 +41877,8 @@
         "nerve is located in front of the artery",
         "nerve is located behind the artery"
       ],
-      "c": 0
+      "c": 0,
+      "n": 10
     },
     {
       "s": "Upper Limb",
@@ -41880,7 +41889,8 @@
         "nerve is located in front of the artery",
         "nerve is located behind the artery"
       ],
-      "c": 1
+      "c": 1,
+      "n": 11
     },
     {
       "s": "Upper Limb",
@@ -41891,7 +41901,8 @@
         "coracobrachialis and brachialis muscles",
         "biceps and brachialis muscles"
       ],
-      "c": 3
+      "c": 3,
+      "n": 12
     },
     {
       "s": "Upper Limb",
@@ -41902,7 +41913,8 @@
         "superficial and deep",
         "superior and inferior"
       ],
-      "c": 2
+      "c": 2,
+      "n": 13
     },
     {
       "s": "Upper Limb",
@@ -41914,7 +41926,8 @@
         "four",
         "five"
       ],
-      "c": 2
+      "c": 2,
+      "n": 14
     },
     {
       "s": "Upper Limb",
@@ -41926,7 +41939,8 @@
         "four",
         "five"
       ],
-      "c": 3
+      "c": 3,
+      "n": 15
     },
     {
       "s": "Upper Limb",
@@ -41937,7 +41951,8 @@
         "third and fourth",
         "fourth and fifth"
       ],
-      "c": 1
+      "c": 1,
+      "n": 16
     },
     {
       "s": "Upper Limb",
@@ -41949,7 +41964,8 @@
         "posterior interosseus artery, vein and deep branch of the radial nerve",
         "anterior interosseus artery, vein and nerve"
       ],
-      "c": 3
+      "c": 3,
+      "n": 17
     },
     {
       "s": "Upper Limb",
@@ -41961,7 +41977,8 @@
         "four",
         "five"
       ],
-      "c": 3
+      "c": 3,
+      "n": 18
     },
     {
       "s": "Upper Limb",
@@ -41973,7 +41990,8 @@
         "radial vessels and nerve:",
         "tendon of flexor carpi radialis"
       ],
-      "c": 4
+      "c": 4,
+      "n": 19
     },
     {
       "s": "Upper Limb",
@@ -41985,7 +42003,8 @@
         "radial vessels and nerve:",
         "tendon of flexor pollicis longus"
       ],
-      "c": 1
+      "c": 1,
+      "n": 20
     },
     {
       "s": "Upper Limb",
@@ -41997,7 +42016,8 @@
         "four",
         "five"
       ],
-      "c": 2
+      "c": 2,
+      "n": 21
     },
     {
       "s": "Upper Limb",
@@ -42009,7 +42029,8 @@
         "five",
         "six"
       ],
-      "c": 4
+      "c": 4,
+      "n": 22
     },
     {
       "s": "Upper Limb",
@@ -42020,7 +42041,8 @@
         "coracobrachialis",
         "brachialis"
       ],
-      "c": 3
+      "c": 3,
+      "n": 31
     },
     {
       "s": "General Operative Surgery",
@@ -42032,7 +42054,8 @@
         "not more than 5 hour",
         "not more than 4 hour"
       ],
-      "c": 0
+      "c": 0,
+      "n": 33
     },
     {
       "s": "General Operative Surgery",
@@ -42044,7 +42067,8 @@
         "not more than 5 hour",
         "not more than 4 hour"
       ],
-      "c": 1
+      "c": 1,
+      "n": 41
     },
     {
       "s": "General Operative Surgery",
@@ -42056,7 +42080,8 @@
         "to the lateral side of the humeral bone",
         "to the clavicle"
       ],
-      "c": 2
+      "c": 2,
+      "n": 42
     },
     {
       "s": "General Operative Surgery",
@@ -42068,7 +42093,8 @@
         "to the lateral side of the humeral bone",
         "to the clavicle"
       ],
-      "c": 0
+      "c": 0,
+      "n": 43
     },
     {
       "s": "General Operative Surgery",
@@ -42080,7 +42106,8 @@
         "four",
         "five"
       ],
-      "c": 1
+      "c": 1,
+      "n": 44
     },
     {
       "s": "General Operative Surgery",
@@ -42092,7 +42119,8 @@
         "proximally up to subscapular artery",
         "distally to the deep brachial artery"
       ],
-      "c": 3
+      "c": 3,
+      "n": 45
     },
     {
       "s": "General Operative Surgery",
@@ -42104,7 +42132,8 @@
         "Schmieden",
         "Carrel"
       ],
-      "c": 4
+      "c": 4,
+      "n": 46
     },
     {
       "s": "General Operative Surgery",
@@ -42116,7 +42145,8 @@
         "by Kockett",
         "by Narate"
       ],
-      "c": 2
+      "c": 2,
+      "n": 47
     },
     {
       "s": "General Operative Surgery",
@@ -42128,7 +42158,8 @@
         "by Kockett",
         "by Linthon"
       ],
-      "c": 4
+      "c": 4,
+      "n": 48
     },
     {
       "s": "General Operative Surgery",
@@ -42139,7 +42170,8 @@
         "hypertrophic",
         "heterogeneous"
       ],
-      "c": 1
+      "c": 1,
+      "n": 49
     },
     {
       "s": "General Operative Surgery",
@@ -42151,7 +42183,8 @@
         "5 mm",
         "should not be diastasis"
       ],
-      "c": 4
+      "c": 4,
+      "n": 50
     },
     {
       "s": "General Operative Surgery",
@@ -42163,7 +42196,8 @@
         "arthrodesis",
         "arthroplasty"
       ],
-      "c": 0
+      "c": 0,
+      "n": 51
     },
     {
       "s": "General Operative Surgery",
@@ -42175,7 +42209,8 @@
         "arthrodesis",
         "arthroplasty"
       ],
-      "c": 1
+      "c": 1,
+      "n": 52
     },
     {
       "s": "General Operative Surgery",
@@ -42187,7 +42222,8 @@
         "arthrodesis",
         "arthroplasty"
       ],
-      "c": 2
+      "c": 2,
+      "n": 53
     },
     {
       "s": "General Operative Surgery",
@@ -42198,7 +42234,8 @@
         "site of muscle section",
         "site of nerves and vessels section"
       ],
-      "c": 0
+      "c": 0,
+      "n": 54
     },
     {
       "s": "General Operative Surgery",
@@ -42210,7 +42247,8 @@
         "four",
         "five"
       ],
-      "c": 1
+      "c": 1,
+      "n": 55
     },
     {
       "s": "General Operative Surgery",
@@ -42222,7 +42260,8 @@
         "4-5 cm",
         "4-5 mm"
       ],
-      "c": 2
+      "c": 2,
+      "n": 56
     },
     {
       "s": "General Operative Surgery",
@@ -42233,7 +42272,8 @@
         "open",
         "oblique"
       ],
-      "c": 0
+      "c": 0,
+      "n": 59
     },
     {
       "s": "Head & Face",
@@ -42244,7 +42284,8 @@
         "through angle of mouth, zygomatic arch, external acoustic meatus",
         "through nose bridge, wing of nose, upper edge of eye-pit, zygomatic arch, external acoustic meatus"
       ],
-      "c": 1
+      "c": 1,
+      "n": 61
     },
     {
       "s": "Head & Face",
@@ -42255,7 +42296,8 @@
         "along the lower nuchal line",
         "along the superior temporal line"
       ],
-      "c": 3
+      "c": 3,
+      "n": 62
     },
     {
       "s": "Head & Face",
@@ -42266,7 +42308,8 @@
         "skin, subcutaneous fat, galea aponeurotica, subaponeurotic fat, periosteum, subperiosteal fat, bone",
         "skin, subcutaneous fat, galea aponeurotica, subperiosteal fat, periosteum, subaponeurotic fat, bone"
       ],
-      "c": 2
+      "c": 2,
+      "n": 63
     },
     {
       "s": "Head & Face",
@@ -42277,7 +42320,8 @@
         "all soft tissues and periosteum",
         "all soft tissues of the frontoparietooccipital region and fragments of bones of the skull fornix"
       ],
-      "c": 1
+      "c": 1,
+      "n": 64
     },
     {
       "s": "Head & Face",
@@ -42288,7 +42332,8 @@
         "it has diffuse character and freely moves in limits of the frontoparietooccipital region",
         "it is freely distributed into subcutaneous fat of the temporal region and region of the face"
       ],
-      "c": 0
+      "c": 0,
+      "n": 65
     },
     {
       "s": "Head & Face",
@@ -42299,7 +42344,8 @@
         "it has diffuse character and freely moves in limits of the frontoparietooccipital region",
         "it is freely distributed into subcutaneous fat of the temporal region and region of the face"
       ],
-      "c": 1
+      "c": 1,
+      "n": 66
     },
     {
       "s": "Head & Face",
@@ -42310,7 +42356,8 @@
         "it has diffuse character and freely moves in limits of the frontoparietooccipital region",
         "it is freely distributed into subcutaneous fat of the temporal region and region of the face"
       ],
-      "c": 2
+      "c": 2,
+      "n": 67
     },
     {
       "s": "Head & Face",
@@ -42321,7 +42368,8 @@
         "three layers",
         "four layer"
       ],
-      "c": 2
+      "c": 2,
+      "n": 68
     },
     {
       "s": "Head & Face",
@@ -42332,7 +42380,8 @@
         "big lumen of vessels",
         "none of these features"
       ],
-      "c": 0
+      "c": 0,
+      "n": 69
     },
     {
       "s": "Head & Face",
@@ -42343,7 +42392,8 @@
         "lymph vessels",
         "arteries and veins"
       ],
-      "c": 1
+      "c": 1,
+      "n": 70
     },
     {
       "s": "Head & Face",
@@ -42353,7 +42403,8 @@
         "superficial and brain veins",
         "superficial veins and venous sinuses"
       ],
-      "c": 2
+      "c": 2,
+      "n": 71
     },
     {
       "s": "Head & Face",
@@ -42363,7 +42414,8 @@
         "skin, subcutaneous fat, superficial fascia, galea aponeurotica, subaponeurotic fat, temporal muscle, periosteum, subperiosteal fat, bone",
         "skin, subcutaneous fat, superficial fascia, temporal fascia, interaponeurotic fat, subaponeurotic fat, temporal muscle, osteomuscular space, periosteum, bone"
       ],
-      "c": 2
+      "c": 2,
+      "n": 72
     },
     {
       "s": "Head & Face",
@@ -42374,7 +42426,8 @@
         "three",
         "four"
       ],
-      "c": 2
+      "c": 2,
+      "n": 73
     },
     {
       "s": "Head & Face",
@@ -42385,7 +42438,8 @@
         "between the temporal fascia and temporal muscle",
         "between the temporal muscle and periosteum"
       ],
-      "c": 0
+      "c": 0,
+      "n": 74
     },
     {
       "s": "Head & Face",
@@ -42396,7 +42450,8 @@
         "between the temporal fascia and temporal muscle",
         "between the temporal muscle and periosteum"
       ],
-      "c": 2
+      "c": 2,
+      "n": 75
     },
     {
       "s": "Head & Face",
@@ -42407,7 +42462,8 @@
         "deep temporal artery",
         "occipital artery"
       ],
-      "c": 0
+      "c": 0,
+      "n": 76
     },
     {
       "s": "Head & Face",
@@ -42419,7 +42475,8 @@
         "through the middle of the head of mandible",
         "through the posterior edge of the base of mastoid process"
       ],
-      "c": 2
+      "c": 2,
+      "n": 77
     },
     {
       "s": "Head & Face",
@@ -42431,7 +42488,8 @@
         "through the middle of the head of mandible",
         "through the posterior edge of the base of mastoid process"
       ],
-      "c": 1
+      "c": 1,
+      "n": 78
     },
     {
       "s": "Head & Face",
@@ -42443,7 +42501,8 @@
         "on crossing of median vertical and superior horizontal lines",
         "on crossing of median vertical and inferior horizontal lines"
       ],
-      "c": 1
+      "c": 1,
+      "n": 79
     },
     {
       "s": "Head & Face",
@@ -42455,7 +42514,8 @@
         "on crossing of median vertical and superior horizontal lines",
         "on crossing of median vertical and inferior horizontal lines"
       ],
-      "c": 0
+      "c": 0,
+      "n": 80
     },
     {
       "s": "Head & Face",
@@ -42467,7 +42527,8 @@
         "on crossing of median vertical and superior horizontal lines",
         "on crossing of median vertical and inferior horizontal lines"
       ],
-      "c": 2
+      "c": 2,
+      "n": 81
     },
     {
       "s": "Head & Face",
@@ -42479,7 +42540,8 @@
         "maxillar nerve",
         "middle meningeal artery"
       ],
-      "c": 4
+      "c": 4,
+      "n": 82
     },
     {
       "s": "Head & Face",
@@ -42491,7 +42553,8 @@
         "maxillar nerve",
         "middle meningeal artery"
       ],
-      "c": 3
+      "c": 3,
+      "n": 83
     },
     {
       "s": "Head & Face",
@@ -42503,7 +42566,8 @@
         "maxillar nerve",
         "middle meningeal artery"
       ],
-      "c": 1
+      "c": 1,
+      "n": 84
     },
     {
       "s": "Head & Face",
@@ -42514,7 +42578,8 @@
         "lymph",
         "liquor"
       ],
-      "c": 3
+      "c": 3,
+      "n": 86
     },
     {
       "s": "Head & Face",
@@ -42525,7 +42590,8 @@
         "lymph",
         "liquor"
       ],
-      "c": 0
+      "c": 0,
+      "n": 87
     },
     {
       "s": "Head & Face",
@@ -42536,7 +42602,8 @@
         "in epiarachnoid space",
         "in subaponeurotic space"
       ],
-      "c": 0
+      "c": 0,
+      "n": 88
     },
     {
       "s": "Head & Face",
@@ -42547,7 +42614,8 @@
         "through angle of mouth, zygomatic arch, external acoustic meatus",
         "through nose bridge, wing of nose, upper edge of eye-pit, zygomatic arch, external acoustic meatus"
       ],
-      "c": 0
+      "c": 0,
+      "n": 89
     },
     {
       "s": "Head & Face",
@@ -42558,7 +42626,8 @@
         "under superficial fascia",
         "under deep fascia"
       ],
-      "c": 1
+      "c": 1,
+      "n": 90
     },
     {
       "s": "Head & Face",
@@ -42568,7 +42637,8 @@
         "the superficial fascia",
         "the deep fascia"
       ],
-      "c": 0
+      "c": 0,
+      "n": 91
     },
     {
       "s": "Head & Face",
@@ -42580,7 +42650,8 @@
         "greater occipital nerve",
         "great auricular nerve"
       ],
-      "c": 1
+      "c": 1,
+      "n": 92
     },
     {
       "s": "Head & Face",
@@ -42591,7 +42662,8 @@
         "parotidomasseteric fascia",
         "second fascia of the neck"
       ],
-      "c": 2
+      "c": 2,
+      "n": 93
     },
     {
       "s": "Head & Face",
@@ -42603,7 +42675,8 @@
         "from the base of ear hircus up to a wing of nose",
         "from a corner of the jaw to a corner of the mouth"
       ],
-      "c": 2
+      "c": 2,
+      "n": 94
     },
     {
       "s": "Head & Face",
@@ -42614,7 +42687,8 @@
         "anterior jugular vein",
         "inferior cava vein"
       ],
-      "c": 1
+      "c": 1,
+      "n": 95
     },
     {
       "s": "Head & Face",
@@ -42625,7 +42699,8 @@
         "the pharynx and endocervical fascia",
         "the larynx and endocervical fascia"
       ],
-      "c": 0
+      "c": 0,
+      "n": 97
     },
     {
       "s": "Head & Face",
@@ -42637,7 +42712,8 @@
         "the wound is dissected crosswisely",
         "choice of a direction has no importance"
       ],
-      "c": 2
+      "c": 2,
+      "n": 98
     },
     {
       "s": "Head & Face",
@@ -42649,7 +42725,8 @@
         "horseshoe",
         "the form has no importance"
       ],
-      "c": 1
+      "c": 1,
+      "n": 99
     },
     {
       "s": "Head & Face",
@@ -42661,7 +42738,8 @@
         "fragment is saved at not penetrating wound of the head",
         "tactics depends on experience of the surgeon"
       ],
-      "c": 1
+      "c": 1,
+      "n": 100
     },
     {
       "s": "Head & Face",
@@ -42672,7 +42750,8 @@
         "use of pins",
         "rubbing-in wax paste"
       ],
-      "c": 3
+      "c": 3,
+      "n": 101
     },
     {
       "s": "Head & Face",
@@ -42684,7 +42763,8 @@
         "connected with the damage of pia mater",
         "are determined by gaping of a wound"
       ],
-      "c": 2
+      "c": 2,
+      "n": 102
     },
     {
       "s": "Head & Face",
@@ -42696,7 +42776,8 @@
         "diploe",
         "the rule is absent"
       ],
-      "c": 2
+      "c": 2,
+      "n": 103
     },
     {
       "s": "Head & Face",
@@ -42708,7 +42789,8 @@
         "single-stage",
         "double-stag"
       ],
-      "c": 0
+      "c": 0,
+      "n": 104
     },
     {
       "s": "Head & Face",
@@ -42719,7 +42801,8 @@
         "vertically, 1 cm anteriorly from the ear hircus",
         "arcuate incision"
       ],
-      "c": 1
+      "c": 1,
+      "n": 105
     },
     {
       "s": "Head & Face",
@@ -42731,7 +42814,8 @@
         "on the middle of the body of the lower jaw at superior edge of masseter muscle",
         "1 cm lower than the middle of zygomatic arch"
       ],
-      "c": 3
+      "c": 3,
+      "n": 106
     },
     {
       "s": "Head & Face",
@@ -42742,7 +42826,8 @@
         "puncture of the joint",
         "trepanation of the mastoid process"
       ],
-      "c": 3
+      "c": 3,
+      "n": 107
     },
     {
       "s": "Head & Face",
@@ -42754,7 +42839,8 @@
         "in the middle of the mastoid process",
         "in the projection of the triangle Shipo"
       ],
-      "c": 4
+      "c": 4,
+      "n": 108
     },
     {
       "s": "Head & Face",
@@ -42765,7 +42851,8 @@
         "by the finger",
         "by the medical saw"
       ],
-      "c": 0
+      "c": 0,
+      "n": 109
     },
     {
       "s": "Head & Face",
@@ -42776,7 +42863,8 @@
         "through the nose bridge, upper edge of eye-pit, zygomatic arch, external acoustic meatus",
         "through the angle of mouth, zygomatic arch, external acoustic meatus"
       ],
-      "c": 0
+      "c": 0,
+      "n": 111
     },
     {
       "s": "Head & Face",
@@ -42787,7 +42875,8 @@
         "through the nose bridge, upper edge of eye-pit, zygomatic arch, external acoustic meatus",
         "through the angle of mouth, zygomatic arch, external acoustic meatus"
       ],
-      "c": 1
+      "c": 1,
+      "n": 112
     },
     {
       "s": "Neck",
@@ -42799,7 +42888,8 @@
         "4",
         "5"
       ],
-      "c": 4
+      "c": 4,
+      "n": 113
     },
     {
       "s": "Neck",
@@ -42811,7 +42901,8 @@
         "platysma muscle",
         "sternohyoid muscle"
       ],
-      "c": 3
+      "c": 3,
+      "n": 114
     },
     {
       "s": "Neck",
@@ -42823,7 +42914,8 @@
         "by the upper edge of the thyroid cartilage 1 cm outside",
         "from the point in the middle of distance between the angle of lower jaw and mastoid process to sternoclavicular joint"
       ],
-      "c": 2
+      "c": 2,
+      "n": 115
     },
     {
       "s": "Neck",
@@ -42835,7 +42927,8 @@
         "by the upper edge of the thyroid cartilage 1 cm outside",
         "from the point in the middle of distance between the angle of lower jaw and mastoid process to sternoclavicular joint"
       ],
-      "c": 1
+      "c": 1,
+      "n": 116
     },
     {
       "s": "Neck",
@@ -42847,7 +42940,8 @@
         "by the upper edge of the thyroid cartilage 1 cm outside",
         "from the point in the middle of distance between the angle of lower jaw and mastoid process to sternoclavicular joint"
       ],
-      "c": 3
+      "c": 3,
+      "n": 117
     },
     {
       "s": "Neck",
@@ -42859,7 +42953,8 @@
         "by the upper edge of the thyroid cartilage 1 cm outside",
         "from the point in the middle of distance between the angle of lower jaw and mastoid process to sternoclavicular joint"
       ],
-      "c": 4
+      "c": 4,
+      "n": 118
     },
     {
       "s": "Neck",
@@ -42870,7 +42965,8 @@
         "scapular region",
         "axillary region"
       ],
-      "c": 0
+      "c": 0,
+      "n": 119
     },
     {
       "s": "Neck",
@@ -42881,7 +42977,8 @@
         "scapular region",
         "axillary region"
       ],
-      "c": 1
+      "c": 1,
+      "n": 120
     },
     {
       "s": "Neck",
@@ -42893,7 +42990,8 @@
         "anterior jugular vein",
         "sympathetic trunk"
       ],
-      "c": 2
+      "c": 2,
+      "n": 121
     },
     {
       "s": "Neck",
@@ -42904,7 +43002,8 @@
         "lingual artery",
         "lymph nodes"
       ],
-      "c": 3
+      "c": 3,
+      "n": 122
     },
     {
       "s": "Neck",
@@ -42915,7 +43014,8 @@
         "from C4 to the lower edge of C6 vertebra",
         "from the lower edge of C6 to Th11 vertebra"
       ],
-      "c": 2
+      "c": 2,
+      "n": 123
     },
     {
       "s": "Neck",
@@ -42926,7 +43026,8 @@
         "from C4 to the lower edge of C6 vertebra",
         "from the lower edge of C6 to Th11 vertebra"
       ],
-      "c": 3
+      "c": 3,
+      "n": 124
     },
     {
       "s": "Neck",
@@ -42937,7 +43038,8 @@
         "from C4 to the lower edge of C6 vertebra",
         "from the lower edge of C6 to Th11 vertebra"
       ],
-      "c": 1
+      "c": 1,
+      "n": 125
     },
     {
       "s": "Neck",
@@ -42948,7 +43050,8 @@
         "from C4 to the lower edge of C6 vertebra",
         "from the lower edge of C6 to Th11 vertebra"
       ],
-      "c": 0
+      "c": 0,
+      "n": 126
     },
     {
       "s": "Neck",
@@ -42959,7 +43062,8 @@
         "ascending pharyngeal arteries",
         "facial artery"
       ],
-      "c": 1
+      "c": 1,
+      "n": 127
     },
     {
       "s": "Neck",
@@ -42970,7 +43074,8 @@
         "supine position with head rotation into opposite side from place of injection",
         "sitting position with head rotation into side of injection"
       ],
-      "c": 2
+      "c": 2,
+      "n": 129
     },
     {
       "s": "Neck",
@@ -42981,7 +43086,8 @@
         "on crossing of posterior edge of sternocleidomastoid muscle with external jugular vein",
         "on crossing of posterior edge of sternocleidomastoid muscle with internal jugular vein"
       ],
-      "c": 2
+      "c": 2,
+      "n": 130
     },
     {
       "s": "Neck",
@@ -42992,7 +43098,8 @@
         "section of trachea over the cricoid cartilage",
         "section of trachea over the hyoid bone"
       ],
-      "c": 1
+      "c": 1,
+      "n": 131
     },
     {
       "s": "Neck",
@@ -43004,7 +43111,8 @@
         "impar venous plexus of thyroid gland",
         "ima thyroid artery"
       ],
-      "c": 0
+      "c": 0,
+      "n": 132
     },
     {
       "s": "Neck",
@@ -43015,7 +43123,8 @@
         "2 cm up to jugular incisure of sternum",
         "along the anterior edge of sternoclaidomastoid muscle"
       ],
-      "c": 3
+      "c": 3,
+      "n": 133
     },
     {
       "s": "Neck",
@@ -43026,7 +43135,8 @@
         "1-1.5 cm. indent from carotid bifurcation",
         "nearby carotid bifurcation"
       ],
-      "c": 1
+      "c": 1,
+      "n": 134
     },
     {
       "s": "Neck",
@@ -43038,7 +43148,8 @@
         "carotid",
         "omotracheal"
       ],
-      "c": 0
+      "c": 0,
+      "n": 135
     },
     {
       "s": "Chest & Mammary Gland",
@@ -43050,7 +43161,8 @@
         "pectoral fascia",
         "superficial fascia"
       ],
-      "c": 4
+      "c": 4,
+      "n": 136
     },
     {
       "s": "Chest & Mammary Gland",
@@ -43062,7 +43174,8 @@
         "infraclavicular lymph nodes",
         "lymph nodes of abdominal cavity"
       ],
-      "c": 0
+      "c": 0,
+      "n": 137
     },
     {
       "s": "Chest & Mammary Gland",
@@ -43074,7 +43187,8 @@
         "vein, nerve, artery",
         "artery; nerve; vein"
       ],
-      "c": 1
+      "c": 1,
+      "n": 139
     },
     {
       "s": "Chest & Mammary Gland",
@@ -43085,7 +43199,8 @@
         "bronchus, artery, vein",
         "vein, bronchus, artery"
       ],
-      "c": 0
+      "c": 0,
+      "n": 140
     },
     {
       "s": "Chest & Mammary Gland",
@@ -43096,7 +43211,8 @@
         "bronchus, artery, vein",
         "vein, bronchus, artery"
       ],
-      "c": 2
+      "c": 2,
+      "n": 141
     },
     {
       "s": "Chest & Mammary Gland",
@@ -43107,7 +43223,8 @@
         "10",
         "11"
       ],
-      "c": 2
+      "c": 2,
+      "n": 142
     },
     {
       "s": "Chest & Mammary Gland",
@@ -43118,7 +43235,8 @@
         "paraareolar incision",
         "transverse incision"
       ],
-      "c": 1
+      "c": 1,
+      "n": 143
     },
     {
       "s": "Chest & Mammary Gland",
@@ -43129,7 +43247,8 @@
         "paraareolar incision",
         "transverse incision"
       ],
-      "c": 0
+      "c": 0,
+      "n": 144
     },
     {
       "s": "Chest & Mammary Gland",
@@ -43140,7 +43259,8 @@
         "in VII-VIII intercostal spaces between medial clavicular and anterior axillary lines",
         "in VII-VIII intercostal spaces between scapular and posterior axillary lines"
       ],
-      "c": 3
+      "c": 3,
+      "n": 145
     },
     {
       "s": "Chest & Mammary Gland",
@@ -43151,7 +43271,8 @@
         "in VII-VIII intercostal spaces between medial clavicular and anterior axillary lines",
         "in VII-VIII intercostal spaces between scapular and posterior axillary lines"
       ],
-      "c": 1
+      "c": 1,
+      "n": 146
     },
     {
       "s": "Chest & Mammary Gland",
@@ -43162,7 +43283,8 @@
         "evacuation of fluid by portions of 10-20 ml and no more than 1 liter at once",
         "rapid evacuation of fluid"
       ],
-      "c": 0
+      "c": 0,
+      "n": 147
     },
     {
       "s": "Chest & Mammary Gland",
@@ -43174,7 +43296,8 @@
         "vein, bronchus, artery",
         "artery, vein, bronchus"
       ],
-      "c": 2
+      "c": 2,
+      "n": 148
     },
     {
       "s": "Chest & Mammary Gland",
@@ -43186,7 +43309,8 @@
         "vein, bronchus, artery",
         "artery, vein, bronchus"
       ],
-      "c": 0
+      "c": 0,
+      "n": 149
     },
     {
       "s": "Chest & Mammary Gland",
@@ -43197,7 +43321,8 @@
         "paraareolar incision",
         "transverse incision"
       ],
-      "c": 1
+      "c": 1,
+      "n": 150
     },
     {
       "s": "Chest & Mammary Gland",
@@ -43209,7 +43334,8 @@
         "sector of mammary gland",
         "pectoral muscles"
       ],
-      "c": 0
+      "c": 0,
+      "n": 152
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43220,7 +43346,8 @@
         "proper (deep) fascia",
         "endoabdominal fascia"
       ],
-      "c": 1
+      "c": 1,
+      "n": 155
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43231,7 +43358,8 @@
         "aponeuroses of internal oblique muscles",
         "aponeuroses of transverse muscles"
       ],
-      "c": 0
+      "c": 0,
+      "n": 156
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43242,7 +43370,8 @@
         "aponeurosis of transverse muscle",
         "transverse fascia"
       ],
-      "c": 3
+      "c": 3,
+      "n": 157
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43253,7 +43382,8 @@
         "5",
         "6"
       ],
-      "c": 2
+      "c": 2,
+      "n": 158
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43264,7 +43394,8 @@
         "laterally to lateral umbilical fold",
         "between median and lateral umbilical folds"
       ],
-      "c": 0
+      "c": 0,
+      "n": 159
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43275,7 +43406,8 @@
         "umbilical vein",
         "umbilical arteries"
       ],
-      "c": 1
+      "c": 1,
+      "n": 160
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43286,7 +43418,8 @@
         "umbilical vein",
         "umbilical arteries"
       ],
-      "c": 3
+      "c": 3,
+      "n": 161
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43297,7 +43430,8 @@
         "lateral inguinal fossa",
         "medial inguinal fossa"
       ],
-      "c": 2
+      "c": 2,
+      "n": 162
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43308,7 +43442,8 @@
         "lower edges of internal oblique and transverse muscles",
         "inguinal ligament"
       ],
-      "c": 3
+      "c": 3,
+      "n": 163
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43319,7 +43454,8 @@
         "lower edges of internal oblique and transverse muscles",
         "inguinal ligament"
       ],
-      "c": 0
+      "c": 0,
+      "n": 164
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43330,7 +43466,8 @@
         "lower edges of internal oblique and transverse muscles",
         "inguinal ligament"
       ],
-      "c": 2
+      "c": 2,
+      "n": 165
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43341,7 +43478,8 @@
         "lateral inguinal fossa",
         "medial inguinal fossa"
       ],
-      "c": 3
+      "c": 3,
+      "n": 166
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43352,7 +43490,8 @@
         "by saphenous opening",
         "by hole in endoabdominal fascia"
       ],
-      "c": 1
+      "c": 1,
+      "n": 167
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43363,7 +43502,8 @@
         "lateral inguinal fossa",
         "medial inguinal fossa"
       ],
-      "c": 2
+      "c": 2,
+      "n": 168
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43374,7 +43514,8 @@
         "femoral hernia",
         "umbilical hernia"
       ],
-      "c": 0
+      "c": 0,
+      "n": 169
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43385,7 +43526,8 @@
         "femoral hernia",
         "umbilical hernia"
       ],
-      "c": 1
+      "c": 1,
+      "n": 170
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43396,7 +43538,8 @@
         "lateral inguinal fossa",
         "medial inguinal fossa"
       ],
-      "c": 1
+      "c": 1,
+      "n": 171
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43407,7 +43550,8 @@
         "saphenous opening",
         "hole in endoabdominal fascia"
       ],
-      "c": 2
+      "c": 2,
+      "n": 172
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43418,7 +43562,8 @@
         "3-5 cm",
         "5-10 cm"
       ],
-      "c": 1
+      "c": 1,
+      "n": 173
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43429,7 +43574,8 @@
         "organ of abdominal cavity",
         "part of hernial sack"
       ],
-      "c": 0
+      "c": 0,
+      "n": 174
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43440,7 +43586,8 @@
         "in such hernias intraperitoneal organ is a part of hernial sack",
         "in such hernias extraperitoneal organ is a part of hernial sack"
       ],
-      "c": 1
+      "c": 1,
+      "n": 175
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43451,7 +43598,8 @@
         "strangulated hernia",
         "congenital hernia"
       ],
-      "c": 2
+      "c": 2,
+      "n": 176
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43462,7 +43610,8 @@
         "make excision of hernial sack",
         "make revision of hernial sack’s contents"
       ],
-      "c": 3
+      "c": 3,
+      "n": 177
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43473,7 +43622,8 @@
         "posterior",
         "inferior"
       ],
-      "c": 0
+      "c": 0,
+      "n": 179
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43484,7 +43634,8 @@
         "lower edge of transverse muscle",
         "upper flap of external oblique muscle aponeurosis"
       ],
-      "c": 3
+      "c": 3,
+      "n": 180
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43495,7 +43646,8 @@
         "lower edges of internal oblique and transverse muscles and upper flap of external oblique muscle aponeurosis with inguinal ligament",
         "lower flap with upper flap forming double-flap of external oblique muscle aponeurosis"
       ],
-      "c": 2
+      "c": 2,
+      "n": 181
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43506,7 +43658,8 @@
         "lower edges of internal oblique and transverse muscles and upper flap of external oblique muscle aponeurosis with inguinal ligament",
         "lower flap with upper flap forming double-flap of external oblique muscle aponeurosis"
       ],
-      "c": 3
+      "c": 3,
+      "n": 182
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43517,7 +43670,8 @@
         "for strengthening of posterior wall of inguinal canal",
         "for strengthening of inferior wall of inguinal canal"
       ],
-      "c": 0
+      "c": 0,
+      "n": 183
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43528,7 +43682,8 @@
         "lower edges of internal oblique and transverse muscles and upper flap of external oblique muscle aponeurosis with inguinal ligament",
         "lower flap with upper flap forming double-flap of external oblique muscle aponeurosis"
       ],
-      "c": 1
+      "c": 1,
+      "n": 184
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43539,7 +43694,8 @@
         "lower edges of internal oblique and transverse muscles and upper flap of external oblique muscle aponeurosis with inguinal ligament",
         "lower flap with upper flap forming double-flap of external oblique muscle aponeurosis"
       ],
-      "c": 3
+      "c": 3,
+      "n": 185
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43550,7 +43706,8 @@
         "posterior",
         "inferior"
       ],
-      "c": 2
+      "c": 2,
+      "n": 186
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43562,7 +43719,8 @@
         "lower flap with upper flap forming double-flap of external oblique muscle aponeurosis",
         "lower flap with upper flap of external oblique muscle aponeurosis"
       ],
-      "c": 4
+      "c": 4,
+      "n": 187
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43573,7 +43731,8 @@
         "may be direct or oblique",
         "all answers are not correct"
       ],
-      "c": 1
+      "c": 1,
+      "n": 188
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43584,7 +43743,8 @@
         "posterior",
         "inferior"
       ],
-      "c": 0
+      "c": 0,
+      "n": 189
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43595,7 +43755,8 @@
         "inguinal ligament with pectineal ligament through femoral approach",
         "inguinal ligament with pectineal ligament through inguinal approach"
       ],
-      "c": 2
+      "c": 2,
+      "n": 190
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43606,7 +43767,8 @@
         "inguinal ligament with pectineal ligament through femoral approach",
         "inguinal ligament with pectineal ligament through inguinal approach"
       ],
-      "c": 3
+      "c": 3,
+      "n": 191
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43617,7 +43779,8 @@
         "inguinal ligament with pectineal ligament through femoral approach",
         "inguinal ligament with pectineal ligament through inguinal approach"
       ],
-      "c": 3
+      "c": 3,
+      "n": 192
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43628,7 +43791,8 @@
         "inguinal ligament with pectineal ligament through femoral approach",
         "inguinal ligament with pectineal ligament through inguinal approach"
       ],
-      "c": 0
+      "c": 0,
+      "n": 193
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43639,7 +43803,8 @@
         "purse-string suture",
         "interrupted sutures"
       ],
-      "c": 2
+      "c": 2,
+      "n": 194
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43650,7 +43815,8 @@
         "umbilical",
         "perineal"
       ],
-      "c": 2
+      "c": 2,
+      "n": 195
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43661,7 +43827,8 @@
         "synthetic grafts",
         "autodermal flaps"
       ],
-      "c": 0
+      "c": 0,
+      "n": 196
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43672,7 +43839,8 @@
         "purse-string suture",
         "interrupted sutures"
       ],
-      "c": 0
+      "c": 0,
+      "n": 197
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43683,7 +43851,8 @@
         "by synthetic grafts",
         "by autodermal flaps"
       ],
-      "c": 1
+      "c": 1,
+      "n": 198
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43694,7 +43863,8 @@
         "revision of hernial contents and estimation its viability",
         "section of incarcerating ring"
       ],
-      "c": 2
+      "c": 2,
+      "n": 199
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43705,7 +43875,8 @@
         "downwards",
         "upwards"
       ],
-      "c": 3
+      "c": 3,
+      "n": 200
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43716,7 +43887,8 @@
         "laterally and upwards",
         "laterally and downwards"
       ],
-      "c": 2
+      "c": 2,
+      "n": 201
     },
     {
       "s": "Abdominal Wall & Hernias",
@@ -43727,7 +43899,8 @@
         "downwards",
         "upwards"
       ],
-      "c": 1
+      "c": 1,
+      "n": 202
     },
     {
       "s": "Peritoneal Spaces & Stomach",
@@ -43738,7 +43911,8 @@
         "terminal line",
         "duodenum"
       ],
-      "c": 1
+      "c": 1,
+      "n": 211
     },
     {
       "s": "Peritoneal Spaces & Stomach",
@@ -43749,7 +43923,8 @@
         "falciform ligament of liver",
         "triangular ligament of liver"
       ],
-      "c": 2
+      "c": 2,
+      "n": 212
     },
     {
       "s": "Peritoneal Spaces & Stomach",
@@ -43760,7 +43935,8 @@
         "falciform ligament of liver",
         "triangular ligament of liver"
       ],
-      "c": 1
+      "c": 1,
+      "n": 213
     },
     {
       "s": "Peritoneal Spaces & Stomach",
@@ -43772,7 +43948,8 @@
         "posterior wall of stomach",
         "gastrocolic ligament"
       ],
-      "c": 1
+      "c": 1,
+      "n": 214
     },
     {
       "s": "Peritoneal Spaces & Stomach",
@@ -43783,7 +43960,8 @@
         "duodenorenal ligament",
         "hepatoduodenal ligament"
       ],
-      "c": 3
+      "c": 3,
+      "n": 215
     },
     {
       "s": "Peritoneal Spaces & Stomach",
@@ -43794,7 +43972,8 @@
         "phrenicocolic ligament",
         "hepatoduodenal ligament"
       ],
-      "c": 2
+      "c": 2,
+      "n": 216
     },
     {
       "s": "Peritoneal Spaces & Stomach",
@@ -43805,7 +43984,8 @@
         "hepatic artery, common bile duct, portal vein",
         "portal vein, hepatic artery, common bile duct"
       ],
-      "c": 0
+      "c": 0,
+      "n": 217
     },
     {
       "s": "Peritoneal Spaces & Stomach",
@@ -43816,7 +43996,8 @@
         "extraperitoneal",
         "retroperitoneal"
       ],
-      "c": 1
+      "c": 1,
+      "n": 218
     },
     {
       "s": "Peritoneal Spaces & Stomach",
@@ -43827,7 +44008,8 @@
         "L3",
         "L3 - L2"
       ],
-      "c": 3
+      "c": 3,
+      "n": 219
     },
     {
       "s": "Peritoneal Spaces & Stomach",
@@ -43838,7 +44020,8 @@
         "inferior mesenteric artery",
         "splenic artery"
       ],
-      "c": 0
+      "c": 0,
+      "n": 220
     },
     {
       "s": "Peritoneal Spaces & Stomach",
@@ -43849,7 +44032,8 @@
         "inferior mesenteric artery",
         "splenic artery"
       ],
-      "c": 1
+      "c": 1,
+      "n": 221
     },
     {
       "s": "Peritoneal Spaces & Stomach",
@@ -43860,7 +44044,8 @@
         "mucous",
         "submucous"
       ],
-      "c": 0
+      "c": 0,
+      "n": 222
     },
     {
       "s": "Peritoneal Spaces & Stomach",
@@ -43871,7 +44056,8 @@
         "mucous",
         "submucous"
       ],
-      "c": 2
+      "c": 2,
+      "n": 223
     },
     {
       "s": "Peritoneal Spaces & Stomach",
@@ -43883,7 +44069,8 @@
         "lip-shaped",
         "tubular"
       ],
-      "c": 4
+      "c": 4,
+      "n": 224
     },
     {
       "s": "Peritoneal Spaces & Stomach",
@@ -43895,7 +44082,8 @@
         "lip-shaped",
         "transverse"
       ],
-      "c": 1
+      "c": 1,
+      "n": 225
     },
     {
       "s": "Peritoneal Spaces & Stomach",
@@ -43907,7 +44095,8 @@
         "lip-shaped",
         "transverse"
       ],
-      "c": 1
+      "c": 1,
+      "n": 226
     },
     {
       "s": "Peritoneal Spaces & Stomach",
@@ -43919,7 +44108,8 @@
         "lip-shaped",
         "transverse"
       ],
-      "c": 3
+      "c": 3,
+      "n": 227
     },
     {
       "s": "Peritoneal Spaces & Stomach",
@@ -43930,7 +44120,8 @@
         "line of sutures should be in cross direction to the line of stomach",
         "sutures should be in cross direction to the line of stomach"
       ],
-      "c": 2
+      "c": 2,
+      "n": 228
     },
     {
       "s": "Peritoneal Spaces & Stomach",
@@ -43941,7 +44132,8 @@
         "perforated ulcer of the duodenum",
         "cancer of cardiac part of the stomach"
       ],
-      "c": 0
+      "c": 0,
+      "n": 229
     },
     {
       "s": "Peritoneal Spaces & Stomach",
@@ -43952,7 +44144,8 @@
         "propriate hepatic artery",
         "superior mesenteric artery"
       ],
-      "c": 0
+      "c": 0,
+      "n": 230
     },
     {
       "s": "Peritoneal Spaces & Stomach",
@@ -43963,7 +44156,8 @@
         "gastrocolic ligament",
         "transverse mesocolon"
       ],
-      "c": 3
+      "c": 3,
+      "n": 231
     },
     {
       "s": "Peritoneal Spaces & Stomach",
@@ -43974,7 +44168,8 @@
         "25-30 cm",
         "30-40 cm"
       ],
-      "c": 0
+      "c": 0,
+      "n": 232
     },
     {
       "s": "Peritoneal Spaces & Stomach",
@@ -43985,7 +44180,8 @@
         "intestinal Brown’s anastomosis should be performed",
         "vagotomy should be done"
       ],
-      "c": 2
+      "c": 2,
+      "n": 233
     },
     {
       "s": "Peritoneal Spaces & Stomach",
@@ -43996,7 +44192,8 @@
         "chemical burn of stomach",
         "chemical burn of duodenum"
       ],
-      "c": 1
+      "c": 1,
+      "n": 234
     },
     {
       "s": "Peritoneal Spaces & Stomach",
@@ -44007,7 +44204,8 @@
         "section of front and back gastric branches of both vagus, except Latargee nerve",
         "section of front and back gastric branches of both vagus, with Latargee nerve"
       ],
-      "c": 0
+      "c": 0,
+      "n": 235
     },
     {
       "s": "Peritoneal Spaces & Stomach",
@@ -44018,7 +44216,8 @@
         "section of front and back gastric branches of both vagus, except Latargee nerve",
         "section of front and back gastric branches of both vagus, with Latargee nerve"
       ],
-      "c": 3
+      "c": 3,
+      "n": 236
     },
     {
       "s": "Peritoneal Spaces & Stomach",
@@ -44029,7 +44228,8 @@
         "section of front and back gastric branches of both vagus, except Latargee nerve",
         "section of front and back gastric branches of both vagus, with Latargee nerve"
       ],
-      "c": 2
+      "c": 2,
+      "n": 237
     },
     {
       "s": "Peritoneal Spaces & Stomach",
@@ -44040,7 +44240,8 @@
         "anterior",
         "posterior"
       ],
-      "c": 0
+      "c": 0,
+      "n": 239
     },
     {
       "s": "Peritoneal Spaces & Stomach",
@@ -44051,7 +44252,8 @@
         "anterior behind transverse colon",
         "posterior behind transverse colon"
       ],
-      "c": 3
+      "c": 3,
+      "n": 244
     },
     {
       "s": "Peritoneal Spaces & Stomach",
@@ -44062,7 +44264,8 @@
         "by Jabuley",
         "anterior in front of transverse colon"
       ],
-      "c": 3
+      "c": 3,
+      "n": 245
     },
     {
       "s": "Intestines & Mesenteric Sinuses",
@@ -44074,7 +44277,8 @@
         "small and large intestine",
         "stomach"
       ],
-      "c": 3
+      "c": 3,
+      "n": 246
     },
     {
       "s": "Intestines & Mesenteric Sinuses",
@@ -44085,7 +44289,8 @@
         "mesentery",
         "transverse mesocolon"
       ],
-      "c": 3
+      "c": 3,
+      "n": 247
     },
     {
       "s": "Intestines & Mesenteric Sinuses",
@@ -44096,7 +44301,8 @@
         "mesentery",
         "transverse mesocolon"
       ],
-      "c": 2
+      "c": 2,
+      "n": 248
     },
     {
       "s": "Intestines & Mesenteric Sinuses",
@@ -44107,7 +44313,8 @@
         "mesentery",
         "transverse mesocolon"
       ],
-      "c": 0
+      "c": 0,
+      "n": 249
     },
     {
       "s": "Intestines & Mesenteric Sinuses",
@@ -44118,7 +44325,8 @@
         "anterolateral abdominal wall",
         "transverse mesocolon"
       ],
-      "c": 2
+      "c": 2,
+      "n": 250
     },
     {
       "s": "Intestines & Mesenteric Sinuses",
@@ -44129,7 +44337,8 @@
         "anterolateral abdominal wall",
         "transverse mesocolon"
       ],
-      "c": 1
+      "c": 1,
+      "n": 251
     },
     {
       "s": "Intestines & Mesenteric Sinuses",
@@ -44140,7 +44349,8 @@
         "omental bursa",
         "subhepatic bursa"
       ],
-      "c": 3
+      "c": 3,
+      "n": 252
     },
     {
       "s": "Intestines & Mesenteric Sinuses",
@@ -44151,7 +44361,8 @@
         "extraperitoneal",
         "retroperitoneal"
       ],
-      "c": 1
+      "c": 1,
+      "n": 253
     },
     {
       "s": "Intestines & Mesenteric Sinuses",
@@ -44162,7 +44373,8 @@
         "from L3 to right sacroiliac joint",
         "from L3 to left sacroiliac joint"
       ],
-      "c": 0
+      "c": 0,
+      "n": 254
     },
     {
       "s": "Intestines & Mesenteric Sinuses",
@@ -44173,7 +44385,8 @@
         "superior mesenteric plexus",
         "aortal plexus"
       ],
-      "c": 2
+      "c": 2,
+      "n": 255
     },
     {
       "s": "Intestines & Mesenteric Sinuses",
@@ -44184,7 +44397,8 @@
         "right hypochondrium",
         "left hypochondrium"
       ],
-      "c": 0
+      "c": 0,
+      "n": 256
     },
     {
       "s": "Intestines & Mesenteric Sinuses",
@@ -44195,7 +44409,8 @@
         "lateral ascending",
         "medial ascending"
       ],
-      "c": 1
+      "c": 1,
+      "n": 257
     },
     {
       "s": "Intestines & Mesenteric Sinuses",
@@ -44206,7 +44421,8 @@
         "extraperitoneal",
         "retroperitoneal"
       ],
-      "c": 0
+      "c": 0,
+      "n": 258
     },
     {
       "s": "Intestines & Mesenteric Sinuses",
@@ -44218,7 +44434,8 @@
         "right lateral region",
         "left lateral region"
       ],
-      "c": 2
+      "c": 2,
+      "n": 259
     },
     {
       "s": "Intestines & Mesenteric Sinuses",
@@ -44230,7 +44447,8 @@
         "right lateral region",
         "left lateral region"
       ],
-      "c": 1
+      "c": 1,
+      "n": 260
     },
     {
       "s": "Intestines & Mesenteric Sinuses",
@@ -44241,7 +44459,8 @@
         "extraperitoneal",
         "retroperitoneal"
       ],
-      "c": 1
+      "c": 1,
+      "n": 261
     },
     {
       "s": "Intestines & Mesenteric Sinuses",
@@ -44252,7 +44471,8 @@
         "from the level of the first sacral vertebra",
         "from the level of the third sacral vertebra"
       ],
-      "c": 0
+      "c": 0,
+      "n": 262
     },
     {
       "s": "Intestines & Mesenteric Sinuses",
@@ -44263,7 +44483,8 @@
         "from the level of the first sacral vertebra",
         "from the level of the third sacral vertebra"
       ],
-      "c": 3
+      "c": 3,
+      "n": 263
     },
     {
       "s": "Intestines & Mesenteric Sinuses",
@@ -44274,7 +44495,8 @@
         "right colic artery",
         "medial colic artery"
       ],
-      "c": 1
+      "c": 1,
+      "n": 264
     },
     {
       "s": "Intestines & Mesenteric Sinuses",
@@ -44285,7 +44507,8 @@
         "three- layer suture",
         "resection is indicated"
       ],
-      "c": 0
+      "c": 0,
+      "n": 265
     },
     {
       "s": "Intestines & Mesenteric Sinuses",
@@ -44296,7 +44519,8 @@
         "three- layer suture",
         "resection is indicated"
       ],
-      "c": 1
+      "c": 1,
+      "n": 266
     },
     {
       "s": "Intestines & Mesenteric Sinuses",
@@ -44307,7 +44531,8 @@
         "three- layer suture",
         "resection is indicated"
       ],
-      "c": 3
+      "c": 3,
+      "n": 267
     },
     {
       "s": "Intestines & Mesenteric Sinuses",
@@ -44318,7 +44543,8 @@
         "45°",
         "90°"
       ],
-      "c": 2
+      "c": 2,
+      "n": 268
     },
     {
       "s": "Intestines & Mesenteric Sinuses",
@@ -44329,7 +44555,8 @@
         "to preserve intestinal peristalsis",
         "to improve blood circulation in anastomosis"
       ],
-      "c": 1
+      "c": 1,
+      "n": 269
     },
     {
       "s": "Intestines & Mesenteric Sinuses",
@@ -44340,7 +44567,8 @@
         "to prevent incarceration of the loop of intestine",
         "to prevent bleeding"
       ],
-      "c": 2
+      "c": 2,
+      "n": 270
     },
     {
       "s": "Intestines & Mesenteric Sinuses",
@@ -44351,7 +44579,8 @@
         "by McBurney-Volkovich-Dyakonov",
         "by Pirogov"
       ],
-      "c": 2
+      "c": 2,
+      "n": 271
     },
     {
       "s": "Intestines & Mesenteric Sinuses",
@@ -44362,7 +44591,8 @@
         "through the skin, subcutaneous fat, apopneurosis of external oblique muscle, internal oblique and transverse muscles, preperitoneal fat, peritoneum",
         "through the skin, subcutaneous fat, transverse muscle, preperitoneal fat, peritoneum"
       ],
-      "c": 2
+      "c": 2,
+      "n": 272
     },
     {
       "s": "Intestines & Mesenteric Sinuses",
@@ -44373,7 +44603,8 @@
         "3-4 cm",
         "5-6 cm"
       ],
-      "c": 1
+      "c": 1,
+      "n": 273
     },
     {
       "s": "Intestines & Mesenteric Sinuses",
@@ -44384,7 +44615,8 @@
         "residual spermatic duct",
         "residual duodenal duct"
       ],
-      "c": 0
+      "c": 0,
+      "n": 274
     },
     {
       "s": "Intestines & Mesenteric Sinuses",
@@ -44395,7 +44627,8 @@
         "upper floor of abdominal cavity",
         "pregastric bursa"
       ],
-      "c": 1
+      "c": 1,
+      "n": 275
     },
     {
       "s": "Intestines & Mesenteric Sinuses",
@@ -44406,7 +44639,8 @@
         "extraperitoneal",
         "retroperitoneal"
       ],
-      "c": 1
+      "c": 1,
+      "n": 276
     },
     {
       "s": "Liver, Biliary Tract, Pancreas & Spleen",
@@ -44417,7 +44651,8 @@
         "VI intercostals space",
         "X intercostals space"
       ],
-      "c": 1
+      "c": 1,
+      "n": 281
     },
     {
       "s": "Liver, Biliary Tract, Pancreas & Spleen",
@@ -44428,7 +44663,8 @@
         "hepatorenal ligament",
         "hepatoduodenal ligament"
       ],
-      "c": 3
+      "c": 3,
+      "n": 282
     },
     {
       "s": "Liver, Biliary Tract, Pancreas & Spleen",
@@ -44439,7 +44675,8 @@
         "extraperitoneal",
         "retroperitoneal"
       ],
-      "c": 0
+      "c": 0,
+      "n": 283
     },
     {
       "s": "Liver, Biliary Tract, Pancreas & Spleen",
@@ -44450,7 +44687,8 @@
         "IV and V",
         "V and VI"
       ],
-      "c": 2
+      "c": 2,
+      "n": 284
     },
     {
       "s": "Liver, Biliary Tract, Pancreas & Spleen",
@@ -44461,7 +44699,8 @@
         "angle formed by costal margin and white [Hunter's] line",
         "angle formed by erector spine muscle and external edge of right rectus muscle"
       ],
-      "c": 1
+      "c": 1,
+      "n": 285
     },
     {
       "s": "Liver, Biliary Tract, Pancreas & Spleen",
@@ -44472,7 +44711,8 @@
         "Th12",
         "L3 - L2"
       ],
-      "c": 0
+      "c": 0,
+      "n": 286
     },
     {
       "s": "Liver, Biliary Tract, Pancreas & Spleen",
@@ -44483,7 +44723,8 @@
         "vertical line via middle point between costal margin and iliac crest",
         "horizontal line via middle point between xiphoid process and umbilicus"
       ],
-      "c": 3
+      "c": 3,
+      "n": 287
     },
     {
       "s": "Liver, Biliary Tract, Pancreas & Spleen",
@@ -44494,7 +44735,8 @@
         "horizontal part",
         "ascending part"
       ],
-      "c": 1
+      "c": 1,
+      "n": 288
     },
     {
       "s": "Liver, Biliary Tract, Pancreas & Spleen",
@@ -44506,7 +44748,8 @@
         "anterior inferior pancreaticoduodenal artery",
         "posterior inferior pancreaticoduodenal artery"
       ],
-      "c": 2
+      "c": 2,
+      "n": 289
     },
     {
       "s": "Liver, Biliary Tract, Pancreas & Spleen",
@@ -44517,7 +44760,8 @@
         "between IX and XI ribs from scapular to posterior axillary line",
         "between X and XII ribs from scapular to posterior axillary line"
       ],
-      "c": 2
+      "c": 2,
+      "n": 290
     },
     {
       "s": "Liver, Biliary Tract, Pancreas & Spleen",
@@ -44528,7 +44772,8 @@
         "extraperitoneal",
         "retroperitoneal"
       ],
-      "c": 1
+      "c": 1,
+      "n": 291
     },
     {
       "s": "Liver, Biliary Tract, Pancreas & Spleen",
@@ -44539,7 +44784,8 @@
         "umbilical region",
         "proper epigastric region"
       ],
-      "c": 1
+      "c": 1,
+      "n": 292
     },
     {
       "s": "Liver, Biliary Tract, Pancreas & Spleen",
@@ -44550,7 +44796,8 @@
         "penetration of gallstone into common bile duct",
         "constriction of common bile duct"
       ],
-      "c": 2
+      "c": 2,
+      "n": 293
     },
     {
       "s": "Retroperitoneum, Kidney & Ureter",
@@ -44562,7 +44809,8 @@
         "four",
         "five"
       ],
-      "c": 2
+      "c": 2,
+      "n": 301
     },
     {
       "s": "Retroperitoneum, Kidney & Ureter",
@@ -44573,7 +44821,8 @@
         "paraureteral fat space",
         "cavity of small pelvis"
       ],
-      "c": 3
+      "c": 3,
+      "n": 302
     },
     {
       "s": "Retroperitoneum, Kidney & Ureter",
@@ -44585,7 +44834,8 @@
         "vein, ureter, artery",
         "artery, ureter, vein"
       ],
-      "c": 2
+      "c": 2,
+      "n": 303
     },
     {
       "s": "Retroperitoneum, Kidney & Ureter",
@@ -44597,7 +44847,8 @@
         "four",
         "five"
       ],
-      "c": 2
+      "c": 2,
+      "n": 304
     },
     {
       "s": "Retroperitoneum, Kidney & Ureter",
@@ -44609,7 +44860,8 @@
         "ascending colon",
         "testicular vessels"
       ],
-      "c": 0
+      "c": 0,
+      "n": 305
     },
     {
       "s": "Retroperitoneum, Kidney & Ureter",
@@ -44621,7 +44873,8 @@
         "ascending colon",
         "testicular vessels"
       ],
-      "c": 1
+      "c": 1,
+      "n": 306
     },
     {
       "s": "Retroperitoneum, Kidney & Ureter",
@@ -44633,7 +44886,8 @@
         "common iliac artery",
         "external iliac artery"
       ],
-      "c": 3
+      "c": 3,
+      "n": 308
     },
     {
       "s": "Retroperitoneum, Kidney & Ureter",
@@ -44644,7 +44898,8 @@
         "forward surface, top pole, back surface, bottom pole",
         "top pole, back surface, bottom pole, forward surface"
       ],
-      "c": 0
+      "c": 0,
+      "n": 309
     },
     {
       "s": "Retroperitoneum, Kidney & Ureter",
@@ -44656,7 +44911,8 @@
         "ureter, renal vein, renal artery",
         "renal vein, renal artery, ureter"
       ],
-      "c": 1
+      "c": 1,
+      "n": 310
     },
     {
       "s": "Retroperitoneum, Kidney & Ureter",
@@ -44668,7 +44924,8 @@
         "ureter, renal vein, renal artery",
         "renal vein, renal artery, ureter"
       ],
-      "c": 2
+      "c": 2,
+      "n": 311
     },
     {
       "s": "Retroperitoneum, Kidney & Ureter",
@@ -44679,7 +44936,8 @@
         "submucous",
         "mucous"
       ],
-      "c": 3
+      "c": 3,
+      "n": 312
     },
     {
       "s": "Retroperitoneum, Kidney & Ureter",
@@ -44691,7 +44949,8 @@
         "nephropexy",
         "ureterolithotomy"
       ],
-      "c": 0
+      "c": 0,
+      "n": 313
     },
     {
       "s": "Retroperitoneum, Kidney & Ureter",
@@ -44702,7 +44961,8 @@
         "In the corner between costal margin and rectus muscle of abdomen",
         "In the corner between iliac crest and erector muscle of spine"
       ],
-      "c": 1
+      "c": 1,
+      "n": 314
     },
     {
       "s": "Small Pelvis & Rectum",
@@ -44714,7 +44974,8 @@
         "posterior gluteal line",
         "anorectal line"
       ],
-      "c": 0
+      "c": 0,
+      "n": 315
     },
     {
       "s": "Small Pelvis & Rectum",
@@ -44726,7 +44987,8 @@
         "urogenital diaphragm",
         "soft tissues of perineum"
       ],
-      "c": 2
+      "c": 2,
+      "n": 326
     },
     {
       "s": "Small Pelvis & Rectum",
@@ -44737,7 +44999,8 @@
         "deep transverse muscle of perineum",
         "superficial transverse muscle of perineum"
       ],
-      "c": 0
+      "c": 0,
+      "n": 327
     },
     {
       "s": "Small Pelvis & Rectum",
@@ -44748,7 +45011,8 @@
         "elevator muscle of anus",
         "elevator muscle of anus and coccygeal muscle"
       ],
-      "c": 1
+      "c": 1,
+      "n": 328
     },
     {
       "s": "Small Pelvis & Rectum",
@@ -44759,7 +45023,8 @@
         "lateral and medial",
         "anterior and posterior"
       ],
-      "c": 1
+      "c": 1,
+      "n": 331
     },
     {
       "s": "Small Pelvis & Rectum",
@@ -44770,7 +45035,8 @@
         "peritoneum and terminal line of pelvis",
         "pelvic fascia and skin"
       ],
-      "c": 2
+      "c": 2,
+      "n": 332
     },
     {
       "s": "Small Pelvis & Rectum",
@@ -44781,7 +45047,8 @@
         "peritoneum and terminal line of pelvis",
         "pelvic fascia and skin"
       ],
-      "c": 0
+      "c": 0,
+      "n": 333
     },
     {
       "s": "Small Pelvis & Rectum",
@@ -44792,7 +45059,8 @@
         "externally to anterior sacral foramina",
         "on the wings of ilium"
       ],
-      "c": 1
+      "c": 1,
+      "n": 335
     },
     {
       "s": "Small Pelvis & Rectum",
@@ -44804,7 +45072,8 @@
         "four",
         "five"
       ],
-      "c": 2
+      "c": 2,
+      "n": 336
     },
     {
       "s": "Small Pelvis & Rectum",
@@ -44816,7 +45085,8 @@
         "four",
         "five"
       ],
-      "c": 1
+      "c": 1,
+      "n": 337
     },
     {
       "s": "Small Pelvis & Rectum",
@@ -44827,7 +45097,8 @@
         "on the border between right external and middle parts of bispinal line",
         "superolateral surface of gluteal region"
       ],
-      "c": 0
+      "c": 0,
+      "n": 338
     },
     {
       "s": "Small Pelvis & Rectum",
@@ -44838,7 +45109,8 @@
         "puncture of abdominal cavity through posterior vaginal fornix",
         "puncture of abdominal cavity through rectum"
       ],
-      "c": 2
+      "c": 2,
+      "n": 339
     },
     {
       "s": "Small Pelvis & Rectum",
@@ -44849,7 +45121,8 @@
         "vesicorectal pouch",
         "vesicovaginal pouch"
       ],
-      "c": 1
+      "c": 1,
+      "n": 340
     },
     {
       "s": "Small Pelvis & Rectum",
@@ -44861,7 +45134,8 @@
         "ulcerative cystitis",
         "traumatic urethritis"
       ],
-      "c": 0
+      "c": 0,
+      "n": 341
     },
     {
       "s": "Small Pelvis & Rectum",
@@ -44873,7 +45147,8 @@
         "lateral and medial",
         "superior and inferior"
       ],
-      "c": 1
+      "c": 1,
+      "n": 342
     },
     {
       "s": "Small Pelvis & Rectum",
@@ -44885,7 +45160,8 @@
         "circular",
         "crucial"
       ],
-      "c": 0
+      "c": 0,
+      "n": 343
     },
     {
       "s": "Spinal Cord & Nerve Plexuses",
@@ -44896,7 +45172,8 @@
         "Anterior branches of spinal nerves",
         "Anterior and posterior branches of the spinal nerves"
       ],
-      "c": 2
+      "c": 2,
+      "n": 348
     },
     {
       "s": "Spinal Cord & Nerve Plexuses",
@@ -44907,7 +45184,8 @@
         "Lateral surfaces of the spinal column",
         "Right lateral side of spinal cord"
       ],
-      "c": 1
+      "c": 1,
+      "n": 349
     },
     {
       "s": "Spinal Cord & Nerve Plexuses",
@@ -44918,7 +45196,8 @@
         "Front branches of the 4 upper cervical nerves",
         "Anterior branches of the 4 lower cervical and part of the anterior branch 1 of the thoracic nerve"
       ],
-      "c": 3
+      "c": 3,
+      "n": 350
     },
     {
       "s": "Spinal Cord & Nerve Plexuses",
@@ -44929,7 +45208,8 @@
         "Pyramidal",
         "Motor"
       ],
-      "c": 3
+      "c": 3,
+      "n": 351
     },
     {
       "s": "Spinal Cord & Nerve Plexuses",
@@ -44940,7 +45220,8 @@
         "Departments consisting of gray and white matter",
         "Cervical, thoracic, lumbar and sacral divisions"
       ],
-      "c": 3
+      "c": 3,
+      "n": 352
     },
     {
       "s": "Spinal Cord & Nerve Plexuses",
@@ -44952,7 +45233,8 @@
         "5 lumbar and 1-2 sacral roots of spinal nerves",
         "3-5 lumbar roots of spinal nerves"
       ],
-      "c": 0
+      "c": 0,
+      "n": 353
     },
     {
       "s": "Mixed Revision",
@@ -44964,7 +45246,8 @@
         "technically simple operation",
         "operation that can be performed by any surgeon"
       ],
-      "c": 1
+      "c": 1,
+      "n": 354
     },
     {
       "s": "Mixed Revision",
@@ -44976,7 +45259,8 @@
         "any operation performed for concomitant disease",
         "incorrectly selected operation"
       ],
-      "c": 0
+      "c": 0,
+      "n": 355
     },
     {
       "s": "Mixed Revision",
@@ -44988,7 +45272,8 @@
         "vena portae",
         "vena umbilicalis"
       ],
-      "c": 3
+      "c": 3,
+      "n": 356
     },
     {
       "s": "Mixed Revision",
@@ -45000,7 +45285,8 @@
         "acute ischemia of pelvic organs",
         "acute adrenal insufficiency"
       ],
-      "c": 1
+      "c": 1,
+      "n": 357
     },
     {
       "s": "Mixed Revision",
@@ -45012,7 +45298,8 @@
         "for duodenoscopy",
         "for portohepatography"
       ],
-      "c": 2
+      "c": 2,
+      "n": 358
     },
     {
       "s": "Mixed Revision",
@@ -45024,7 +45311,8 @@
         "2 walls and 4 holes",
         "4 walls and 3 holes"
       ],
-      "c": 2
+      "c": 2,
+      "n": 359
     },
     {
       "s": "Mixed Revision",
@@ -45035,7 +45323,8 @@
         "pancreatic duct",
         "hepatic veins"
       ],
-      "c": 0
+      "c": 0,
+      "n": 360
     },
     {
       "s": "Mixed Revision",
@@ -45046,7 +45335,8 @@
         "hepatic-duodenal ligament",
         "phrenic-colic ligament."
       ],
-      "c": 1
+      "c": 1,
+      "n": 361
     },
     {
       "s": "Mixed Revision",
@@ -45057,7 +45347,8 @@
         "hepato-duodenal ligament",
         "left gastro-phrenic"
       ],
-      "c": 2
+      "c": 2,
+      "n": 362
     },
     {
       "s": "Mixed Revision",
@@ -45069,7 +45360,8 @@
         "in the aorta",
         "in the pulmonary trunk"
       ],
-      "c": 1
+      "c": 1,
+      "n": 364
     },
     {
       "s": "Mixed Revision",
@@ -45080,7 +45372,8 @@
         "in the aorta",
         "in the pulmonary artery"
       ],
-      "c": 0
+      "c": 0,
+      "n": 365
     },
     {
       "s": "Mixed Revision",
@@ -45092,7 +45385,8 @@
         "nervus hipoglossus",
         "nervus laringeus recurens"
       ],
-      "c": 4
+      "c": 4,
+      "n": 366
     },
     {
       "s": "Mixed Revision",
@@ -45103,7 +45397,8 @@
         "3 cm above the middle of the clavicle",
         "at the midpoint of the posterior margin of the sternocleidomastoid muscle"
       ],
-      "c": 0
+      "c": 0,
+      "n": 367
     },
     {
       "s": "Mixed Revision",
@@ -45114,7 +45409,8 @@
         "on the anterior-lower border of the Schipo's triangle",
         "over the upper side of the Schipo's triangle"
       ],
-      "c": 0
+      "c": 0,
+      "n": 368
     },
     {
       "s": "Mixed Revision",
@@ -45125,7 +45421,8 @@
         "branches of the external carotid artery, abducens, oculomotor and orbital nerves",
         "internal carotid artery, oculomotor nerve, abducens nerve"
       ],
-      "c": 3
+      "c": 3,
+      "n": 369
     },
     {
       "s": "Mixed Revision",
@@ -45136,7 +45433,8 @@
         "sigmoid",
         "greater fossa"
       ],
-      "c": 2
+      "c": 2,
+      "n": 370
     },
     {
       "s": "Mixed Revision",
@@ -45147,7 +45445,8 @@
         "due to elevated cerebrospinal fluid pressure",
         "because of high venous pressure"
       ],
-      "c": 1
+      "c": 1,
+      "n": 384
     },
     {
       "s": "Mixed Revision",
@@ -45158,7 +45457,8 @@
         "straight",
         "transverse"
       ],
-      "c": 0
+      "c": 0,
+      "n": 385
     },
     {
       "s": "Mixed Revision",
@@ -45169,7 +45469,8 @@
         "in the middle of the lin. spinoumbilicalis",
         "at the middle of lin. bispinalis (spinarum)"
       ],
-      "c": 1
+      "c": 1,
+      "n": 386
     },
     {
       "s": "Mixed Revision",
@@ -45180,7 +45481,8 @@
         "on the border of the middle and outer third of lin. bispinalis (right)",
         "at the border of the medial and middle third of lin. spinoumbiliсalis"
       ],
-      "c": 2
+      "c": 2,
+      "n": 387
     },
     {
       "s": "Mixed Revision",
@@ -45191,7 +45493,8 @@
         "internal oblique abdominal muscle",
         "transverse abdominal muscle"
       ],
-      "c": 2
+      "c": 2,
+      "n": 388
     },
     {
       "s": "Mixed Revision",
@@ -45202,7 +45505,8 @@
         "internal oblique abdominal muscle",
         "aponeurosis of the transverse abdominal muscle"
       ],
-      "c": 3
+      "c": 3,
+      "n": 389
     },
     {
       "s": "Mixed Revision",
@@ -45213,7 +45517,8 @@
         "Not related to the abdominal cavity",
         "In the peritoneal cavity"
       ],
-      "c": 1
+      "c": 1,
+      "n": 390
     },
     {
       "s": "Mixed Revision",
@@ -45224,7 +45529,8 @@
         "has no pronounced borders",
         "visceral sheet of the peritoneum"
       ],
-      "c": 1
+      "c": 1,
+      "n": 391
     },
     {
       "s": "Mixed Revision",
@@ -45235,7 +45541,8 @@
         "has no pronounced border",
         "visceral sheet of peritoneum"
       ],
-      "c": 0
+      "c": 0,
+      "n": 392
     },
     {
       "s": "Mixed Revision",
@@ -45247,7 +45554,8 @@
         "femoral pubic nerve",
         "urethra"
       ],
-      "c": 4
+      "c": 4,
+      "n": 393
     },
     {
       "s": "Mixed Revision",
@@ -45258,7 +45566,8 @@
         "space bounded by the parietal sheet of the peritoneum",
         "The space located between the parietal and visceral sheets of the peritoneum"
       ],
-      "c": 0
+      "c": 0,
+      "n": 394
     },
     {
       "s": "Mixed Revision",
@@ -45269,7 +45578,8 @@
         "superiorly - XII rib, inferiorly - iliac crest",
         "superiorly - Lesgaft line and iliac crest on the inferiorly"
       ],
-      "c": 2
+      "c": 2,
+      "n": 395
     },
     {
       "s": "Mixed Revision",
@@ -45280,7 +45590,8 @@
         "12 thoracic",
         "2 lumbar vertebra"
       ],
-      "c": 2
+      "c": 2,
+      "n": 396
     },
     {
       "s": "Mixed Revision",
@@ -45291,7 +45602,8 @@
         "from C4 to the lower edge of C6 vertebra",
         "from the lower edge of C6 to Th11 vertebra"
       ],
-      "c": 0
+      "c": 0,
+      "n": 397
     },
     {
       "s": "Mixed Revision",
@@ -45302,7 +45614,8 @@
         "2 cm up to jugular incisure of sternum",
         "along the anterior edge of sternoclaidomastoid muscle"
       ],
-      "c": 3
+      "c": 3,
+      "n": 398
     },
     {
       "s": "Mixed Revision",
@@ -45314,7 +45627,8 @@
         "ureter, renal vein, renal artery",
         "renal vein, renal artery, ureter"
       ],
-      "c": 1
+      "c": 1,
+      "n": 399
     },
     {
       "s": "Mixed Revision",
@@ -45326,7 +45640,8 @@
         "ureter, renal vein, renal artery",
         "renal vein, renal artery, ureter"
       ],
-      "c": 2
+      "c": 2,
+      "n": 400
     },
     {
       "s": "Mixed Revision",
@@ -45337,7 +45652,8 @@
         "submucous",
         "mucous"
       ],
-      "c": 3
+      "c": 3,
+      "n": 401
     },
     {
       "s": "Mixed Revision",
@@ -45349,7 +45665,8 @@
         "nephropexy",
         "ureterolithotomy"
       ],
-      "c": 0
+      "c": 0,
+      "n": 402
     },
     {
       "s": "Mixed Revision",
@@ -45360,7 +45677,8 @@
         "In the corner between costal margin and rectus muscle of abdomen",
         "In the corner between iliac crest and erector muscle of spine"
       ],
-      "c": 1
+      "c": 1,
+      "n": 403
     },
     {
       "s": "Mixed Revision",
@@ -45372,7 +45690,8 @@
         "posterior gluteal line",
         "anorectal line"
       ],
-      "c": 0
+      "c": 0,
+      "n": 404
     },
     {
       "s": "Mixed Revision",
@@ -45384,7 +45703,8 @@
         "urogenital diaphragm",
         "soft tissues of perineum"
       ],
-      "c": 2
+      "c": 2,
+      "n": 405
     },
     {
       "s": "Mixed Revision",
@@ -45395,7 +45715,8 @@
         "deep transverse muscle of perineum",
         "superficial transverse muscle of perineum"
       ],
-      "c": 0
+      "c": 0,
+      "n": 406
     },
     {
       "s": "Mixed Revision",
@@ -45406,7 +45727,8 @@
         "lateral and medial",
         "anterior and posterior"
       ],
-      "c": 1
+      "c": 1,
+      "n": 410
     },
     {
       "s": "Mixed Revision",
@@ -45417,7 +45739,8 @@
         "peritoneum and terminal line of pelvis",
         "pelvic fascia and skin"
       ],
-      "c": 2
+      "c": 2,
+      "n": 411
     },
     {
       "s": "Mixed Revision",
@@ -45428,7 +45751,8 @@
         "externally to anterior sacral foramina",
         "on the wings of ilium"
       ],
-      "c": 1
+      "c": 1,
+      "n": 413
     },
     {
       "s": "Mixed Revision",
@@ -45440,7 +45764,8 @@
         "four",
         "five"
       ],
-      "c": 2
+      "c": 2,
+      "n": 414
     },
     {
       "s": "Mixed Revision",
@@ -45452,7 +45777,8 @@
         "four",
         "five"
       ],
-      "c": 1
+      "c": 1,
+      "n": 415
     },
     {
       "s": "Mixed Revision",
@@ -45463,7 +45789,8 @@
         "on the border between right external and middle parts of bispinal line",
         "superolateral surface of gluteal region"
       ],
-      "c": 0
+      "c": 0,
+      "n": 416
     },
     {
       "s": "Mixed Revision",
@@ -45474,7 +45801,8 @@
         "puncture of abdominal cavity through posterior vaginal fornix",
         "puncture of abdominal cavity through rectum"
       ],
-      "c": 2
+      "c": 2,
+      "n": 417
     },
     {
       "s": "Mixed Revision",
@@ -45485,7 +45813,8 @@
         "vesicorectal pouch",
         "vesicovaginal pouch"
       ],
-      "c": 1
+      "c": 1,
+      "n": 418
     },
     {
       "s": "Mixed Revision",
@@ -45497,7 +45826,8 @@
         "ulcerative cystitis",
         "traumatic urethritis"
       ],
-      "c": 0
+      "c": 0,
+      "n": 419
     },
     {
       "s": "Mixed Revision",
@@ -45509,7 +45839,8 @@
         "lateral and medial",
         "superior and inferior"
       ],
-      "c": 1
+      "c": 1,
+      "n": 420
     },
     {
       "s": "Mixed Revision",
@@ -45521,7 +45852,8 @@
         "circular",
         "crucial"
       ],
-      "c": 0
+      "c": 0,
+      "n": 421
     },
     {
       "s": "Mixed Revision",
@@ -45532,7 +45864,8 @@
         "Anterior branches of spinal nerves",
         "Anterior and posterior branches of the spinal nerves"
       ],
-      "c": 2
+      "c": 2,
+      "n": 422
     },
     {
       "s": "Mixed Revision",
@@ -45543,7 +45876,8 @@
         "Lateral surfaces of the spinal column",
         "Right lateral side of spinal cord"
       ],
-      "c": 1
+      "c": 1,
+      "n": 423
     },
     {
       "s": "Mixed Revision",
@@ -45554,7 +45888,8 @@
         "Front branches of the 4 upper cervical nerves",
         "Anterior branches of the 4 lower cervical and part of the anterior branch 1 of the thoracic nerve"
       ],
-      "c": 3
+      "c": 3,
+      "n": 424
     },
     {
       "s": "Mixed Revision",
@@ -45565,7 +45900,8 @@
         "Pyramidal",
         "Motor"
       ],
-      "c": 3
+      "c": 3,
+      "n": 425
     },
     {
       "s": "Mixed Revision",
@@ -45576,7 +45912,8 @@
         "Departments consisting of gray and white matter",
         "Cervical, thoracic, lumbar and sacral divisions"
       ],
-      "c": 3
+      "c": 3,
+      "n": 426
     },
     {
       "s": "Mixed Revision",
@@ -45588,7 +45925,8 @@
         "5 lumbar and 1-2 sacral roots of spinal nerves",
         "3-5 lumbar roots of spinal nerves"
       ],
-      "c": 0
+      "c": 0,
+      "n": 427
     },
     {
       "s": "Mixed Revision",
@@ -45600,7 +45938,8 @@
         "technically simple operation",
         "operation that can be performed by any surgeon"
       ],
-      "c": 1
+      "c": 1,
+      "n": 428
     },
     {
       "s": "Mixed Revision",
@@ -45612,7 +45951,8 @@
         "any operation performed for concomitant disease",
         "incorrectly selected operation"
       ],
-      "c": 0
+      "c": 0,
+      "n": 429
     },
     {
       "s": "Mixed Revision",
@@ -45624,7 +45964,8 @@
         "vena portae",
         "vena umbilicalis"
       ],
-      "c": 3
+      "c": 3,
+      "n": 430
     },
     {
       "s": "Mixed Revision",
@@ -45636,7 +45977,8 @@
         "acute ischemia of pelvic organs",
         "acute adrenal insufficiency"
       ],
-      "c": 1
+      "c": 1,
+      "n": 431
     },
     {
       "s": "Mixed Revision",
@@ -45648,7 +45990,8 @@
         "for duodenoscopy",
         "for portohepatography"
       ],
-      "c": 2
+      "c": 2,
+      "n": 432
     },
     {
       "s": "Mixed Revision",
@@ -45660,7 +46003,8 @@
         "2 walls and 4 holes",
         "4 walls and 3 holes"
       ],
-      "c": 2
+      "c": 2,
+      "n": 434
     },
     {
       "s": "Mixed Revision",
@@ -45671,7 +46015,8 @@
         "pancreatic duct",
         "hepatic veins"
       ],
-      "c": 0
+      "c": 0,
+      "n": 435
     },
     {
       "s": "Mixed Revision",
@@ -45682,7 +46027,8 @@
         "hepatic-duodenal ligament",
         "phrenic-colic ligament."
       ],
-      "c": 1
+      "c": 1,
+      "n": 436
     },
     {
       "s": "Mixed Revision",
@@ -45693,7 +46039,8 @@
         "hepato-duodenal ligament",
         "left gastro-phrenic"
       ],
-      "c": 2
+      "c": 2,
+      "n": 437
     },
     {
       "s": "Mixed Revision",
@@ -45705,7 +46052,8 @@
         "in the aorta",
         "in the pulmonary trunk"
       ],
-      "c": 1
+      "c": 1,
+      "n": 439
     },
     {
       "s": "Mixed Revision",
@@ -45716,7 +46064,8 @@
         "in the aorta",
         "in the pulmonary artery"
       ],
-      "c": 0
+      "c": 0,
+      "n": 440
     },
     {
       "s": "Mixed Revision",
@@ -45728,7 +46077,8 @@
         "nervus hipoglossus",
         "nervus laringeus recurens"
       ],
-      "c": 4
+      "c": 4,
+      "n": 441
     },
     {
       "s": "Mixed Revision",
@@ -45739,7 +46089,8 @@
         "3 cm above the middle of the clavicle",
         "at the midpoint of the posterior margin of the sternocleidomastoid muscle"
       ],
-      "c": 0
+      "c": 0,
+      "n": 442
     },
     {
       "s": "Mixed Revision",
@@ -45750,7 +46101,8 @@
         "on the anterior-lower border of the Schipo's triangle",
         "over the upper side of the Schipo's triangle"
       ],
-      "c": 0
+      "c": 0,
+      "n": 443
     },
     {
       "s": "Mixed Revision",
@@ -45761,7 +46113,8 @@
         "branches of the external carotid artery, abducens, oculomotor and orbital nerves",
         "internal carotid artery, oculomotor nerve, abducens nerve"
       ],
-      "c": 3
+      "c": 3,
+      "n": 444
     },
     {
       "s": "Mixed Revision",
@@ -45772,7 +46125,8 @@
         "sigmoid",
         "greater fossa"
       ],
-      "c": 2
+      "c": 2,
+      "n": 445
     },
     {
       "s": "Mixed Revision",
@@ -45783,7 +46137,8 @@
         "due to elevated cerebrospinal fluid pressure",
         "because of high venous pressure"
       ],
-      "c": 1
+      "c": 1,
+      "n": 446
     },
     {
       "s": "Mixed Revision",
@@ -45794,7 +46149,8 @@
         "straight",
         "transverse"
       ],
-      "c": 0
+      "c": 0,
+      "n": 447
     },
     {
       "s": "Mixed Revision",
@@ -45805,7 +46161,8 @@
         "in the middle of the lin. spinoumbilicalis",
         "at the middle of lin. bispinalis (spinarum)"
       ],
-      "c": 1
+      "c": 1,
+      "n": 447
     },
     {
       "s": "Mixed Revision",
@@ -45816,7 +46173,8 @@
         "on the border of the middle and outer third of lin. bispinalis (right)",
         "at the border of the medial and middle third of lin. spinoumbiliсalis"
       ],
-      "c": 2
+      "c": 2,
+      "n": 448
     },
     {
       "s": "Mixed Revision",
@@ -45827,7 +46185,8 @@
         "internal oblique abdominal muscle",
         "transverse abdominal muscle"
       ],
-      "c": 2
+      "c": 2,
+      "n": 449
     },
     {
       "s": "Mixed Revision",
@@ -45838,7 +46197,8 @@
         "internal oblique abdominal muscle",
         "aponeurosis of the transverse abdominal muscle"
       ],
-      "c": 3
+      "c": 3,
+      "n": 450
     }
   ]
 }
