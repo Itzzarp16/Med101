@@ -42731,6 +42731,19 @@
     },
     {
       "s": "Head & Face",
+      "q": "What passes through the foramen lacerum?",
+      "o": [
+        "facial nerve",
+        "mandibular nerve",
+        "internal jugular vein",
+        "maxillar nerve",
+        "middle meningeal artery"
+      ],
+      "c": 0,
+      "n": 85
+    },
+    {
+      "s": "Head & Face",
       "q": "What does subarachnoid space contain?",
       "o": [
         "venous blood",
@@ -46208,6 +46221,15 @@
       ],
       "c": 2,
       "n": 411
+    },
+    {
+      "s": "Mixed Revision",
+      "q": "State the borders of subperitoneal compartment of small pelvis.",
+      "o": [
+        "peritoneum and pelvic fascia"
+      ],
+      "c": 0,
+      "n": 412
     },
     {
       "s": "Mixed Revision",
