@@ -2,6 +2,13 @@
   "pdfs": [
     {
       "semesterId": "y2s1",
+      "subject": "Community Medicine",
+      "filename": "community-medicine.pdf",
+      "path": "/answer-keys/semester-3/community-medicine.pdf",
+      "updatedAt": "2026-12-21T18:11:43Z"
+    },
+    {
+      "semesterId": "y2s1",
       "subject": "Microbiology",
       "filename": "microbiology.pdf",
       "path": "/answer-keys/semester-3/microbiology.pdf",
