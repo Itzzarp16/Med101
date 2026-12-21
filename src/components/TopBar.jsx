@@ -58,12 +58,13 @@ export default function TopBar({ onHome, onLeaderboard, onSettings, onFriends, o
   // entirely; turning it off brings the entry back.
   const premiumPaused = usePremiumPaused();
   const [onlineCount, setOnlineCount] = useState(null);
+  const [onlineApprox, setOnlineApprox] = useState(false);
   const [onlineNames, setOnlineNames] = useState(null);
   const [showOnlineList, setShowOnlineList] = useState(false);
 
   // Everyone signed in gets the count.
   useEffect(() => {
-    const unsub = subscribeToOnlineCount(setOnlineCount);
+    const unsub = subscribeToOnlineCount((n, approx) => { setOnlineCount(n); setOnlineApprox(!!approx); });
     return unsub;
   }, []);
 
@@ -111,14 +112,14 @@ export default function TopBar({ onHome, onLeaderboard, onSettings, onFriends, o
             <button
               className="topbar-online topbar-online-btn"
               title="Tap to see who's online"
-              aria-label={`${onlineCount} students online - tap to see who`}
+              aria-label={`${onlineApprox ? 'about ' : ''}${onlineCount} students online - tap to see who`}
               onClick={() => { playTapSound(); setShowOnlineList((v) => !v); }}
             >
-              <span className="topbar-online-dot" /> {onlineCount} online
+              <span className="topbar-online-dot" /> {onlineApprox ? '~' : ''}{onlineCount} online
             </button>
           ) : (
             <span className="topbar-online" title="Students currently connected right now">
-              <span className="topbar-online-dot" /> {onlineCount} online
+              <span className="topbar-online-dot" /> {onlineApprox ? '~' : ''}{onlineCount} online
             </span>
           )
         )}
