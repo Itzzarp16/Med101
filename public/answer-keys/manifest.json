@@ -16,6 +16,13 @@
     },
     {
       "semesterId": "y2s1",
+      "subject": "Pathology 1",
+      "filename": "pathology-1.pdf",
+      "path": "/answer-keys/semester-3/pathology-1.pdf",
+      "updatedAt": "2026-12-21T18:29:54Z"
+    },
+    {
+      "semesterId": "y2s1",
       "subject": "Physiology 2",
       "filename": "physiology-2.pdf",
       "path": "/answer-keys/semester-3/physiology-2.pdf",
