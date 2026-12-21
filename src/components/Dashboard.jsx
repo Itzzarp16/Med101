@@ -1,4 +1,4 @@
-import { subscribeToLiveCounts } from '../lib/presenceLazy';
+import { subscribeToStudyingCounts } from '../lib/presenceLazy';
 import { subjectSlug } from '../lib/featureTracking';
 import { useEffect, useMemo, useState } from 'react';
 import { questionKeyFor } from '../lib/reviewQueue';
@@ -209,7 +209,7 @@ export default function Dashboard({ resumeCard, mainSubjectMeta, subjectGroup, s
   const [studying, setStudying] = useState({});
   useEffect(() => {
     if (guest || !user) return undefined;
-    return subscribeToLiveCounts((c) => setStudying(c.bySubject));
+    return subscribeToStudyingCounts(setStudying);
   }, [guest, user]);
   const examBySubject = {};
   for (const e of exams) {

@@ -4,7 +4,7 @@ import { collection, onSnapshot, query, where } from 'firebase/firestore';
 import { db } from '../lib/firebase';
 import { useAuth } from '../lib/AuthContext';
 import { playTapSound } from '../lib/sounds';
-import { subscribeToLiveCounts, subscribeToOnlineNames } from '../lib/presenceLazy';
+import { subscribeToOnlineCount, subscribeToOnlineNames } from '../lib/presenceLazy';
 import { subscribeToMyInvites } from '../lib/invites';
 import { subscribeToFriendRequests } from '../lib/friends';
 import usePremiumPaused from '../lib/usePremiumPaused';
@@ -63,7 +63,7 @@ export default function TopBar({ onHome, onLeaderboard, onSettings, onFriends, o
 
   // Everyone signed in gets the count.
   useEffect(() => {
-    const unsub = subscribeToLiveCounts((c) => setOnlineCount(c.online));
+    const unsub = subscribeToOnlineCount(setOnlineCount);
     return unsub;
   }, []);
 
