@@ -24,7 +24,6 @@ import AdminSecurityScreen from './AdminSecurityScreen';
 import AdminSignInPageScreen from './AdminSignInPageScreen';
 import AdminRedeemCodesScreen from './AdminRedeemCodesScreen';
 import AdminActivityScreen from './AdminActivityScreen';
-import AdminLiveScreen from './AdminLiveScreen';
 import AdminBackupScreen from './AdminBackupScreen';
 import AdminMaintenanceScreen from './AdminMaintenanceScreen';
 import { enrolledTotpFactors } from '../lib/mfa';
@@ -65,7 +64,6 @@ const NAV_GROUPS = [
     { id: 'reports', icon: '🚩', label: 'Question Reports', desc: 'Questions students flagged' },
   ] },
   { title: 'Students', hue: 160, tabs: [
-    { id: 'live', icon: '🟢', label: 'Live Now', desc: 'Who is online and what they are practicing' },
     { id: 'users', icon: '🔍', label: 'User Detail', desc: 'Look up and manage a student' },
     { id: 'analytics', icon: '📊', label: 'Usage Analytics', desc: 'See how the site is being used' },
     { id: 'insights', icon: '🧭', label: 'Feature Insights', desc: 'Which features and quiz modes students use' },
@@ -108,7 +106,6 @@ function AdminScreenFor({ tab, semesters, semesterMainSubjects, home }) {
     case 'signin-page': return <AdminSignInPageScreen />;
     case 'redeem-codes': return <AdminRedeemCodesScreen />;
     case 'activity': return <AdminActivityScreen />;
-    case 'live': return <AdminLiveScreen semesterMainSubjects={semesterMainSubjects} />;
     default: return null;
   }
 }
