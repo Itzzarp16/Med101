@@ -5,9 +5,9 @@ import './AdminTheme.css';
 
 // Admin portal tab: who is online right now and what they are practicing.
 // Reads the Realtime Database presence + "studying" data (admin-only names).
-// Entries older than 90s are ignored, re-checked every 20s so an idle phone
+// Entries older than 7 minutes are ignored, re-checked every 20s so an idle phone
 // drops off the list on its own.
-const STALE_MS = 90 * 1000;
+const STALE_MS = 420 * 1000;
 
 export default function AdminLiveScreen({ semesterMainSubjects = {} }) {
   const [raw, setRaw] = useState(null);
@@ -30,9 +30,7 @@ export default function AdminLiveScreen({ semesterMainSubjects = {} }) {
     const now = Date.now();
     const fresh = (e) => e?.ts && now - e.ts < STALE_MS;
     const practicing = {}; // uid -> subject slug
-    Object.entries(raw.studying || {}).forEach(([slug, users]) => {
-      Object.entries(users || {}).forEach(([uid, e]) => { if (fresh(e)) practicing[uid] = slug; });
-    });
+    Object.entries(raw.presence || {}).forEach(([uid, e]) => { if (fresh(e) && e.s) practicing[uid] = e.s; });
     const people = new Map();
     Object.entries(raw.names || {}).forEach(([uid, e]) => { if (fresh(e)) people.set(uid, { uid, name: e.name || 'Student' }); });
     Object.keys(practicing).forEach((uid) => { if (!people.has(uid)) people.set(uid, { uid, name: 'Student' }); });
@@ -53,7 +51,7 @@ export default function AdminLiveScreen({ semesterMainSubjects = {} }) {
     <div>
       <h1 className="std-title">🟢 Live Now</h1>
       <p style={{ color: 'var(--text3)', fontSize: 13.5, marginTop: 4 }}>
-        Who is online right now and which subject they are practicing. Updates live; a student drops off about 90 seconds after closing the app or switching away.
+        Who is online right now and which subject they are practicing. Updates live; a student drops off right away when they close the app or switch away, or after about 7 minutes at most.
       </p>
 
       {view == null ? (
