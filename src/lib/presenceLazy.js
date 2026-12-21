@@ -19,4 +19,5 @@ export const startPresenceHeartbeat = (uid, displayName) => lazyStart('startPres
 export const subscribeToOnlineCount = (callback) => lazyStart('subscribeToOnlineCount', callback);
 export const subscribeToOnlineNames = (callback) => lazyStart('subscribeToOnlineNames', callback);
 export const startStudying = (uid, subjectName) => lazyStart('startStudying', uid, subjectName);
+export const subscribeToLiveDetail = (callback) => lazyStart('subscribeToLiveDetail', callback);
 export const subscribeToStudyingCounts = (callback) => lazyStart('subscribeToStudyingCounts', callback);

@@ -157,3 +157,15 @@ export function subscribeToStudyingCounts(callback) {
     callback(counts);
   }, () => callback({}));
 }
+
+// Admin-only live view: the raw "who is online" names and "who is practicing
+// which subject" trees, so the screen can drop stale entries itself on a timer.
+// callback({ names: {uid: {name, ts}}, studying: {slug: {uid: {ts}}} })
+export function subscribeToLiveDetail(callback) {
+  let names = {};
+  let studying = {};
+  const emit = () => callback({ names, studying });
+  const u1 = onValue(ref(rtdb, 'presenceNames'), (s) => { names = s.val() || {}; emit(); }, () => { names = {}; emit(); });
+  const u2 = onValue(ref(rtdb, 'studying'), (s) => { studying = s.val() || {}; emit(); }, () => { studying = {}; emit(); });
+  return () => { u1(); u2(); };
+}
