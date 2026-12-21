@@ -1,3 +1,5 @@
+import { subscribeToStudyingCounts } from '../lib/presenceLazy';
+import { subjectSlug } from '../lib/featureTracking';
 import { useEffect, useMemo, useState } from 'react';
 import { questionKeyFor } from '../lib/reviewQueue';
 import SubjectCard from './SubjectCard';
@@ -203,6 +205,12 @@ export default function Dashboard({ resumeCard, mainSubjectMeta, subjectGroup, s
   // Exam dates for this semester: one card at the top plus a date line on each subject.
   // (Visitors who aren't signed in can't read them, so skip the lookup.)
   const exams = useExams(guest ? null : semesterId);
+  // Live "N practicing now" per subject (Realtime Database; signed-in students only).
+  const [studying, setStudying] = useState({});
+  useEffect(() => {
+    if (guest || !user) return undefined;
+    return subscribeToStudyingCounts(setStudying);
+  }, [guest, user]);
   const examBySubject = {};
   for (const e of exams) {
     const status = examStatus(e);
@@ -372,6 +380,7 @@ export default function Dashboard({ resumeCard, mainSubjectMeta, subjectGroup, s
                 build
                 hue={subjectHueIndex(name, mainSubjectMeta)}
                 exam={guest ? null : (examBySubject[name] || null)}
+                live={guest ? 0 : (studying[subjectSlug(name)] || 0)}
                 progress={prog && prog.answered > 0 ? { answered: prog.answered, pct: Math.round((prog.correct / prog.answered) * 100) } : null}
                 onClick={() => (guest ? (guestPreviewSubjects?.has(name) ? onSelectSubject?.(name) : onLoginRequired?.(name)) : hasQuestions ? onSelectSubject?.(name) : onComingSoon?.(name))}
               />

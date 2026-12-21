@@ -108,3 +108,52 @@ export function subscribeToOnlineNames(callback) {
     callback(fresh);
   });
 }
+
+// ── "N students practicing <subject> right now" ───────────────────────────
+// studying/{subjectSlug}/{uid} -> { ts }. Written only while a student is in a
+// quiz for that subject and the tab is visible; removed on leaving the quiz or
+// on disconnect, and readers ignore stale entries - same recipe as presence
+// above, and it rides the same already-open connection. Anyone signed in can
+// read the counts (as with presence), nobody can write another student's entry.
+function slugOf(name) {
+  return String(name || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 56);
+}
+
+export function startStudying(uid, subjectName) {
+  const slug = slugOf(subjectName);
+  if (!uid || !slug) return () => {};
+  const entryRef = ref(rtdb, `studying/${slug}/${uid}`);
+  const connectedRef = ref(rtdb, '.info/connected');
+  let heartbeatId = null;
+
+  const beat = () => set(entryRef, { ts: rtdbServerTimestamp() });
+  function startBeat() { if (!heartbeatId) { beat(); heartbeatId = setInterval(beat, HEARTBEAT_INTERVAL_MS); } }
+  function stopBeat() { if (heartbeatId) { clearInterval(heartbeatId); heartbeatId = null; } }
+  function onVis() { if (document.visibilityState === 'visible') startBeat(); else stopBeat(); }
+
+  const unsubConnected = onValue(connectedRef, (snap) => {
+    if (snap.val() === false) return;
+    onDisconnect(entryRef).remove().then(() => { if (document.visibilityState === 'visible') startBeat(); });
+  });
+  document.addEventListener('visibilitychange', onVis);
+
+  return () => {
+    unsubConnected();
+    document.removeEventListener('visibilitychange', onVis);
+    stopBeat();
+    set(entryRef, null);
+  };
+}
+
+// callback({ [subjectSlug]: number }) with only fresh entries counted.
+export function subscribeToStudyingCounts(callback) {
+  return onValue(ref(rtdb, 'studying'), (snap) => {
+    const val = snap.val() || {};
+    const counts = {};
+    Object.entries(val).forEach(([slug, users]) => {
+      const n = Object.values(users || {}).filter((e) => isFresh(e?.ts)).length;
+      if (n > 0) counts[slug] = n;
+    });
+    callback(counts);
+  }, () => callback({}));
+}

@@ -6,6 +6,7 @@ import { updateStreakOnActivity } from '../lib/streak';
 import { markQuestionsSeen, recordQuestionResults } from '../lib/seenQuestions';
 import { trackQuizFinish } from '../lib/featureTracking';
 import { shareScoreCard } from '../lib/scoreCard';
+import { startStudying } from '../lib/presenceLazy';
 import { recordBatchStats, loadBatchStats, trickyInfo } from '../lib/questionStats';
 import { submitLeaderboardResult } from '../lib/leaderboard';
 import { submitRoomResult } from '../lib/rooms';
@@ -155,6 +156,11 @@ export default function QuizScreen({ guest = false, onSignIn, mainSubject, topic
   const [showReview, setShowReview] = useState(false);
   const [markedIdx, setMarkedIdx] = useState(() => new Set()); // mock: questions marked for review
   const [confirmSubmit, setConfirmSubmit] = useState(false); // mock: "submit exam?" sheet
+  // Counts toward "N practicing now" on the dashboard while this quiz is open.
+  useEffect(() => {
+    if (!user || guest || !mainSubject) return undefined;
+    return startStudying(user.uid, mainSubject);
+  }, [user, guest, mainSubject]);
   const [sharing, setSharing] = useState(false);
   const [shareNote, setShareNote] = useState('');
   const [batchStats, setBatchStats] = useState(null); // batch-wide miss rates for the Tricky badge

@@ -347,3 +347,29 @@
   display: block; margin-top: 6px; color: var(--text3);
   font: 500 10.5px/1.4 var(--font-mono, monospace); letter-spacing: .01em;
 }
+
+/* Live "N students practicing now" line (Realtime Database). The dot pulses
+   with transform/opacity only, and holds still for reduced-motion users. */
+.subj-live {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--green, #30f28a);
+}
+.subj-live i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+  animation: subj-live-pulse 1.8s ease-in-out infinite;
+}
+@keyframes subj-live-pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.5); opacity: 0.45; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .subj-live i { animation: none; }
+}
