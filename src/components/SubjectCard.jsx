@@ -181,7 +181,7 @@ function formatAdded(iso) {
   return d.toLocaleString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' });
 }
 
-export default function SubjectCard({ index, emoji, name, desc, questionCount, topicCount, addedAt, trace, progress, exam, live, build, hideArrow, hue, onClick }) {
+export default function SubjectCard({ index, emoji, name, desc, questionCount, topicCount, addedAt, trace, progress, exam, build, hideArrow, hue, onClick }) {
   // `hue` (0-11) = this subject's own colour from styles/subjectTheme.css; falls back to the old hashed colour.
   const accent = trace ? (hue != null ? 'var(--hue)' : traceColorFor(name)) : null;
 
@@ -211,13 +211,6 @@ export default function SubjectCard({ index, emoji, name, desc, questionCount, t
         {exam && (
           <span className={exam.days <= 7 ? 'subj-exam soon' : 'subj-exam'}>
             📅 Exam {exam.dateText} · {exam.daysText}{exam.note ? ` (${exam.note})` : ''}
-          </span>
-        )}
-
-        {live > 0 && (
-          <span className="subj-live">
-            <i aria-hidden="true" />
-            {live} {live === 1 ? 'student' : 'students'} practicing now
           </span>
         )}
 
