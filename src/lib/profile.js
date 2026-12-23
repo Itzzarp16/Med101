@@ -184,7 +184,13 @@ export function usernameFormatError(rawName) {
   return null;
 }
 
+async function assertNameNotLocked(uid) {
+  const snap = await getDoc(doc(db, 'users', uid));
+  if (snap.exists() && snap.data().nameLocked) throw new Error('An admin set your name. Contact support to change it.');
+}
+
 export async function updateDisplayName(user, newName) {
+  await assertNameNotLocked(user.uid);
   const trimmed = newName.trim();
   if (!trimmed) throw new Error('Name cannot be empty.');
   await updateProfile(user, { displayName: trimmed });
@@ -207,6 +213,7 @@ export async function claimUsername(user, rawName) {
   const normalized = normalize(display);
   const formatError = usernameFormatError(display);
   if (formatError) throw new Error(formatError);
+  await assertNameNotLocked(user.uid);
 
   const newRef = doc(db, 'usernames', usernameDocId(display));
   const userRef = doc(db, 'users', user.uid);

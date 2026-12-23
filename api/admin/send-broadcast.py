@@ -68,6 +68,7 @@ import json
 import os
 import re
 import time
+import unicodedata
 from datetime import date, datetime, timedelta, timezone
 from urllib.parse import parse_qs, quote, urlparse
 
@@ -585,6 +586,8 @@ class handler(BaseHTTPRequestHandler):
                 return self._stats(db)
             if action == 'history':
                 return self._history(db)
+            if action == 'rename':
+                return self._rename(db, payload)
             if action == 'backup-status':
                 return self._send(200, backup_status(db))
             if action == 'backup-set-auto':
@@ -620,6 +623,43 @@ class handler(BaseHTTPRequestHandler):
         return self._send(200, {
             'ok': True, 'devices': len(devices), 'students': len(uids), 'bySemester': by_sem,
         })
+
+    def _rename(self, db, payload):
+        """Admin changes a student's name / username (e.g. vulgar leaderboard names)."""
+        uid = str(payload.get('uid') or '')
+        name = _clean(payload.get('name'), 40)
+        username = _clean(payload.get('username'), 30).lstrip('@').strip()
+        if not uid or '/' in uid or not name:
+            return self._send(400, {'error': 'A student and a name are required.'})
+        user_ref = db.collection('users').document(uid)
+        snap = user_ref.get()
+        if not snap.exists:
+            return self._send(404, {'error': 'Student not found.'})
+        data = snap.to_dict() or {}
+        update = {'displayName': name, 'nameLocked': bool(payload.get('lock'))}
+
+        def key(n):
+            return username_doc_id(unicodedata.normalize('NFC', n).lower())
+
+        if username and username != data.get('username'):
+            names = db.collection('usernames')
+            new_ref = names.document(key(username))
+            taken = new_ref.get()
+            if taken.exists and (taken.to_dict() or {}).get('uid') != uid:
+                return self._send(409, {'error': 'That username is already taken.'})
+            old = data.get('usernameNormalized')
+            if old and key(old) != new_ref.id:
+                names.document(key(old)).delete()
+            new_ref.set({'uid': uid, 'username': username})
+            update['username'] = username
+            update['usernameNormalized'] = unicodedata.normalize('NFC', username).lower()
+
+        fb_auth.update_user(uid, display_name=name)
+        user_ref.set(update, merge=True)
+        board = db.collection('leaderboard').document(uid)
+        if board.get().exists:
+            board.update({'displayName': name})
+        return self._send(200, {'ok': True, 'name': name, 'username': update.get('username')})
 
     def _history(self, db):
         rows = []

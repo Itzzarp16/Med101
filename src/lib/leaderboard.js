@@ -37,6 +37,8 @@ function resolveScope(scopeKey) {
 export async function submitLeaderboardResult(user, subjTotals, semTotals, overall, photoURL) {
   if (!user) return false;
   try {
+    // Pick up a name an admin changed since this device signed in.
+    await user.reload().catch(() => {});
     const ref = doc(db, 'leaderboard', user.uid);
     const snap = await getDoc(ref);
     const data = snap.exists() ? snap.data() : {};

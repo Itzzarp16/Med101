@@ -9,6 +9,7 @@ import { setAccountDisabled, deleteAccount } from '../lib/adminAccountActions';
 import { buildUserDataExportPdf, emailDataExportToUser } from '../lib/dataExport';
 import { subscribeToMyPremiumStatus, grantPremiumDirectly } from '../lib/subscription';
 import './AdminUserDetailScreen.css';
+import AdminRenameCard from './AdminRenameCard';
 
 // Just for the "· Semester N only" note next to an active subscription
 // below - same 6 values AuthScreen/SettingsScreen use for
@@ -603,6 +604,15 @@ export default function AdminUserDetailScreen({ onBack, initialUid , hideBack = 
               </button>
             </div>
           </div>
+
+          <AdminRenameCard
+            key={result.uid}
+            student={result}
+            onRenamed={(patch) => {
+              setResult((r) => ({ ...r, ...patch }));
+              setAllUsers((list) => list && list.map((u) => (u.uid === result.uid ? { ...u, ...patch } : u)));
+            }}
+          />
 
           {/* Account */}
           <div className="aud-card stagger-in" style={{ '--stagger-i': 5 }}>
