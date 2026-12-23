@@ -122,7 +122,7 @@ export default function TermsAndConditions() {
           <li>Share your account/login with others</li>
           <li>Attempt to bypass the single-device/session restriction</li>
           <li>Attempt to gain unauthorized access to any part of Med101 or another user's data</li>
-          <li>Scrape, copy, or redistribute Med101's question bank or other content</li>
+          <li>Scrape, copy, or redistribute the study material on Med101, which belongs to the college or its original authors</li>
           <li>Use Med101 in any way that disrupts the platform or other users</li>
           <li>Use a vulgar, abusive or offensive name or username</li>
         </ul>
