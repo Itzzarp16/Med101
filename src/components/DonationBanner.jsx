@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { doc, getDoc } from 'firebase/firestore';
+import { doc, onSnapshot } from 'firebase/firestore';
 import { db } from '../lib/firebase';
 import LiveQrCode from './LiveQrCode';
 
@@ -26,9 +26,8 @@ export function DonationView({ upiId, message }) {
 export default function DonationBanner() {
   const [d, setD] = useState(null);
   useEffect(() => {
-    let alive = true;
-    getDoc(doc(db, 'config', 'donation')).then((s) => { if (alive && s.exists()) setD(s.data()); }).catch(() => {});
-    return () => { alive = false; };
+    // Live: an admin's save shows or hides the banner without a page reload.
+    return onSnapshot(doc(db, 'config', 'donation'), (s) => setD(s.exists() ? s.data() : null), () => {});
   }, []);
   return d?.enabled && d.upiId ? <DonationView upiId={d.upiId} message={d.message} /> : null;
 }
