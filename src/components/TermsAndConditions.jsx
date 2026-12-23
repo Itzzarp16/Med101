@@ -124,7 +124,12 @@ export default function TermsAndConditions() {
           <li>Attempt to gain unauthorized access to any part of Med101 or another user's data</li>
           <li>Scrape, copy, or redistribute Med101's question bank or other content</li>
           <li>Use Med101 in any way that disrupts the platform or other users</li>
+          <li>Use a vulgar, abusive or offensive name or username</li>
         </ul>
+        <p>
+          <strong>Notice:</strong> any student who uses a vulgar name can be
+          banned from the platform.
+        </p>
       </Section>
 
       <Section toc={toc} i={at('warranties')}>
@@ -147,7 +152,8 @@ export default function TermsAndConditions() {
       <Section toc={toc} i={at('termination')}>
     <p>
           We may suspend or terminate an account that violates these
-          Terms, including sharing login credentials or attempting to
+          Terms, including using a vulgar, abusive or offensive name or
+          username, sharing login credentials or attempting to
           circumvent the single-device restriction.
         </p>
       </Section>

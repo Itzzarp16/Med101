@@ -48,6 +48,11 @@ export function LegalPageFrame({ current, eyebrow, title, updated, lead, toc, ch
         ))}
       </nav>
       <p className="lp-foot">© 2026 Med101 · Learn. Practice. Improve.</p>
+      <p className="recaptcha-note">
+        This site is protected by reCAPTCHA and the Google{' '}
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a> and{' '}
+        <a href="https://policies.google.com/terms" target="_blank" rel="noopener noreferrer">Terms of Service</a> apply.
+      </p>
     </div>
   );
 }

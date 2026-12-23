@@ -1759,3 +1759,9 @@ html[data-vt][data-nav='back']::view-transition-new(root) { animation-name: vt-n
   }
   .admin-wide .std-screen { zoom: 1; }
 }
+
+/* The floating reCAPTCHA badge covered page text. Google allows hiding it when
+   the .recaptcha-note wording is shown (LegalFooter, LegalPageFrame). */
+.grecaptcha-badge { visibility: hidden; }
+.recaptcha-note { margin: 10px auto 0; max-width: 360px; font-size: 11px; line-height: 1.5; opacity: .65; text-align: center; }
+.recaptcha-note a { color: inherit; text-decoration: underline; }
