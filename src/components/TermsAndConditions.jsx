@@ -31,7 +31,7 @@ export default function TermsAndConditions() {
       current="terms"
       eyebrow="Legal"
       title="Terms & Conditions"
-      updated="6 November 2026"
+      updated="23 December 2026"
       toc={toc}
     >
       <p className="lp-intro">
@@ -100,12 +100,19 @@ export default function TermsAndConditions() {
       </Section>
 
       <Section toc={toc} i={at('content')}>
-    <p>
-          Quiz questions, explanations, notices, and other material on
-          Med101 belong to Med101 or its licensors. You may use them for
-          your own personal study only - not for redistribution,
-          resale, or republishing elsewhere (including scraping the
-          platform to build another product).
+        <p>
+          The quiz questions and answer keys on Med101 come from college
+          material and belong to the college or their original authors.
+          Med101 does not claim ownership of them.
+        </p>
+        <p>
+          The Med101 name, design and software belong to Med101. Please use
+          the material for your own study only, and do not redistribute,
+          resell, republish or scrape it.
+        </p>
+        <p>
+          If you own any material here and want it corrected or removed,
+          please contact us.
         </p>
       </Section>
 
