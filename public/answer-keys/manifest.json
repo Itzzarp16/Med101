@@ -30,6 +30,13 @@
     },
     {
       "semesterId": "y2s1",
+      "subject": "Physiology (new 1000 questions)",
+      "filename": "physiology-new-1000-questions.pdf",
+      "path": "/answer-keys/semester-3/physiology-new-1000-questions.pdf",
+      "updatedAt": "2026-12-23T04:11:47Z"
+    },
+    {
+      "semesterId": "y2s1",
       "subject": "Physiology 2",
       "filename": "physiology-2.pdf",
       "path": "/answer-keys/semester-3/physiology-2.pdf",
