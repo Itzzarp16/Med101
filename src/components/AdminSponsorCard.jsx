@@ -52,7 +52,7 @@ export default function AdminSponsorCard() {
     <>
       <div className="std-header" style={{ marginTop: 28 }}>
         <h2 className="std-title">💼 Sponsor Banner</h2>
-        <p className="std-sub">One banner on the student home screen, marked “Sponsored”. A wide picture (about 3:1) looks best.</p>
+        <p className="std-sub">One banner on the student home screen. A wide picture (about 3:1) looks best.</p>
       </div>
       <div className="glass std-card">
         <label className="qmode-toggle-row">
