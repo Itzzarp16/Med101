@@ -25,7 +25,7 @@ export default function SponsorBanner() {
   if (!s) return null;
   const inner = (
     <>
-      <img src={s.image} alt="Sponsor" style={{ display: 'block', width: '100%', height: 'auto' }} />
+      <img src={s.image} alt="Sponsor" style={{ display: 'block', width: '100%', height: 'auto', maxHeight: 180, objectFit: 'contain' }} />
       <span style={tag}>Sponsored</span>
     </>
   );

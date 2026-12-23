@@ -308,6 +308,7 @@ export default function Dashboard({ resumeCard, mainSubjectMeta, subjectGroup, s
     <>
       <div className="screen-subject">
         {onRefresh && <PullToRefresh onRefresh={onRefresh} />}
+        {!guest && <SponsorBanner />}
         <div className="dashboard-greeting">
           <Mascot mood="wave" size={68} className="dashboard-mascot" />
           <div className="dashboard-greeting-text">{guest ? `${greeting.title} ${greeting.emoji}` : `${greeting.title}, ${firstName} ${greeting.emoji}`}</div>
@@ -337,7 +338,6 @@ export default function Dashboard({ resumeCard, mainSubjectMeta, subjectGroup, s
             <HomeNoticeBanner semesterId={semesterId} />
             <PendingInvites onAccept={onAcceptInvite} />
             <ExamCountdown exams={exams} />
-            <SponsorBanner />
           </div>
         )}
 
