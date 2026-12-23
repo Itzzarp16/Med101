@@ -106,6 +106,11 @@ export default function TermsAndConditions() {
           Med101 does not claim ownership of them.
         </p>
         <p>
+          <strong>About Med101 Maxx:</strong> we don&apos;t claim the questions are
+          ours. When you pay for Maxx, you are paying only for server, cloud and
+          maintenance costs.
+        </p>
+        <p>
           The Med101 name, design and software belong to Med101. Please use
           the material for your own study only, and do not redistribute,
           resell, republish or scrape it.
