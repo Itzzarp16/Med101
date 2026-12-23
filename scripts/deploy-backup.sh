@@ -9,8 +9,8 @@ git clone --depth 1 -b react-rebuild https://github.com/Itzzarp16/Med101 "$WORK/
 cd "$WORK/app"
 
 # On the backup address, sign in on the same domain (works even if Vercel is down).
-sed -i "s|authDomain: 'auth.med101.space',|authDomain: location.hostname === 'med101-1.firebaseapp.com' ? location.hostname : 'auth.med101.space',|" src/lib/firebase.js
-grep -q "med101-1.firebaseapp.com' ?" src/lib/firebase.js || { echo "firebase.js changed, stopping"; exit 1; }
+sed -i "s|authDomain: 'auth.med101.space',|authDomain: ['med101-1.firebaseapp.com', 'backup.abhishekmed101.space'].includes(location.hostname) ? location.hostname : 'auth.med101.space',|" src/lib/firebase.js
+grep -q "'backup.abhishekmed101.space'" src/lib/firebase.js || { echo "firebase.js changed, stopping"; exit 1; }
 
 # Send .web.app visitors to the address where Google sign-in works.
 sed -i "0,/<head>/s|<head>|<head><script>if(location.hostname==='med101-1.web.app')location.replace('https://med101-1.firebaseapp.com'+location.pathname+location.search)</script>|" index.html
