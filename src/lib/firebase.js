@@ -13,7 +13,7 @@ import { getFirestore } from 'firebase/firestore';
 
 // The Firebase backup site signs in on its own domain, so it works without Vercel.
 const host = typeof window === 'undefined' ? '' : window.location.hostname;
-const isBackupHost = ['abhishekmed101.space', 'www.abhishekmed101.space'].includes(host);
+const isBackupHost = ['abhishekmed101.space', 'www.abhishekmed101.space', 'backup.abhishekmed101.space', 'med101-1.firebaseapp.com'].includes(host);
 
 const firebaseConfig = {
   apiKey: 'AIzaSyD_iSCYOkHdH1DS46dTgBjUnHVJijQa0qs',

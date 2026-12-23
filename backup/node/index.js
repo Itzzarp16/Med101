@@ -3,7 +3,7 @@ import { onRequest } from 'firebase-functions/https';
 import { defineSecret } from 'firebase-functions/params';
 
 const BACKUP_ENV = defineSecret('BACKUP_ENV');
-const BACKUP_ORIGINS = ['https://abhishekmed101.space', 'https://www.abhishekmed101.space', 'https://med101-1.web.app'];
+const BACKUP_ORIGINS = ['https://backup.abhishekmed101.space', 'https://med101-1.firebaseapp.com', 'https://abhishekmed101.space', 'https://www.abhishekmed101.space', 'https://med101-1.web.app'];
 
 const ROUTES = {
   '/api/ai-explanation': './app/api/ai-explanation.js',

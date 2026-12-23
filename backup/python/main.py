@@ -8,7 +8,7 @@ from email.message import Message
 from firebase_functions import https_fn, options
 
 APP_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'app', 'api')
-BACKUP_ORIGINS = {'https://abhishekmed101.space', 'https://www.abhishekmed101.space', 'https://med101-1.web.app'}
+BACKUP_ORIGINS = {'https://backup.abhishekmed101.space', 'https://med101-1.firebaseapp.com', 'https://abhishekmed101.space', 'https://www.abhishekmed101.space', 'https://med101-1.web.app'}
 
 # auth/handoff is left out on purpose: it needs auth.med101.space, which is on Vercel.
 ROUTES = {

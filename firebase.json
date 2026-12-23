@@ -16,6 +16,7 @@
       { "source": "**", "destination": "/index.html" }
     ],
     "headers": [
+      { "source": "**", "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }] },
       { "source": "/@(|index.html|sw.js|version.json|manifest.webmanifest)",
         "headers": [{ "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" }] },
       { "source": "/assets/**",
