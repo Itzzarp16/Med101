@@ -42,7 +42,7 @@ const KIND = {
   default: { icon: '📢', tone: 'news' },
 };
 
-export default function NotificationCenterScreen({ onBack, onFriends }) {
+export default function NotificationCenterScreen({ onBack, onFriends, onOpenScreen }) {
   const { user, profile } = useAuth();
   const myUsername = profile?.username || '';
   const [items, setItems] = useState([]);
@@ -108,7 +108,9 @@ export default function NotificationCenterScreen({ onBack, onFriends }) {
     else if (item.screen && item.screen !== 'home') {
       // An answer-key notice names its subject: open that PDF, not just the list.
       const key = item.screen === 'answer-key' && /^(.+) answer key is updated/.exec(item.body || '')?.[1];
-      window.location.assign('/?open=' + encodeURIComponent(item.screen) + (key ? '&key=' + encodeURIComponent(key) : ''));
+      // Switch screens inside the app - no page reload.
+      if (key) try { sessionStorage.setItem('med101_open_key', key); } catch { /* private mode */ }
+      onOpenScreen?.(item.screen);
     }
   }
 

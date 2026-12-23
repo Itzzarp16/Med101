@@ -731,7 +731,7 @@ export default function App() {
         <TopBar {...topBarProps} />
         <div className="screen-fade" key={screen}>
           <Suspense fallback={<ScreenFallback />}>
-            <NotificationCenterScreen onBack={goBack} onFriends={() => goTo('friends')} />
+            <NotificationCenterScreen onBack={goBack} onFriends={() => goTo('friends')} onOpenScreen={goTo} />
           </Suspense>
         </div>
       </div>
