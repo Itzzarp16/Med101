@@ -6,6 +6,7 @@ import { DEFAULT_PREMIUM_WARNING, savePremiumWarning } from '../lib/premiumWarni
 import { playTapSound } from '../lib/sounds';
 import LiquidSwitch from './LiquidSwitch';
 import AdminSponsorCard from './AdminSponsorCard';
+import AdminDonationCard from './AdminDonationCard';
 
 // Styled with the shared std-screen/glass/auth-input classes.
 // semesters/semesterMainSubjects (same shape useSemesterData() returns)
@@ -188,6 +189,7 @@ export default function AdminNoticeScreen({ onBack, hideBack = false, semesters 
 
       <PremiumWarningCard />
       <AdminSponsorCard />
+      <AdminDonationCard />
     </div>
   );
 }
