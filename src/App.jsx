@@ -446,7 +446,12 @@ export default function App() {
       window.history.replaceState(window.history.state, '', window.location.pathname + (qs0 ? `?${qs0}` : '') + window.location.hash);
       goTo('friends');
     }
+    const rememberKey = (key) => {
+      if (key) try { sessionStorage.setItem('med101_open_key', key); } catch { /* private mode */ }
+    };
     if (target) {
+      rememberKey(params.get('key'));
+      params.delete('key');
       params.delete('open');
       const qs = params.toString();
       window.history.replaceState(window.history.state, '', window.location.pathname + (qs ? `?${qs}` : '') + window.location.hash);
@@ -454,7 +459,7 @@ export default function App() {
     }
     function onSwMessage(e) {
       const t = e.data && e.data.type === 'open-screen' ? e.data.screen : null;
-      if (t && OPEN_SCREENS.includes(t)) goTo(t);
+      if (t && OPEN_SCREENS.includes(t)) { rememberKey(e.data.key); goTo(t); }
     }
     navigator.serviceWorker?.addEventListener('message', onSwMessage);
     return () => navigator.serviceWorker?.removeEventListener('message', onSwMessage);

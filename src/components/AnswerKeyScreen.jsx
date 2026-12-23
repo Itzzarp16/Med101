@@ -63,6 +63,15 @@ export default function AnswerKeyScreen({ activeSemesterId, onBack }) {
     return () => { alive = false; };
   }, []);
 
+  // Arrived from an answer-key notification: open that subject's PDF straight away.
+  useEffect(() => {
+    if (!pdfs.length || !activeSemesterId) return;
+    let key = null;
+    try { key = sessionStorage.getItem('med101_open_key'); sessionStorage.removeItem('med101_open_key'); } catch { /* private mode */ }
+    const match = key && pdfs.find((p) => p.semesterId === activeSemesterId && p.subject === key);
+    if (match) setViewingPdf(match);
+  }, [pdfs, activeSemesterId]);
+
   const semesterPdfs = useMemo(
     () => pdfs.filter((pdf) => pdf.semesterId === activeSemesterId),
     [pdfs, activeSemesterId],

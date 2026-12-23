@@ -105,7 +105,11 @@ export default function NotificationCenterScreen({ onBack, onFriends }) {
     playTapSound();
     markRead(item);
     if (item.kind === 'friendRequest' || item.kind === 'invite') onFriends?.();
-    else if (item.screen && item.screen !== 'home') window.location.assign('/?open=' + encodeURIComponent(item.screen));
+    else if (item.screen && item.screen !== 'home') {
+      // An answer-key notice names its subject: open that PDF, not just the list.
+      const key = item.screen === 'answer-key' && /^(.+) answer key is updated/.exec(item.body || '')?.[1];
+      window.location.assign('/?open=' + encodeURIComponent(item.screen) + (key ? '&key=' + encodeURIComponent(key) : ''));
+    }
   }
 
   const unread = items.filter(x => !x.read).length;

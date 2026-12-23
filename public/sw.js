@@ -34,7 +34,7 @@ self.addEventListener('push', (event) => {
     icon: '/icon-192.png',
     badge: '/icon-192.png',
     tag: d.tag || 'med101',
-    data: { url: d.url || '/', screen: d.screen || '' },
+    data: { url: d.url || '/', screen: d.screen || '', body: d.body || '' },
   };
   event.waitUntil((async () => {
     const wins = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
@@ -48,7 +48,9 @@ self.addEventListener('push', (event) => {
 self.addEventListener('notificationclick', (event) => {
   event.notification.close();
   const nd = event.notification.data || {};
-  const url = nd.url || '/';
+  let url = nd.url || '/';
+  const key = nd.screen === 'answer-key' ? (/^(.+) answer key is updated/.exec(nd.body || '') || [])[1] : '';
+  if (key) url = '/?open=answer-key&key=' + encodeURIComponent(key);
   const screen = nd.screen && nd.screen !== 'home' ? nd.screen : '';
   event.waitUntil((async () => {
     const wins = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
@@ -62,7 +64,7 @@ self.addEventListener('notificationclick', (event) => {
       const target = appWins.find((w) => w.focused) || appWins.find((w) => w.visibilityState === 'visible') || appWins[0];
       if ('focus' in target) { try { await target.focus(); } catch (e) { /* ignore */ } }
       // Tell every open app tab, so whichever one the student lands on opens it.
-      if (screen) appWins.forEach((w) => w.postMessage({ type: 'open-screen', screen }));
+      if (screen) appWins.forEach((w) => w.postMessage({ type: 'open-screen', screen, key }));
       return;
     }
     await self.clients.openWindow(url);
