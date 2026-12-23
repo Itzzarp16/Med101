@@ -107,8 +107,8 @@ export default function TermsAndConditions() {
         </p>
         <p>
           <strong>About Med101 Maxx:</strong> we don&apos;t claim the questions are
-          ours. When you pay for Maxx, you are paying only for server, cloud and
-          maintenance costs.
+          ours. The Maxx subscription fee goes only towards server, cloud and
+          hosting costs, which are the Firebase Blaze plan and Vercel Pro.
         </p>
         <p>
           The Med101 name, design and software belong to Med101. Please use
