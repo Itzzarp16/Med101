@@ -6,3 +6,4 @@ public/data/preview/
 .env.local
 *.log
 __pycache__/
+avatar-backup.jsonl

@@ -5,7 +5,7 @@ that belongs to them - which the browser can't do on its own (deleting
 an Auth user needs the Admin SDK).
 
 Removes: the Firebase Auth user, users/{uid} and all its subcollections,
-leaderboard/{uid}, presence/{uid}, and their usernames/{name} claim
+leaderboard/{uid}, presence/{uid}, avatars/{uid}/ in Storage, and their usernames/{name} claim
 (only if it still points at this uid). Payment/activation records are
 deliberately left alone - they're financial history, not profile data.
 
@@ -25,7 +25,7 @@ import re
 from http.server import BaseHTTPRequestHandler
 
 import firebase_admin
-from firebase_admin import credentials, auth as fb_auth, firestore
+from firebase_admin import credentials, auth as fb_auth, firestore, storage
 
 # Must exactly match ADMIN_EMAILS in src/lib/AuthContext.jsx,
 # api/upload-questions.py, api/admin/email-data-export.py and isAdmin()
@@ -146,6 +146,8 @@ class handler(BaseHTTPRequestHandler):
             return self._send(403, {'error': "Admin accounts can't be deleted here."})
 
         try:
+            for blob in storage.bucket('med101-1.firebasestorage.app').list_blobs(prefix=f'avatars/{uid}/'):
+                blob.delete()
             db.recursive_delete(user_ref)  # users/{uid} + every subcollection
             db.collection('leaderboard').document(uid).delete()
             db.collection('presence').document(uid).delete()
