@@ -461,8 +461,16 @@ export default function App() {
       const t = e.data && e.data.type === 'open-screen' ? e.data.screen : null;
       if (t && OPEN_SCREENS.includes(t)) { rememberKey(e.data.key); goTo(t); }
     }
+    // Menu choices made on the About / Contact / Privacy / Terms pages (SiteRouter.jsx).
+    function onPageOpen(e) {
+      if (e.detail === 'dashboard' || OPEN_SCREENS.includes(e.detail)) goTo(e.detail);
+    }
+    window.addEventListener('med101:open', onPageOpen);
     navigator.serviceWorker?.addEventListener('message', onSwMessage);
-    return () => navigator.serviceWorker?.removeEventListener('message', onSwMessage);
+    return () => {
+      window.removeEventListener('med101:open', onPageOpen);
+      navigator.serviceWorker?.removeEventListener('message', onSwMessage);
+    };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [user?.uid]);
 

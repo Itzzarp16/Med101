@@ -13,7 +13,7 @@ import './LegalShell.css';
 // so every menu choice is a full page load into the app. The app opens the
 // requested screen via /?open=<screen> (see OPEN_SCREENS in App.jsx).
 const open = (screen) => () => {
-  window.location.assign(screen ? `/?open=${screen}` : '/');
+  window.dispatchEvent(new CustomEvent('med101:navigate', { detail: screen ? `/?open=${screen}` : '/' }));
 };
 
 const TOP_BAR_PROPS = {

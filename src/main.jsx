@@ -8,16 +8,14 @@ import './styles/review.css'
 // them always available so Challenge, Search, Friends, Settings etc. never lose them.
 import './components/AuthScreen.css'
 import './components/QuizModeScreen.css'
-import App from './App.jsx'
 import { AuthProvider } from './lib/AuthContext'
 import { initTheme } from './lib/theme'
 import { startLockupFit } from './lib/lockup'
 import { initViewTransitions } from './lib/viewTransition'
 import { startVersionWatcher } from './lib/versionCheck'
 import OfflineGuard from './components/OfflineGuard.jsx'
-import MaintenanceGate from './components/MaintenanceGate.jsx'
-import LegalShell from './components/LegalShell'
 import ErrorBoundary from './components/ErrorBoundary'
+import SiteRouter from './components/SiteRouter'
 import { IS_ADMIN_HOST } from './lib/adminHost'
 import { IS_AUTH_HOST } from './lib/authHandoff'
 
@@ -35,10 +33,6 @@ if (window.location.hostname === 'medpdf.med101.space') {
 // alone statically pulls in all six Admin* screens, which is most of
 // what was making the main bundle so large.
 const AdminPortal = lazy(() => import('./components/AdminPortal.jsx'))
-const PrivacyPolicy = lazy(() => import('./components/PrivacyPolicy.jsx'))
-const TermsAndConditions = lazy(() => import('./components/TermsAndConditions.jsx'))
-const AboutUs = lazy(() => import('./components/AboutUs.jsx'))
-const ContactUs = lazy(() => import('./components/ContactUs.jsx'))
 const ResetPassword = lazy(() => import('./components/ResetPassword.jsx'))
 const AuthHostApp = lazy(() => import('./components/AuthHostApp.jsx'))
 
@@ -49,10 +43,6 @@ const AuthHostApp = lazy(() => import('./components/AuthHostApp.jsx'))
 // system at all.
 const path = window.location.pathname.replace(/\/+$/, '');
 const isAdminRoute = IS_ADMIN_HOST || (!IS_AUTH_HOST && path === '/admin');
-const isPrivacyRoute = !IS_ADMIN_HOST && path === '/privacy-policy';
-const isTermsRoute = !IS_ADMIN_HOST && path === '/terms';
-const isAboutRoute = !IS_ADMIN_HOST && path === '/about-us';
-const isContactRoute = !IS_ADMIN_HOST && path === '/contact';
 const isResetPasswordRoute = path === '/reset-password';
 
 initTheme()
@@ -98,20 +88,7 @@ createRoot(document.getElementById('root')).render(
   <StrictMode>
     <ErrorBoundary>
       <OfflineGuard />
-      {isPrivacyRoute || isTermsRoute || isAboutRoute || isContactRoute ? (
-        // Public pages: readable by anyone, but wrapped in the app's top bar
-        // (menu, online count, profile) when someone is signed in.
-        <AuthProvider>
-          <LegalShell>
-            <Suspense fallback={<div className="std-loading">Loading…</div>}>
-              {isPrivacyRoute ? <PrivacyPolicy />
-                : isTermsRoute ? <TermsAndConditions />
-                : isAboutRoute ? <AboutUs />
-                : <ContactUs />}
-            </Suspense>
-          </LegalShell>
-        </AuthProvider>
-      ) : isResetPasswordRoute ? (
+      {isResetPasswordRoute ? (
         <Suspense fallback={<div className="std-loading">Loading…</div>}><ResetPassword /></Suspense>
       ) : (
         <AuthProvider>
@@ -119,7 +96,7 @@ createRoot(document.getElementById('root')).render(
             <Suspense fallback={<div className="std-loading">Loading…</div>}><AdminPortal /></Suspense>
           ) : IS_AUTH_HOST ? (
             <Suspense fallback={<div className="std-loading">Loading…</div>}><AuthHostApp /></Suspense>
-          ) : <MaintenanceGate><App /></MaintenanceGate>}
+          ) : <SiteRouter />}
         </AuthProvider>
       )}
     </ErrorBoundary>
