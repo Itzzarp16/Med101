@@ -195,6 +195,9 @@ export function AuthProvider({ children }) {
   const deviceUnsubRef = useRef(null);
   const deviceClaimPendingRef = useRef(null);
   const signupGateRef = useRef(null);
+  // Set just before an email sign-in: onAuthStateChanged fires before signIn()
+  // has claimed the device, so it must know this is a fresh login.
+  const freshEmailRef = useRef(false);
 
   // Builds the MED101 Firestore profile for a Google account - either
   // right after Google sign-in (see the onAuthStateChanged effect below,
@@ -280,11 +283,13 @@ export function AuthProvider({ children }) {
     // whenever another browser/device held the lock.
     const freshGoogle = sessionStorage.getItem('med101GoogleFresh') === '1';
     sessionStorage.removeItem('med101GoogleFresh');
+    const freshEmail = freshEmailRef.current;
+    freshEmailRef.current = false;
 
     if (!ADMIN_EMAILS.includes(u.email)) {
       if (deviceClaimPendingRef.current === u.uid) {
         deviceClaimPendingRef.current = null;
-      } else if (freshGoogle) {
+      } else if (freshGoogle || freshEmail) {
         await claimDevice(u.uid);
       } else {
         const ok = await verifyDevice(u.uid);
@@ -610,6 +615,7 @@ export function AuthProvider({ children }) {
   // Returns the signed-in user, or null when the second step is pending.
   async function signIn(email, password) {
     let cred;
+    freshEmailRef.current = true;
     try {
       cred =
         await signInWithEmailAndPassword(
@@ -618,6 +624,7 @@ export function AuthProvider({ children }) {
           password
         );
     } catch (err) {
+      freshEmailRef.current = false;
       if (isMfaRequiredError(err)) {
         setMfaChallenge(resolverFromError(err));
         return null;
