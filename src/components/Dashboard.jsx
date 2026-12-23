@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { questionKeyFor } from '../lib/reviewQueue';
 import SubjectCard from './SubjectCard';
 import HomeNoticeBanner from './HomeNoticeBanner';
+import SponsorBanner from './SponsorBanner';
 import ExamCountdown from './ExamCountdown';
 import { useExams } from '../lib/examSchedule';
 import { examStatus } from '../lib/examDates';
@@ -336,6 +337,7 @@ export default function Dashboard({ resumeCard, mainSubjectMeta, subjectGroup, s
             <HomeNoticeBanner semesterId={semesterId} />
             <PendingInvites onAccept={onAcceptInvite} />
             <ExamCountdown exams={exams} />
+            <SponsorBanner />
           </div>
         )}
 

@@ -406,6 +406,16 @@ service cloud.firestore {
       allow update, delete: if isAdmin();
     }
 
+    // Sponsor banner counters: a signed-in student can only add 1 to one of them.
+    match /sponsorStats/banner {
+      allow read, write: if isAdmin();
+      allow update: if request.auth != null
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['views', 'taps'])
+        && request.resource.data.diff(resource.data).affectedKeys().size() == 1
+        && request.resource.data.views - resource.data.views in [0, 1]
+        && request.resource.data.taps - resource.data.taps in [0, 1];
+    }
+
     // Default deny for anything not explicitly matched above.
     match /{document=**} {
       allow read, write: if false;
