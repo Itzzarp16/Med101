@@ -7,3 +7,8 @@ public/data/preview/
 *.log
 __pycache__/
 avatar-backup.jsonl
+backup/*/app/
+backup/*/venv/
+backup/*/node_modules/
+*.env
+.firebase/
