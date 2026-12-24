@@ -201,7 +201,7 @@ export default function FriendsScreen({ onBack, onChallenge, onLeaderboard, onPr
         </button>
         <button className="glass fr-tile" onClick={() => { playTapSound(); onLeaderboard?.(); }}>
           <span className="fr-tile-icon">🏆</span>
-          <span className="fr-tile-title">Leaderboard</span>
+          <span className="fr-tile-title">Friends Leaderboard</span>
           <span className="fr-tile-desc">See who's ahead, just among your friends.</span>
         </button>
       </div>
