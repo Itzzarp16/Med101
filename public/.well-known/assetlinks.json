@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "space.med101.twa",
+        "sha256_cert_fingerprints": ["42:D0:6A:FE:8D:17:32:CD:84:78:EA:72:B9:EE:7E:19:B9:C5:A5:7D:05:58:13:B4:88:CE:8F:41:24:39:75:70"]
+      }
+    }]
