@@ -53,19 +53,38 @@ export async function reportQuestion(uid, mainSubject, question, reason, note) {
 
 // ── Admin ────────────────────────────────────────────────────
 
-// Open reports grouped by question, most-reported first.
-export async function fetchOpenReportGroups() {
-  const snap = await getDocs(query(collection(db, 'questionReports'), where('status', '==', 'open'), limit(500)));
+const toMs = (t) => (t?.toMillis ? t.toMillis() : 0);
+
+// Reports with one status, grouped by question.
+async function fetchReportGroups(status, ...extra) {
+  const snap = await getDocs(query(collection(db, 'questionReports'), where('status', '==', status), ...extra));
   const groups = new Map();
   snap.docs.forEach((d) => {
     const r = { id: d.id, ...d.data() };
     if (!groups.has(r.key)) groups.set(r.key, { key: r.key, mainSubject: r.mainSubject, s: r.s, q: r.q, o: r.o, c: r.c, reports: [] });
     groups.get(r.key).reports.push(r);
   });
-  const toMs = (r) => (r.createdAt?.toMillis ? r.createdAt.toMillis() : 0);
   const list = [...groups.values()];
-  list.forEach((g) => g.reports.sort((a, b) => toMs(b) - toMs(a)));
-  list.sort((a, b) => b.reports.length - a.reports.length || toMs(b.reports[0]) - toMs(a.reports[0]));
+  list.forEach((g) => g.reports.sort((a, b) => toMs(b.createdAt) - toMs(a.createdAt)));
+  return list;
+}
+
+// Open reports, most-reported first.
+export async function fetchOpenReportGroups() {
+  const list = await fetchReportGroups('open', limit(500));
+  list.sort((a, b) => b.reports.length - a.reports.length || toMs(b.reports[0].createdAt) - toMs(a.reports[0].createdAt));
+  return list;
+}
+
+// Reports marked fixed, most recently fixed first.
+export async function fetchFixedReportGroups() {
+  const list = await fetchReportGroups('fixed');
+  list.forEach((g) => {
+    const last = g.reports.reduce((a, b) => (toMs(b.resolvedAt) > toMs(a.resolvedAt) ? b : a));
+    g.fixedAt = toMs(last.resolvedAt);
+    g.fixedBy = last.resolvedBy || '';
+  });
+  list.sort((a, b) => b.fixedAt - a.fixedAt);
   return list;
 }
 

@@ -66,3 +66,16 @@
 .rpt-note { font-size: 13px; margin: 6px 0 0; padding: 6px 10px; border-left: 3px solid var(--g-border); opacity: 0.9; overflow-wrap: anywhere; }
 .rpt-actions { display: flex; gap: 10px; margin-top: 12px; }
 .rpt-actions button { flex: 1; }
+
+/* Fixed history */
+.rpt-history { margin-top: 20px; }
+.rpt-pill {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  width: 100%; padding: 12px 18px; border-radius: 999px; cursor: pointer;
+  font-family: inherit; font-size: 14px; font-weight: 700;
+  color: var(--text); background: transparent; border: 1px solid var(--g-border);
+}
+.rpt-chevron { transition: transform 0.2s ease; }
+.rpt-pill[aria-expanded="true"] .rpt-chevron { transform: rotate(180deg); }
+.rpt-empty { margin: 14px 4px; opacity: 0.7; }
+.rpt-fixed { font-size: 12px; margin-top: 10px; opacity: 0.65; overflow-wrap: anywhere; }
