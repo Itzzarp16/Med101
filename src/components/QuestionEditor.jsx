@@ -2,10 +2,11 @@ import { useState } from 'react';
 import { saveQuestionEdit } from '../lib/editQuestion';
 import { useAuth } from '../lib/AuthContext';
 
+const LABELS = ['A', 'B', 'C', 'D', 'E', 'F'];
+
+// Changes only which option is marked correct - no typing.
 export default function QuestionEditor({ mainSubject, question, saveLabel, onSaved, onCancel }) {
   const { user } = useAuth();
-  const [q, setQ] = useState(question.q);
-  const [o, setO] = useState(question.o || []);
   const [c, setC] = useState(question.c);
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState('');
@@ -14,8 +15,8 @@ export default function QuestionEditor({ mainSubject, question, saveLabel, onSav
     setSaving(true);
     setError('');
     try {
-      await saveQuestionEdit(user, { mainSubject, original: question, q, o, c });
-      await onSaved({ ...question, q: q.trim(), o: o.map((x) => x.trim()), c });
+      await saveQuestionEdit(user, { mainSubject, original: question, q: question.q, o: question.o, c });
+      await onSaved({ ...question, c });
     } catch (e) {
       setError(e.message || String(e));
       setSaving(false);
@@ -24,17 +25,18 @@ export default function QuestionEditor({ mainSubject, question, saveLabel, onSav
 
   return (
     <div className="rpt-edit">
-      <textarea aria-label="Question" rows={4} value={q} onChange={(e) => setQ(e.target.value)} />
-      {o.map((opt, i) => (
-        <label className="rpt-edit-opt" key={i}>
-          <input type="radio" checked={c === i} onChange={() => setC(i)} aria-label={`Option ${i + 1} is correct`} />
-          <textarea aria-label={`Option ${i + 1}`} rows={2} value={opt} onChange={(e) => setO(o.map((x, j) => (j === i ? e.target.value : x)))} />
-        </label>
-      ))}
+      <div className="rpt-sub">Correct answer</div>
+      <div className="rpt-letters" role="group" aria-label="Correct answer">
+        {(question.o || []).map((opt, i) => (
+          <button type="button" key={i} aria-pressed={c === i} title={String(opt)} disabled={saving} onClick={() => setC(i)}>
+            {LABELS[i]}
+          </button>
+        ))}
+      </div>
       {error && <div className="auth-msg error" style={{ display: 'block' }}>{error}</div>}
       <div className="rpt-actions">
-        <button className="std-btn" disabled={saving} onClick={save}>{saving ? 'Saving…' : saveLabel}</button>
-        <button className="std-btn ghost" disabled={saving} onClick={onCancel}>Cancel</button>
+        <button type="button" className="std-btn" disabled={saving || c === question.c} onClick={save}>{saving ? 'Saving…' : saveLabel}</button>
+        <button type="button" className="std-btn ghost" disabled={saving} onClick={onCancel}>Cancel</button>
       </div>
     </div>
   );

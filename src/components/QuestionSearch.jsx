@@ -31,7 +31,7 @@ export default function QuestionSearch({ questions, subjectGroup }) {
             <>
               <p className="rpt-q">{x.q}</p>
               {saved.has(x.original) && <div className="rpt-fixed">Saved. Students see it after the deployment finishes.</div>}
-              <button className="std-btn ghost" onClick={() => setEditing(x.original)}>✏️ Edit</button>
+              <button className="std-btn ghost" onClick={() => setEditing(x.original)}>✏️ Change answer</button>
             </>
           )}
         </div>

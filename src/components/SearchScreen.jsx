@@ -61,7 +61,7 @@ function SearchRow({ q: loaded, term, mainSubject, canEdit }) {
               onSaved={(next) => { setFixed(next); setEditing(false); }}
             />
           ) : (
-            <button type="button" className="wf-empty-btn" onClick={() => { playTapSound(); setEditing(true); }}>✏️ Edit question</button>
+            <button type="button" className="wf-empty-btn" onClick={() => { playTapSound(); setEditing(true); }}>✏️ Change answer</button>
           ))}
           {fixed && !editing && <div className="rpt-fixed">Saved. Students see it after the deployment finishes.</div>}
         </div>

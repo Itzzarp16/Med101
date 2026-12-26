@@ -83,11 +83,16 @@
 
 /* Question editor */
 .rpt-edit, .rpt-search { margin-top: 12px; }
-.rpt-edit textarea, .rpt-search input {
+.wf-detail .rpt-edit { padding: 0 16px 16px; }
+.rpt-search input {
   box-sizing: border-box; width: 100%; padding: 10px 12px; border-radius: 12px;
   font-family: inherit; font-size: 16px; color: var(--text);
   background: transparent; border: 1px solid var(--g-border);
 }
-.rpt-edit textarea { resize: vertical; }
-.rpt-edit-opt { display: flex; align-items: center; gap: 10px; margin-top: 8px; }
-.rpt-edit-opt input { flex: none; width: 20px; height: 20px; }
+.rpt-letters { display: flex; flex-wrap: wrap; gap: 10px; margin: 10px 0; }
+.rpt-letters button {
+  width: 48px; height: 48px; border-radius: 12px; cursor: pointer;
+  font-family: inherit; font-size: 17px; font-weight: 700;
+  color: var(--text); background: transparent; border: 1px solid var(--g-border);
+}
+.rpt-letters button[aria-pressed="true"] { color: #06210f; background: #34d399; border-color: #34d399; }

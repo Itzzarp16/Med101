@@ -166,7 +166,7 @@ def edit_question(body):
             or not all(isinstance(o, str) and o.strip() for o in options)
             or not isinstance(c, int) or not 0 <= c < len(options)):
         return 400, {'error': 'The question, every option and the correct answer are required.'}
-    fixed = {'q': q.strip(), 'o': [o.strip() for o in options], 'c': c}
+    fixed = {'c': c}  # only the marked answer is editable
 
     def matches(item):
         return item.get('q') == old_q and (item.get('s') or '') == old_s

@@ -127,7 +127,7 @@ export default function AdminQuestionReportsScreen({ onBack, hideBack = false, q
                 onSaved={async () => { setEditingKey(null); await resolve(g, 'fixed'); }}
               />
             ) : (
-              <button className="std-btn ghost" disabled={busyKey === g.key} onClick={() => { playTapSound(); setEditingKey(g.key); }}>✏️ Edit question</button>
+              <button className="std-btn ghost" disabled={busyKey === g.key} onClick={() => { playTapSound(); setEditingKey(g.key); }}>✏️ Change answer</button>
             )}
             <div className="rpt-actions">
               <button className="btn-glow" disabled={busyKey === g.key} onClick={() => resolve(g, 'fixed')}>Mark fixed</button>
