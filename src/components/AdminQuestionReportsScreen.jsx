@@ -25,7 +25,8 @@ function ReportedQuestion({ g }) {
       <div className="rpt-reasons">
         {Object.entries(reasonCounts).map(([k, n]) => <span className="rpt-reason" key={k}>{reasonLabel(k)} ×{n}</span>)}
       </div>
-      {notes.map((r) => <div className="rpt-note" key={r.id}>“{r.note}”</div>)}
+      <div className="rpt-by">Reported by {g.reports.map((r) => r.name).join(', ')}</div>
+      {notes.map((r) => <div className="rpt-note" key={r.id}>“{r.note}” — {r.name}</div>)}
     </>
   );
 }

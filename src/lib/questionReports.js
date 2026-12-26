@@ -55,12 +55,28 @@ export async function reportQuestion(uid, mainSubject, question, reason, note) {
 
 const toMs = (t) => (t?.toMillis ? t.toMillis() : 0);
 
+// uid -> name, kept for the session so each student is read only once.
+const nameCache = new Map();
+
+function reporterName(uid) {
+  if (!nameCache.has(uid)) {
+    nameCache.set(uid, getDoc(doc(db, 'users', uid))
+      .then((s) => (s.exists() ? s.data().displayName || s.data().email || 'Unnamed student' : 'Deleted account'))
+      // A failed lookup must not hide the reports, and is retried next time.
+      .catch(() => { nameCache.delete(uid); return 'Name unavailable'; }));
+  }
+  return nameCache.get(uid);
+}
+
 // Reports with one status, grouped by question.
 async function fetchReportGroups(status, ...extra) {
   const snap = await getDocs(query(collection(db, 'questionReports'), where('status', '==', status), ...extra));
+  const reports = await Promise.all(snap.docs.map(async (d) => {
+    const data = d.data();
+    return { id: d.id, ...data, name: await reporterName(data.uid) };
+  }));
   const groups = new Map();
-  snap.docs.forEach((d) => {
-    const r = { id: d.id, ...d.data() };
+  reports.forEach((r) => {
     if (!groups.has(r.key)) groups.set(r.key, { key: r.key, mainSubject: r.mainSubject, s: r.s, q: r.q, o: r.o, c: r.c, reports: [] });
     groups.get(r.key).reports.push(r);
   });
