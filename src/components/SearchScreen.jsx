@@ -6,19 +6,25 @@ import { Highlight } from './QuestionListCard';
 import EmptyIllustration from './EmptyIllustration';
 import './WrongFlagged.css';
 import QImage from './QImage';
+import QuestionEditor from './QuestionEditor';
+import './ReportQuestion.css';
 
 const PER_GROUP = 20; // rows shown per subject before "Show all"
 const LABELS = ['A', 'B', 'C', 'D', 'E', 'F'];
 
 // One result: collapsed it shows the question + correct answer; tap to see
 // every option. A match hidden inside a wrong option opens the row itself.
-function SearchRow({ q, term }) {
+function SearchRow({ q: loaded, term, mainSubject, canEdit }) {
   const [open, setOpen] = useState(false);
+  const [editing, setEditing] = useState(false);
+  // The saved fix, shown until the next deployment reaches this device.
+  const [fixed, setFixed] = useState(null);
+  const q = fixed || loaded;
   const answer = q.o[q.c];
   const has = (x) => typeof x === 'string' && x.toLowerCase().includes(term.toLowerCase());
   const shownHit = has(q.q) || has(answer);
   const hiddenHit = q.o.some((o, i) => i !== q.c && has(o));
-  const expanded = open || (!shownHit && hiddenHit);
+  const expanded = open || editing || (!shownHit && hiddenHit);
 
   return (
     <article className="wf-row">
@@ -46,6 +52,18 @@ function SearchRow({ q, term }) {
               </div>
             ))}
           </div>
+          {canEdit && (editing ? (
+            <QuestionEditor
+              mainSubject={mainSubject}
+              question={q}
+              saveLabel="Save"
+              onCancel={() => setEditing(false)}
+              onSaved={(next) => { setFixed(next); setEditing(false); }}
+            />
+          ) : (
+            <button type="button" className="wf-empty-btn" onClick={() => { playTapSound(); setEditing(true); }}>✏️ Edit question</button>
+          ))}
+          {fixed && !editing && <div className="rpt-fixed">Saved. Students see it after the deployment finishes.</div>}
         </div>
       </div>
     </article>
@@ -55,7 +73,7 @@ function SearchRow({ q, term }) {
 // scopedQuestions/subjectGroup/mainSubjectMeta all come from the
 // already-loaded active-semester data - search is purely client-side
 // filtering, no extra reads needed. Results are grouped subject-wise.
-export default function SearchScreen({ scopedQuestions, subjectGroup, mainSubjectMeta, onPracticeSet, onBack }) {
+export default function SearchScreen({ scopedQuestions, subjectGroup, mainSubjectMeta, onPracticeSet, onBack, canEdit = false }) {
   const [term, setTerm] = useState('');
   const [subject, setSubject] = useState('all');
   const [expanded, setExpanded] = useState(() => new Set());
@@ -188,7 +206,7 @@ export default function SearchScreen({ scopedQuestions, subjectGroup, mainSubjec
                   )}
                   <div className="wf-list">
                     {shown.map((q, i) => (
-                      <div key={`${q.s}-${i}`} className="wf-item"><div className="wf-item-in"><SearchRow q={q} term={t} /></div></div>
+                      <div key={`${q.s}-${i}`} className="wf-item"><div className="wf-item-in"><SearchRow q={q} term={t} mainSubject={subjectGroup[q.s]} canEdit={canEdit} /></div></div>
                     ))}
                   </div>
                   {shown.length < g.items.length && (

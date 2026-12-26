@@ -1297,6 +1297,7 @@ export default function App() {
       {screen === 'search' && (
         <Suspense fallback={<ScreenFallback />}>
           <SearchScreen
+            canEdit={isAdmin}
             scopedQuestions={scopedQuestions}
             subjectGroup={subjectGroup}
             mainSubjectMeta={scopedMainSubjectMeta}
