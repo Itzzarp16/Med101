@@ -79,7 +79,7 @@ const tabFromHash = () => {
   return ALL_TABS.some((t) => t.id === id) ? id : 'home';
 };
 
-function AdminScreenFor({ tab, semesters, semesterMainSubjects, home }) {
+function AdminScreenFor({ tab, semesters, semesterMainSubjects, questions, subjectGroup, home }) {
   // Each screen still takes an onBack, since they're written as
   // full-screen views; here "back" just returns to the portal's own
   // tab bar instead of going anywhere.
@@ -90,7 +90,7 @@ function AdminScreenFor({ tab, semesters, semesterMainSubjects, home }) {
     case 'broadcast': return <AdminBroadcastScreen onBack={noop} hideBack />;
     case 'calendar': return <AdminCalendarScreen onBack={noop} hideBack />;
     case 'exams': return <AdminExamScheduleScreen onBack={noop} hideBack />;
-    case 'reports': return <AdminQuestionReportsScreen onBack={noop} hideBack />;
+    case 'reports': return <AdminQuestionReportsScreen onBack={noop} hideBack questions={questions} subjectGroup={subjectGroup} />;
     case 'upload': return <AdminUploadQuestionsScreen onBack={noop} hideBack semesters={semesters} semesterMainSubjects={semesterMainSubjects} />;
     case 'answer-keys': return <AdminAnswerKeysScreen semesters={semesters} semesterMainSubjects={semesterMainSubjects} />;
     case 'pdf-library': return <AdminPdfLibraryScreen />;
@@ -253,7 +253,7 @@ export default function AdminPortal() {
     window.addEventListener('hashchange', sync);
     return () => { window.removeEventListener('popstate', sync); window.removeEventListener('hashchange', sync); };
   }, []);
-  const { semesters, semesterMainSubjects } = useSemesterData();
+  const { semesters, semesterMainSubjects, questions, subjectGroup } = useSemesterData();
   // Signs the admin out when the portal was closed for more than 5 minutes,
   // and records each sign-in (kept 7 days).
   const { idleLogout } = useAdminSession({ user, loading, isAdmin, isAdminAccount, logOut });
@@ -405,6 +405,8 @@ export default function AdminPortal() {
             tab={tab}
             semesters={semesters}
             semesterMainSubjects={semesterMainSubjects}
+            questions={questions}
+            subjectGroup={subjectGroup}
             home={<AdminHome groups={NAV_GROUPS} name={displayName} onOpen={setTab} />}
           />
         </main>

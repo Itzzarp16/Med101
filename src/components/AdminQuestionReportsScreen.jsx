@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react';
 import { auth } from '../lib/firebase';
 import { fetchFixedReportGroups, fetchOpenReportGroups, reasonLabel, resolveReports } from '../lib/questionReports';
+import QuestionEditor from './QuestionEditor';
+import QuestionSearch from './QuestionSearch';
 import { playTapSound } from '../lib/sounds';
 import './ReportQuestion.css';
 
@@ -73,10 +75,11 @@ function FixedHistory({ version }) {
 // Questions students have reported, most-reported first. "Fix" the question
 // itself where you keep your question files / the upload screen, then mark
 // the reports fixed here (or dismiss them if the question was fine).
-export default function AdminQuestionReportsScreen({ onBack, hideBack = false }) {
+export default function AdminQuestionReportsScreen({ onBack, hideBack = false, questions = [], subjectGroup = {} }) {
   const [groups, setGroups] = useState(null);
   const [error, setError] = useState('');
   const [busyKey, setBusyKey] = useState(null);
+  const [editingKey, setEditingKey] = useState(null);
   // Bumped to make an open history list reload.
   const [historyVersion, setHistoryVersion] = useState(0);
 
@@ -115,6 +118,17 @@ export default function AdminQuestionReportsScreen({ onBack, hideBack = false })
       {groups && groups.map((g, gi) => (
           <div className="glass std-card rpt-group stagger-in" style={{ '--stagger-i': Math.min(gi, 8) }} key={g.key}>
             <ReportedQuestion g={g} />
+            {editingKey === g.key ? (
+              <QuestionEditor
+                mainSubject={g.mainSubject}
+                question={questions.find((x) => x.q === g.q && (x.s || '') === g.s && subjectGroup[x.s] === g.mainSubject) || g}
+                saveLabel="Save & mark fixed"
+                onCancel={() => setEditingKey(null)}
+                onSaved={async () => { setEditingKey(null); await resolve(g, 'fixed'); }}
+              />
+            ) : (
+              <button className="std-btn ghost" disabled={busyKey === g.key} onClick={() => { playTapSound(); setEditingKey(g.key); }}>✏️ Edit question</button>
+            )}
             <div className="rpt-actions">
               <button className="btn-glow" disabled={busyKey === g.key} onClick={() => resolve(g, 'fixed')}>Mark fixed</button>
               <button className="btn-ghost" disabled={busyKey === g.key} onClick={() => resolve(g, 'dismissed')}>Dismiss</button>
@@ -122,6 +136,7 @@ export default function AdminQuestionReportsScreen({ onBack, hideBack = false })
           </div>
       ))}
 
+      <QuestionSearch questions={questions} subjectGroup={subjectGroup} />
       <FixedHistory version={historyVersion} />
     </div>
   );

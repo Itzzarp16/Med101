@@ -80,3 +80,14 @@
 .rpt-empty { margin: 14px 4px; opacity: 0.7; }
 .rpt-fixed { font-size: 12px; margin-top: 10px; opacity: 0.65; overflow-wrap: anywhere; }
 .rpt-by { font-size: 12px; margin-top: 8px; opacity: 0.8; overflow-wrap: anywhere; }
+
+/* Question editor */
+.rpt-edit, .rpt-search { margin-top: 12px; }
+.rpt-edit textarea, .rpt-search input {
+  box-sizing: border-box; width: 100%; padding: 10px 12px; border-radius: 12px;
+  font-family: inherit; font-size: 16px; color: var(--text);
+  background: transparent; border: 1px solid var(--g-border);
+}
+.rpt-edit textarea { resize: vertical; }
+.rpt-edit-opt { display: flex; align-items: center; gap: 10px; margin-top: 8px; }
+.rpt-edit-opt input { flex: none; width: 20px; height: 20px; }

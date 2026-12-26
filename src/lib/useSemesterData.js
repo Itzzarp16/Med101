@@ -101,10 +101,17 @@ export function useSemesterData(mode = 'full') {
           if (uploadSnap.exists()) {
             const subjects = uploadSnap.data().subjects || {};
             Object.values(subjects).forEach((u) => {
+              const uploadedMs = u.updatedAt?.toMillis ? u.updatedAt.toMillis() : (u.updatedAt?.seconds || 0) * 1000;
+              // Editing a question copies its subtopic into the JSON file ("moved"),
+              // which replaces this upload. A later re-upload replaces that copy instead.
+              const movedMs = data.moved?.[u.subtopic];
+              if (movedMs !== undefined) {
+                if (uploadedMs <= movedMs) return;
+                questions = questions.filter((q) => !(q.m && q.term === data.id && q.s === u.subtopic));
+              }
               const taggedQuestions = (u.questions || []).map((q) => ({ ...q, term: entry.id }));
               questions = questions.concat(taggedQuestions);
               subjectGroup[u.subtopic] = u.mainSubject;
-              const uploadedMs = u.updatedAt?.toMillis ? u.updatedAt.toMillis() : (u.updatedAt?.seconds || 0) * 1000;
               if (uploadedMs) bump(u.mainSubject, uploadedMs);
               if (u.subtopicEmoji || u.subtopicDesc) {
                 subjectMeta[u.subtopic] = {

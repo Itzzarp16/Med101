@@ -843,7 +843,7 @@ export default function App() {
         <TopBar {...topBarProps} />
         <div className="screen-fade admin-wide" key={screen}>
           <Suspense fallback={<AdminScreenFallback />}>
-            <AdminQuestionReportsScreen onBack={goBack} />
+            <AdminQuestionReportsScreen onBack={goBack} questions={semesterData.questions} subjectGroup={semesterData.subjectGroup} />
           </Suspense>
         </div>
       </div>

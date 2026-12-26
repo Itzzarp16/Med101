@@ -118,6 +118,115 @@ def slugify(s):
     return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
 
 
+def github_read_json(path):
+    """Returns (data, sha). Reads through the blob API because the contents
+    API returns no content for files over 1 MB, which some semesters are."""
+    repo = os.environ.get('GITHUB_REPO', 'Itzzarp16/Med101')
+    branch = os.environ.get('GITHUB_BRANCH', 'react-rebuild')
+    headers = {'Authorization': f"Bearer {os.environ['GITHUB_TOKEN']}", 'Accept': 'application/vnd.github+json'}
+    meta = requests.get(f'https://api.github.com/repos/{repo}/contents/{path}',
+                        headers=headers, params={'ref': branch}, timeout=20)
+    meta.raise_for_status()
+    sha = meta.json()['sha']
+    blob = requests.get(f'https://api.github.com/repos/{repo}/git/blobs/{sha}', headers=headers, timeout=20)
+    blob.raise_for_status()
+    return json.loads(base64.b64decode(blob.json()['content']).decode('utf-8')), sha
+
+
+def github_write_json(path, data, sha, message):
+    """Fails (409) if the file changed since it was read, so nothing is overwritten."""
+    repo = os.environ.get('GITHUB_REPO', 'Itzzarp16/Med101')
+    branch = os.environ.get('GITHUB_BRANCH', 'react-rebuild')
+    content = json.dumps(data, ensure_ascii=False, indent=2) + '\n'
+    requests.put(f'https://api.github.com/repos/{repo}/contents/{path}', headers={
+        'Authorization': f"Bearer {os.environ['GITHUB_TOKEN']}", 'Accept': 'application/vnd.github+json',
+    }, json={
+        'message': message,
+        'content': base64.b64encode(content.encode('utf-8')).decode('ascii'),
+        'sha': sha,
+        'branch': branch,
+    }, timeout=20).raise_for_status()
+
+
+def edit_question(body):
+    """Fixes one question and commits it to GitHub. A question that still lives
+    in Firestore (a PDF upload) has its whole subtopic copied into the semester
+    JSON first, and `moved` tells the app to ignore the old Firestore copy.
+    Firestore is only read, never written."""
+    if not os.environ.get('GITHUB_TOKEN'):
+        return 503, {'error': 'GitHub is not configured yet. Add GITHUB_TOKEN in Vercel Environment Variables.'}
+
+    original = body.get('original') or {}
+    main_subject = body.get('mainSubject')
+    old_q, old_s = original.get('q'), original.get('s') or ''
+    q, options, c = body.get('q'), body.get('o'), body.get('c')
+    if not main_subject or not old_q:
+        return 400, {'error': 'Missing the question to edit.'}
+    if (not isinstance(q, str) or not q.strip() or not isinstance(options, list) or len(options) < 2
+            or not all(isinstance(o, str) and o.strip() for o in options)
+            or not isinstance(c, int) or not 0 <= c < len(options)):
+        return 400, {'error': 'The question, every option and the correct answer are required.'}
+    fixed = {'q': q.strip(), 'o': [o.strip() for o in options], 'c': c}
+
+    def matches(item):
+        return item.get('q') == old_q and (item.get('s') or '') == old_s
+
+    try:
+        db = firestore.client()
+        for semester_id in ('y1s1', 'y1s2', 'y2s1', 'y2s2'):
+            path = f'public/data/{semester_id}.json'
+            data, sha = github_read_json(path)
+            moved = data.get('moved', {})
+
+            snap = db.collection('uploadedQuestions').document(semester_id).get()
+            uploads = (snap.to_dict() or {}).get('subjects', {}) if snap.exists else {}
+            upload, uploaded_ms = None, 0
+            for u in uploads.values():
+                stamp = u.get('updatedAt')
+                ms = int(stamp.timestamp() * 1000) if stamp else 0
+                name = u.get('subtopic')
+                if name in moved and ms <= moved[name]:
+                    continue  # already copied into the JSON file
+                if u.get('mainSubject') == main_subject and any(matches(x) for x in u.get('questions', [])):
+                    upload, uploaded_ms = u, ms
+                    break
+
+            if upload:
+                name = upload['subtopic']
+                incoming = upload.get('questions', [])
+                texts = {x.get('q') for x in incoming}
+                data['questions'] = [
+                    x for x in data.get('questions', [])
+                    if not (x.get('s') == name and (x.get('m') or x.get('q') in texts))
+                ] + [dict(x, m=1) for x in incoming]
+                data.setdefault('subjectGroup', {})[name] = main_subject
+                meta = data.setdefault('subjectMeta', {}).setdefault(name, {})
+                meta['emoji'] = upload.get('subtopicEmoji') or meta.get('emoji', '📖')
+                meta['desc'] = upload.get('subtopicDesc') or meta.get('desc', '')
+                meta.setdefault('accent', 'var(--cyan)')
+                if uploaded_ms:
+                    meta['addedAt'] = datetime.fromtimestamp(uploaded_ms / 1000, timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+                data.setdefault('moved', {})[name] = uploaded_ms
+
+            group = data.get('subjectGroup', {})
+            found = [x for x in data.get('questions', [])
+                     if matches(x) and group.get(old_s, main_subject) == main_subject]
+            if not found:
+                continue
+            for x in found:
+                x.update(fixed)
+            github_write_json(path, data, sha, f'Fix question: {main_subject} ({semester_id})')
+            return 200, {'success': True, 'semesterId': semester_id}
+    except requests.HTTPError as exc:
+        if exc.response is not None and exc.response.status_code == 409:
+            return 409, {'error': 'The file changed while saving. Please try again.'}
+        return 502, {'error': f'GitHub rejected the change: {str(exc)[:220]}'}
+    except Exception as exc:
+        return 502, {'error': f'Could not save the question: {str(exc)[:220]}'}
+
+    return 404, {'error': 'Question not found. If you just edited it, wait for the deployment to finish and reload.'}
+
+
 def github_upsert_questions(semester_id, main_subject, subtopic, questions_out, emoji, desc):
     """Commits the parsed questions into public/data/{semesterId}.json
     on GitHub, replacing any previously-uploaded batch for this same
@@ -125,18 +234,8 @@ def github_upsert_questions(semester_id, main_subject, subtopic, questions_out, 
     for the same subtopic overwrites rather than duplicates, same
     behavior as the Firestore path. Raises on any failure - the caller
     catches and reports it."""
-    token = os.environ['GITHUB_TOKEN']
-    repo = os.environ.get('GITHUB_REPO', 'Itzzarp16/Med101')
-    branch = os.environ.get('GITHUB_BRANCH', 'react-rebuild')
     path = f'public/data/{semester_id}.json'
-    api_url = f'https://api.github.com/repos/{repo}/contents/{path}'
-    headers = {'Authorization': f'Bearer {token}', 'Accept': 'application/vnd.github+json'}
-
-    get_resp = requests.get(api_url, headers=headers, params={'ref': branch}, timeout=20)
-    get_resp.raise_for_status()
-    file_info = get_resp.json()
-    sha = file_info['sha']
-    data = json.loads(base64.b64decode(file_info['content']).decode('utf-8'))
+    data, sha = github_read_json(path)
 
     # Replace this subtopic's questions wholesale (drop the old batch,
     # append the new one) rather than appending on top of stale data.
@@ -151,14 +250,7 @@ def github_upsert_questions(semester_id, main_subject, subtopic, questions_out, 
         'addedAt': datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
     }
 
-    new_content = json.dumps(data, ensure_ascii=False, indent=2) + '\n'
-    put_resp = requests.put(api_url, headers=headers, json={
-        'message': f'Upload questions: {subtopic} ({main_subject}, {semester_id})',
-        'content': base64.b64encode(new_content.encode('utf-8')).decode('utf-8'),
-        'sha': sha,
-        'branch': branch,
-    }, timeout=20)
-    put_resp.raise_for_status()
+    github_write_json(path, data, sha, f'Upload questions: {subtopic} ({main_subject}, {semester_id})')
 
 
 EXPECTED_LETTERS = ('A', 'B', 'C', 'D')
@@ -559,6 +651,10 @@ class handler(BaseHTTPRequestHandler):
             return self._send(403, {'error': 'Admin access required.'})
         if not has_second_factor(decoded):
             return self._send(403, {'error': 'Two-step login required. Sign out, sign back in and enter your authenticator code.'})
+
+        if body.get('uploadType') == 'editQuestion':
+            status, result = edit_question(body)
+            return self._send(status, result)
 
         if body.get('uploadType') == 'answerKey':
             status, result = publish_answer_key(body)
